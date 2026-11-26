@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_LiTiP2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.97372396
+_cell_length_b   7.07584544
+_cell_length_c   8.34783693
+_cell_angle_alpha   89.99999859
+_cell_angle_beta   89.99999588
+_cell_angle_gamma   108.45608903
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiTiP2O7
+_chemical_formula_sum   'Li2 Ti2 P4 O14'
+_cell_volume   278.67742015
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.82533176  0.33945809  0.29823799  1
+  Li  Li1  1  0.17466846  0.66054218  0.79823772  1
+  Ti  Ti2  1  0.21073369  0.72891859  0.44536240  1
+  Ti  Ti3  1  0.78926667  0.27108134  0.94536217  1
+  P  P4  1  0.60075338  0.47257404  0.62237259  1
+  P  P5  1  0.39924612  0.52742581  0.12237222  1
+  P  P6  1  0.77577505  0.91387512  0.23086934  1
+  P  P7  1  0.22422480  0.08612521  0.73086884  1
+  O  O8  1  0.41596268  0.09098035  0.87591895  1
+  O  O9  1  0.19120165  0.48792134  0.98154312  1
+  O  O10  1  0.80879838  0.51207817  0.48154378  1
+  O  O11  1  0.24418751  0.51283057  0.28314595  1
+  O  O12  1  0.58403827  0.90901942  0.37592001  1
+  O  O13  1  0.59203429  0.75811015  0.09769990  1
+  O  O14  1  0.14598669  0.88384704  0.64645901  1
+  O  O15  1  0.85401168  0.11615286  0.14645957  1
+  O  O16  1  0.39991470  0.59763759  0.62034340  1
+  O  O17  1  0.40796569  0.24188978  0.59769975  1
+  O  O18  1  0.96824612  0.14862313  0.77470248  1
+  O  O19  1  0.03175460  0.85137781  0.27470175  1
+  O  O20  1  0.75581183  0.48716865  0.78314626  1
+  O  O21  1  0.60008597  0.40236280  0.12034274  1

@@ -1,0 +1,45 @@
+# generated using pymatgen
+data_Li4(NiO2)5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.07731822
+_cell_length_b   5.83469985
+_cell_length_c   6.44250449
+_cell_angle_alpha   104.72741085
+_cell_angle_beta   96.87031738
+_cell_angle_gamma   107.46700120
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li4(NiO2)5
+_chemical_formula_sum   'Li4 Ni5 O10'
+_cell_volume   172.05849655
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.59665951  0.19219712  0.18826838  1
+  Li  Li1  1  0.40333997  0.80780265  0.81173135  1
+  Li  Li2  1  0.20068462  0.38361004  0.39221767  1
+  Li  Li3  1  0.79931570  0.61639007  0.60778237  1
+  Ni  Ni4  1  0.60378318  0.70308550  0.20150165  1
+  Ni  Ni5  1  0.20164974  0.90261069  0.39970152  1
+  Ni  Ni6  1  0.39621701  0.29691450  0.79849820  1
+  Ni  Ni7  1  0.00000004  0.50000002  0.00000007  1
+  Ni  Ni8  1  0.79835023  0.09738917  0.60029856  1
+  O  O9  1  0.66711512  0.62317076  0.90851582  1
+  O  O10  1  0.47795005  0.23823103  0.51491018  1
+  O  O11  1  0.67371719  0.16377534  0.87429707  1
+  O  O12  1  0.52205009  0.76176914  0.48509007  1
+  O  O13  1  0.33288497  0.37682955  0.09148449  1
+  O  O14  1  0.32628296  0.83622465  0.12570288  1
+  O  O15  1  0.10309631  0.41873803  0.70141516  1
+  O  O16  1  0.87434148  0.03362760  0.31417932  1
+  O  O17  1  0.12565828  0.96637222  0.68582051  1
+  O  O18  1  0.89690352  0.58126187  0.29858473  1

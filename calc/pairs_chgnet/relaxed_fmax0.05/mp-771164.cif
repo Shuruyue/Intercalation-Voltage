@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Na2MnBAsO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.58459072
+_cell_length_b   5.47060179
+_cell_length_c   9.23562523
+_cell_angle_alpha   86.91567174
+_cell_angle_beta   89.99999961
+_cell_angle_gamma   90.00000038
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2MnBAsO7
+_chemical_formula_sum   'Na4 Mn2 B2 As2 O14'
+_cell_volume   332.20076342
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.49899329  0.76243772  0.78638929  1
+  Na  Na1  1  0.00100671  0.76243773  0.78638926  1
+  Na  Na2  1  0.50100673  0.23756230  0.21361075  1
+  Na  Na3  1  0.99899324  0.23756226  0.21361075  1
+  Mn  Mn4  1  0.25000003  0.21483423  0.66331510  1
+  Mn  Mn5  1  0.74999989  0.78516571  0.33668488  1
+  B  B6  1  0.25000002  0.27481576  0.91961574  1
+  B  B7  1  0.74999999  0.72518413  0.08038428  1
+  As  As8  1  0.75000007  0.28157289  0.56636904  1
+  As  As9  1  0.25000010  0.71842716  0.43363107  1
+  O  O10  1  0.75000001  0.68890041  0.94146581  1
+  O  O11  1  0.25000001  0.04775569  0.85211895  1
+  O  O12  1  0.24999999  0.45779964  0.80282569  1
+  O  O13  1  0.95366061  0.19830088  0.67554376  1
+  O  O14  1  0.54633940  0.19830101  0.67554377  1
+  O  O15  1  0.25000000  0.87095695  0.59054546  1
+  O  O16  1  0.74999988  0.59528368  0.52793002  1
+  O  O17  1  0.24999999  0.40471605  0.47206988  1
+  O  O18  1  0.75000002  0.12904311  0.40945446  1
+  O  O19  1  0.45366057  0.80169904  0.32445638  1
+  O  O20  1  0.04633947  0.80169911  0.32445620  1
+  O  O21  1  0.75000000  0.54220058  0.19717425  1
+  O  O22  1  0.74999997  0.95224438  0.14788108  1
+  O  O23  1  0.25000000  0.31109958  0.05853413  1

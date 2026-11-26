@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Ti(SiO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.57917638
+_cell_length_b   6.57917623
+_cell_length_c   5.36628764
+_cell_angle_alpha   75.20816282
+_cell_angle_beta   75.20816022
+_cell_angle_gamma   84.37062017
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ti(SiO3)2
+_chemical_formula_sum   'Ti2 Si4 O12'
+_cell_volume   217.00745980
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  1  0.88912964  0.11087063  0.75000021  1
+  Ti  Ti1  1  0.11087038  0.88912949  0.24999989  1
+  Si  Si2  1  0.78579586  0.61984934  0.74898215  1
+  Si  Si3  1  0.61984940  0.78579573  0.24898209  1
+  Si  Si4  1  0.38015076  0.21420426  0.75101784  1
+  Si  Si5  1  0.21420407  0.38015033  0.25101801  1
+  O  O6  1  0.95362623  0.81482331  0.63021198  1
+  O  O7  1  0.81482346  0.95362636  0.13021175  1
+  O  O8  1  0.89492551  0.38367019  0.77431632  1
+  O  O9  1  0.63473128  0.65257702  0.54328826  1
+  O  O10  1  0.38367073  0.89492562  0.27431558  1
+  O  O11  1  0.65257689  0.63473127  0.04328815  1
+  O  O12  1  0.34742297  0.36526856  0.95671196  1
+  O  O13  1  0.61632919  0.10507466  0.72568400  1
+  O  O14  1  0.36526866  0.34742295  0.45671179  1
+  O  O15  1  0.10507455  0.61632955  0.22568386  1
+  O  O16  1  0.18517679  0.04637388  0.86978807  1
+  O  O17  1  0.04637363  0.18517684  0.36978808  1

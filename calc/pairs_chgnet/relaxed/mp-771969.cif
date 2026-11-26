@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Li2CuCSO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.31859915
+_cell_length_b   5.07864004
+_cell_length_c   8.80927279
+_cell_angle_alpha   85.19054658
+_cell_angle_beta   89.99994029
+_cell_angle_gamma   90.00003033
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2CuCSO7
+_chemical_formula_sum   'Li4 Cu2 C2 S2 O14'
+_cell_volume   281.69326530
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.02166086  0.81084796  0.80978075  1
+  Li  Li1  1  0.47834073  0.81084819  0.80978133  1
+  Li  Li2  1  0.52165986  0.18914760  0.19021820  1
+  Li  Li3  1  0.97833833  0.18914801  0.19021862  1
+  Cu  Cu4  1  0.25000097  0.24048974  0.64494225  1
+  Cu  Cu5  1  0.74999895  0.75951315  0.35505674  1
+  C  C6  1  0.25000022  0.29851967  0.94163746  1
+  C  C7  1  0.74999975  0.70145375  0.05838871  1
+  S  S8  1  0.75000075  0.28320115  0.57415586  1
+  S  S9  1  0.24999930  0.71680223  0.42583809  1
+  O  O10  1  0.75000101  0.74210309  0.91301503  1
+  O  O11  1  0.25000076  0.08775526  0.86095041  1
+  O  O12  1  0.25000118  0.52829003  0.86903649  1
+  O  O13  1  0.93671748  0.18273402  0.66570360  1
+  O  O14  1  0.56328384  0.18272839  0.66570195  1
+  O  O15  1  0.24999718  0.80882968  0.58013894  1
+  O  O16  1  0.74999804  0.58094349  0.56296501  1
+  O  O17  1  0.25000197  0.41906206  0.43703728  1
+  O  O18  1  0.75000323  0.19117713  0.41986590  1
+  O  O19  1  0.43671474  0.81727483  0.33430029  1
+  O  O20  1  0.06328397  0.81726944  0.33429899  1
+  O  O21  1  0.74999866  0.47171965  0.13095621  1
+  O  O22  1  0.74999938  0.91224296  0.13904754  1
+  O  O23  1  0.24999897  0.25789849  0.08696445  1

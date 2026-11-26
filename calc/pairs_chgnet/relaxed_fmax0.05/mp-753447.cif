@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_LiMn(SiO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.70771488
+_cell_length_b   6.70688917
+_cell_length_c   5.32453749
+_cell_angle_alpha   73.30046563
+_cell_angle_beta   106.70536634
+_cell_angle_gamma   96.92038075
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiMn(SiO3)2
+_chemical_formula_sum   'Li2 Mn2 Si4 O12'
+_cell_volume   219.56635681
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.25361781  0.25363534  0.25001092  1
+  Li  Li1  1  0.74638219  0.74636461  0.74998906  1
+  Mn  Mn2  1  0.10461817  0.10450161  0.75006256  1
+  Mn  Mn3  1  0.89538184  0.89549844  0.24993750  1
+  Si  Si4  1  0.20317793  0.61379893  0.76289135  1
+  Si  Si5  1  0.38620163  0.79676430  0.26295778  1
+  Si  Si6  1  0.61379840  0.20323566  0.73704223  1
+  Si  Si7  1  0.79682200  0.38620103  0.23710862  1
+  O  O8  1  0.02374654  0.79503944  0.63670295  1
+  O  O9  1  0.11239959  0.37637973  0.83722612  1
+  O  O10  1  0.20500252  0.97622899  0.13681919  1
+  O  O11  1  0.34785785  0.65051718  0.55183937  1
+  O  O12  1  0.37643067  0.11238872  0.66278410  1
+  O  O13  1  0.34944665  0.65215103  0.05178175  1
+  O  O14  1  0.65055334  0.34784902  0.94821821  1
+  O  O15  1  0.62356925  0.88761125  0.33721588  1
+  O  O16  1  0.65214218  0.34948280  0.44816067  1
+  O  O17  1  0.79499752  0.02377104  0.86318078  1
+  O  O18  1  0.88760036  0.62362022  0.16277372  1
+  O  O19  1  0.97625356  0.20496067  0.36329725  1

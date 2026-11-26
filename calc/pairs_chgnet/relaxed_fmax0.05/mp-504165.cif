@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_NiPO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.80665100
+_cell_length_b   5.75467569
+_cell_length_c   9.93612279
+_cell_angle_alpha   89.99999955
+_cell_angle_beta   89.99999846
+_cell_angle_gamma   89.99999984
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NiPO4
+_chemical_formula_sum   'Ni4 P4 O16'
+_cell_volume   274.84028723
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ni  Ni0  1  0.45417254  0.75000006  0.22924989  1
+  Ni  Ni1  1  0.95417278  0.25000006  0.27075011  1
+  Ni  Ni2  1  0.04582723  0.74999997  0.72924991  1
+  Ni  Ni3  1  0.54582737  0.25000003  0.77075006  1
+  P  P4  1  0.39353916  0.25000019  0.09321143  1
+  P  P5  1  0.89353918  0.75000000  0.40678867  1
+  P  P6  1  0.10646081  0.24999990  0.59321139  1
+  P  P7  1  0.60646079  0.74999990  0.90678863  1
+  O  O8  1  0.67392497  0.74999997  0.05808597  1
+  O  O9  1  0.70955905  0.24999998  0.11012169  1
+  O  O10  1  0.24545022  0.04042152  0.16510161  1
+  O  O11  1  0.24545092  0.45957822  0.16510154  1
+  O  O12  1  0.74545060  0.54042162  0.33489844  1
+  O  O13  1  0.74545100  0.95957832  0.33489839  1
+  O  O14  1  0.20955916  0.74999997  0.38987833  1
+  O  O15  1  0.17392511  0.25000010  0.44191403  1
+  O  O16  1  0.82607489  0.74999994  0.55808595  1
+  O  O17  1  0.79044086  0.25000000  0.61012168  1
+  O  O18  1  0.25454908  0.04042175  0.66510158  1
+  O  O19  1  0.25454948  0.45957841  0.66510159  1
+  O  O20  1  0.75454939  0.54042158  0.83489841  1
+  O  O21  1  0.75454948  0.95957853  0.83489833  1
+  O  O22  1  0.29044098  0.75000002  0.88987835  1
+  O  O23  1  0.32607493  0.24999999  0.94191401  1

@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_LiCrAsCO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.46900274
+_cell_length_b   5.26343165
+_cell_length_c   8.85497330
+_cell_angle_alpha   86.64993786
+_cell_angle_beta   89.99999551
+_cell_angle_gamma   89.99999456
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiCrAsCO7
+_chemical_formula_sum   'Li2 Cr2 As2 C2 O14'
+_cell_volume   300.98911803
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.45251690  0.75779848  0.81155068  1
+  Li  Li1  1  0.95251693  0.24220150  0.18844928  1
+  Cr  Cr2  1  0.25907321  0.20182446  0.66033999  1
+  Cr  Cr3  1  0.75907307  0.79817623  0.33966029  1
+  As  As4  1  0.76348878  0.28215741  0.56911048  1
+  As  As5  1  0.26348858  0.71784249  0.43088951  1
+  C  C6  1  0.24323174  0.25929604  0.93100537  1
+  C  C7  1  0.74323198  0.74070506  0.06899451  1
+  O  O8  1  0.69500221  0.70175606  0.93728889  1
+  O  O9  1  0.26409032  0.03642801  0.87371609  1
+  O  O10  1  0.27226589  0.44598020  0.82404147  1
+  O  O11  1  0.96849376  0.19527816  0.68312989  1
+  O  O12  1  0.55623838  0.18244232  0.67688318  1
+  O  O13  1  0.27269361  0.84928038  0.60471099  1
+  O  O14  1  0.75514002  0.60777401  0.53218056  1
+  O  O15  1  0.25513977  0.39222602  0.46781936  1
+  O  O16  1  0.77269367  0.15071949  0.39528918  1
+  O  O17  1  0.05623821  0.81755734  0.32311661  1
+  O  O18  1  0.46849366  0.80472206  0.31687022  1
+  O  O19  1  0.77226570  0.55401971  0.17595891  1
+  O  O20  1  0.76409056  0.96357151  0.12628503  1
+  O  O21  1  0.19500296  0.29824300  0.06270950  1

@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Li3CuAsCO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.45602468
+_cell_length_b   5.16027381
+_cell_length_c   8.60186303
+_cell_angle_alpha   84.72213095
+_cell_angle_beta   89.99999842
+_cell_angle_gamma   89.99999591
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li3CuAsCO7
+_chemical_formula_sum   'Li6 Cu2 As2 C2 O14'
+_cell_volume   285.35485109
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.74999985  0.18682833  0.92215852  1
+  Li  Li1  1  0.98144078  0.77975615  0.71954497  1
+  Li  Li2  1  0.51855996  0.77975588  0.71954490  1
+  Li  Li3  1  0.48143998  0.22024399  0.28045527  1
+  Li  Li4  1  0.01855909  0.22024455  0.28045478  1
+  Li  Li5  1  0.25000021  0.81317096  0.07784178  1
+  Cu  Cu6  1  0.25000022  0.22569709  0.67994128  1
+  Cu  Cu7  1  0.74999958  0.77430349  0.32005876  1
+  As  As8  1  0.75000022  0.31007417  0.58000664  1
+  As  As9  1  0.24999976  0.68992565  0.41999323  1
+  C  C10  1  0.24999988  0.34368204  0.98554830  1
+  C  C11  1  0.75000024  0.65631774  0.01445242  1
+  O  O12  1  0.75000013  0.68385264  0.86310666  1
+  O  O13  1  0.25000004  0.12970285  0.91324675  1
+  O  O14  1  0.24999989  0.56862690  0.90930408  1
+  O  O15  1  0.94950735  0.19087911  0.70178145  1
+  O  O16  1  0.55049288  0.19087939  0.70178147  1
+  O  O17  1  0.75000067  0.64904310  0.55272448  1
+  O  O18  1  0.25000050  0.79617665  0.60169687  1
+  O  O19  1  0.74999969  0.20382276  0.39830326  1
+  O  O20  1  0.24999975  0.35095672  0.44727533  1
+  O  O21  1  0.44950657  0.80912077  0.29821796  1
+  O  O22  1  0.05049241  0.80912112  0.29821865  1
+  O  O23  1  0.75000057  0.43137287  0.09069574  1
+  O  O24  1  0.74999997  0.87029712  0.08675334  1
+  O  O25  1  0.24999983  0.31614788  0.13689314  1

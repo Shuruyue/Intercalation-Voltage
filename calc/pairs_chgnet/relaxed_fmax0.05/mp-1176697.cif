@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_LiFePCO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.15875181
+_cell_length_b   6.32375598
+_cell_length_c   8.89955211
+_cell_angle_alpha   86.95636916
+_cell_angle_beta   87.47744676
+_cell_angle_gamma   86.93591533
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiFePCO7
+_chemical_formula_sum   'Li2 Fe2 P2 C2 O14'
+_cell_volume   289.25638838
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.29912405  0.54473213  0.27761132  1
+  Li  Li1  1  0.70087596  0.45526785  0.72238870  1
+  Fe  Fe2  1  0.79058754  0.75364229  0.14744714  1
+  Fe  Fe3  1  0.20941255  0.24635764  0.85255293  1
+  P  P4  1  0.69292020  0.25801277  0.07166738  1
+  P  P5  1  0.30707962  0.74198722  0.92833268  1
+  C  C6  1  0.73600991  0.71958363  0.43327922  1
+  C  C7  1  0.26398999  0.28041658  0.56672097  1
+  O  O8  1  0.53800860  0.76676004  0.34970549  1
+  O  O9  1  0.95845440  0.70105731  0.36077067  1
+  O  O10  1  0.29084601  0.30677258  0.42637605  1
+  O  O11  1  0.68495967  0.44673082  0.17622995  1
+  O  O12  1  0.81466857  0.05965809  0.15330003  1
+  O  O13  1  0.14803363  0.68460472  0.07709655  1
+  O  O14  1  0.40988425  0.22144645  0.03099041  1
+  O  O15  1  0.59011568  0.77855358  0.96900950  1
+  O  O16  1  0.85196643  0.31539500  0.92290340  1
+  O  O17  1  0.31504019  0.55326928  0.82376994  1
+  O  O18  1  0.18533139  0.94034179  0.84670010  1
+  O  O19  1  0.70915388  0.69322756  0.57362375  1
+  O  O20  1  0.46199157  0.23324015  0.65029451  1
+  O  O21  1  0.04154587  0.29894257  0.63922935  1

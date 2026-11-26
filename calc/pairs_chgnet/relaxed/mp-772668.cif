@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Li3MnSiCO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.06352529
+_cell_length_b   8.55379814
+_cell_length_c   6.29960600
+_cell_angle_alpha   90.00043660
+_cell_angle_beta   90.00002179
+_cell_angle_gamma   86.39990167
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li3MnSiCO7
+_chemical_formula_sum   'Li6 Mn2 Si2 C2 O14'
+_cell_volume   272.31244767
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.77191667  0.11753226  0.24999815  1
+  Li  Li1  1  0.22807854  0.88247565  0.75000205  1
+  Li  Li2  1  0.25512360  0.28020065  0.02948354  1
+  Li  Li3  1  0.25512334  0.28020242  0.47051215  1
+  Li  Li4  1  0.74488562  0.71980757  0.52948802  1
+  Li  Li5  1  0.74488493  0.71980888  0.97051595  1
+  Mn  Mn6  1  0.18988564  0.66862884  0.25000345  1
+  Mn  Mn7  1  0.81011326  0.33136044  0.74999670  1
+  Si  Si8  1  0.71673551  0.42338883  0.24999771  1
+  Si  Si9  1  0.28326948  0.57660973  0.75000176  1
+  C  C10  1  0.71826949  0.03139397  0.75000156  1
+  C  C11  1  0.28171969  0.96860752  0.24999859  1
+  O  O12  1  0.37654111  0.10587299  0.24999825  1
+  O  O13  1  0.62347553  0.89412115  0.75000215  1
+  O  O14  1  0.96656405  0.05324096  0.75000482  1
+  O  O15  1  0.03342282  0.94677214  0.24999579  1
+  O  O16  1  0.55183070  0.15648375  0.74999779  1
+  O  O17  1  0.44814490  0.84350898  0.25000251  1
+  O  O18  1  0.39294402  0.43841201  0.24999989  1
+  O  O19  1  0.60706135  0.56157983  0.75000085  1
+  O  O20  1  0.17640853  0.40002143  0.74999908  1
+  O  O21  1  0.82360077  0.59997843  0.25000142  1
+  O  O22  1  0.83532582  0.31023952  0.05360630  1
+  O  O23  1  0.83532458  0.31023960  0.44638865  1
+  O  O24  1  0.16467676  0.68975697  0.55361058  1
+  O  O25  1  0.16467633  0.68975639  0.94639431  1

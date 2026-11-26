@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Na2CuAsCO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.66141286
+_cell_length_b   5.28939394
+_cell_length_c   9.20019318
+_cell_angle_alpha   89.02846456
+_cell_angle_beta   89.99999716
+_cell_angle_gamma   90.00000311
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2CuAsCO7
+_chemical_formula_sum   'Na4 Cu2 As2 C2 O14'
+_cell_volume   324.12070337
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.50481294  0.76879397  0.76473841  1
+  Na  Na1  1  0.99518687  0.76879385  0.76473803  1
+  Na  Na2  1  0.49518737  0.23120641  0.23526189  1
+  Na  Na3  1  0.00481268  0.23120622  0.23526196  1
+  Cu  Cu4  1  0.25000035  0.22015156  0.64804469  1
+  Cu  Cu5  1  0.74999908  0.77984696  0.35195493  1
+  As  As6  1  0.75000019  0.30628980  0.57212904  1
+  As  As7  1  0.25000009  0.69370798  0.42787222  1
+  C  C8  1  0.24999998  0.27901834  0.92305362  1
+  C  C9  1  0.74999990  0.72098354  0.07694553  1
+  O  O10  1  0.75000002  0.71614388  0.94006212  1
+  O  O11  1  0.25000004  0.06375206  0.85341691  1
+  O  O12  1  0.25000001  0.47700671  0.83927121  1
+  O  O13  1  0.95412484  0.22073098  0.67739746  1
+  O  O14  1  0.54587525  0.22073124  0.67739735  1
+  O  O15  1  0.25000014  0.83051586  0.59398233  1
+  O  O16  1  0.75000220  0.63668683  0.55288980  1
+  O  O17  1  0.24999948  0.36331179  0.44710875  1
+  O  O18  1  0.74999998  0.16947973  0.40601865  1
+  O  O19  1  0.45412448  0.77926976  0.32260291  1
+  O  O20  1  0.04587427  0.77926925  0.32260428  1
+  O  O21  1  0.74999992  0.52299506  0.16072774  1
+  O  O22  1  0.74999993  0.93624887  0.14658346  1
+  O  O23  1  0.24999999  0.28385926  0.05993674  1

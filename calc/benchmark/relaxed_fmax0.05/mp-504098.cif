@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_CoPO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.76609669
+_cell_length_b   5.82195311
+_cell_length_c   9.93161510
+_cell_angle_alpha   90.00000217
+_cell_angle_beta   89.99999932
+_cell_angle_gamma   89.99999845
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CoPO4
+_chemical_formula_sum   'Co4 P4 O16'
+_cell_volume   275.58237095
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Co  Co0  1  0.45372488  0.74999997  0.22084629  1
+  Co  Co1  1  0.95372512  0.24999998  0.27915376  1
+  Co  Co2  1  0.04627525  0.74999994  0.72084616  1
+  Co  Co3  1  0.54627522  0.24999973  0.77915378  1
+  P  P4  1  0.41223190  0.24999996  0.09710042  1
+  P  P5  1  0.91223174  0.75000010  0.40289963  1
+  P  P6  1  0.08776825  0.25000003  0.59710035  1
+  P  P7  1  0.58776818  0.74999989  0.90289960  1
+  O  O8  1  0.65386764  0.74999964  0.05462108  1
+  O  O9  1  0.73073230  0.25000020  0.11798526  1
+  O  O10  1  0.25987030  0.04402508  0.16966919  1
+  O  O11  1  0.25987011  0.45597483  0.16966911  1
+  O  O12  1  0.75987020  0.54402517  0.33033105  1
+  O  O13  1  0.75987029  0.95597501  0.33033076  1
+  O  O14  1  0.23073237  0.74999989  0.38201486  1
+  O  O15  1  0.15386788  0.25000031  0.44537883  1
+  O  O16  1  0.84613211  0.75000132  0.55462112  1
+  O  O17  1  0.76926767  0.24999878  0.61798511  1
+  O  O18  1  0.24013024  0.04402528  0.66966908  1
+  O  O19  1  0.24012942  0.45597510  0.66966907  1
+  O  O20  1  0.74012955  0.54402498  0.83033081  1
+  O  O21  1  0.74012991  0.95597481  0.83033099  1
+  O  O22  1  0.26926733  0.74999999  0.88201488  1
+  O  O23  1  0.34613217  0.25000000  0.94537883  1

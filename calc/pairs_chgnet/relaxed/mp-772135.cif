@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Na2FeSiCO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.54983017
+_cell_length_b   5.27354115
+_cell_length_c   9.16655545
+_cell_angle_alpha   89.06368302
+_cell_angle_beta   89.99999753
+_cell_angle_gamma   90.00000315
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2FeSiCO7
+_chemical_formula_sum   'Na4 Fe2 Si2 C2 O14'
+_cell_volume   316.57787220
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.50855578  0.75408349  0.76206197  1
+  Na  Na1  1  0.99144428  0.75408338  0.76206195  1
+  Na  Na2  1  0.49144444  0.24591659  0.23793803  1
+  Na  Na3  1  0.00855560  0.24591655  0.23793808  1
+  Fe  Fe4  1  0.24999974  0.20721088  0.63908795  1
+  Fe  Fe5  1  0.75000003  0.79278893  0.36091191  1
+  Si  Si6  1  0.74999994  0.29244282  0.57237063  1
+  Si  Si7  1  0.25000018  0.70755702  0.42762935  1
+  C  C8  1  0.25000000  0.26422834  0.91978811  1
+  C  C9  1  0.74999999  0.73577178  0.08021111  1
+  O  O10  1  0.75000011  0.70415802  0.94408093  1
+  O  O11  1  0.25000010  0.04250184  0.85988276  1
+  O  O12  1  0.24999996  0.45455326  0.82584068  1
+  O  O13  1  0.95353103  0.21417663  0.66655748  1
+  O  O14  1  0.54646895  0.21417615  0.66655750  1
+  O  O15  1  0.24999997  0.85116964  0.58491295  1
+  O  O16  1  0.75000031  0.60459682  0.54573818  1
+  O  O17  1  0.24999987  0.39540312  0.45426201  1
+  O  O18  1  0.75000010  0.14883051  0.41508697  1
+  O  O19  1  0.45353084  0.78582391  0.33344236  1
+  O  O20  1  0.04646894  0.78582330  0.33344281  1
+  O  O21  1  0.74999993  0.54544700  0.17415959  1
+  O  O22  1  0.74999998  0.95749793  0.14011756  1
+  O  O23  1  0.24999993  0.29584201  0.05591922  1

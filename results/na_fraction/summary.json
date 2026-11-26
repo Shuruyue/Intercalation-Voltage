@@ -1,0 +1,52 @@
+{
+ "what": "Na-fraction curve: Na data added to the Li training set, at random or farthest first",
+ "fracs": [
+  0.0,
+  0.05,
+  0.1,
+  0.25,
+  0.5
+ ],
+ "seeds_random": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "outer": "GroupKFold(5) by host over the 327 Na reactions",
+ "n_pool_hosts_per_fold": [
+  117,
+  117,
+  118,
+  116,
+  116
+ ],
+ "mae_sd_note": "standard deviation over the 5 random seeds (ddof 1); 0 for farthest, a single run",
+ "checks": {
+  "frac0_equals_li_to_na_mae": {
+   "now": [
+    0.5754972782162818
+   ],
+   "stored": 0.5754972782162817,
+   "ok": true
+  },
+  "no_missing_values": true
+ },
+ "versions": {
+  "python": "3.12.16",
+  "numpy": "2.5.3",
+  "scikit-learn": "1.9.1",
+  "pymatgen": "2026.10.24",
+  "chgnet": "0.4.2",
+  "torch": "2.11.0+cu128",
+  "gpaw": null,
+  "chgnet_model": null
+ },
+ "commit": {
+  "head": "b5d487c2fc27ca7c907cf373d24a6357698c7c78",
+  "uncommitted_changes": true
+ },
+ "finished_utc": "2026-11-26T08:55:53+00:00",
+ "seconds": 504.4794681072235
+}

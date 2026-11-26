@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_LiCoO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   2.82948732
+_cell_length_b   2.82948730
+_cell_length_c   4.98099757
+_cell_angle_alpha   73.49923372
+_cell_angle_beta   73.49923356
+_cell_angle_gamma   60.00000160
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiCoO2
+_chemical_formula_sum   'Li1 Co1 O2'
+_cell_volume   32.62506114
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Co  Co0  1  0.49999999  0.50000002  0.50000001  1
+  Li  Li1  1  1.00000002  1.00000000  -0.00000008  1
+  O  O2  1  0.24110897  0.24110892  0.27667321  1
+  O  O3  1  0.75889103  0.75889106  0.72332686  1

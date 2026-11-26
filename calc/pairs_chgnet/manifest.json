@@ -1,0 +1,5271 @@
+{
+ "source": "Materials Project (materials.insertion_electrodes, materials.summary), CC BY 4.0",
+ "retrieved_utc": "2026-11-26T02:02:37Z",
+ "n_battery_ids": 240,
+ "n_battery_ids_found": 164,
+ "trial": {
+  "LiCoO2": "mp-22526",
+  "CoO2-O1": "mp-32686"
+ },
+ "pairs": [
+  {
+   "pair": 0,
+   "na_row": 30,
+   "li_row": 29,
+   "note": "",
+   "battery_id_na": "mp-25225_Na",
+   "battery_id_li": "mp-18713_Li",
+   "na_charged_formula": "Ba2(CuO2)3",
+   "na_discharged_formula": "Ba2Na(CuO2)3",
+   "na_charged_id": "mp-25225",
+   "na_discharged_id": "mp-6496",
+   "li_charged_formula": "Ba2(CuO2)3",
+   "li_discharged_formula": "Ba2Li(CuO2)3",
+   "li_charged_id": "mp-25225",
+   "li_discharged_id": "mp-18713",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 1,
+   "na_row": 87,
+   "li_row": 86,
+   "note": "",
+   "battery_id_na": "mp-23621_Na",
+   "battery_id_li": "mp-504324_Li",
+   "na_charged_formula": "Bi(PO3)4",
+   "na_discharged_formula": "NaBi(PO3)4",
+   "na_charged_id": "mp-26574",
+   "na_discharged_id": "mp-23621",
+   "li_charged_formula": "Bi(PO3)4",
+   "li_discharged_formula": "LiBi(PO3)4",
+   "li_charged_id": "mp-504324",
+   "li_discharged_id": "mp-673098",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 2,
+   "na_row": 173,
+   "li_row": 172,
+   "note": "",
+   "battery_id_na": "mp-699583_Na",
+   "battery_id_li": "mp-699599_Li",
+   "na_charged_formula": "Ca9Co(PO4)7",
+   "na_discharged_formula": "NaCa9Co(PO4)7",
+   "na_charged_id": "mp-780573",
+   "na_discharged_id": "mp-562419",
+   "li_charged_formula": "Ca9Co(PO4)7",
+   "li_discharged_formula": "LiCa9Co(PO4)7",
+   "li_charged_id": "mp-780573",
+   "li_discharged_id": "mp-699599",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 3,
+   "na_row": 248,
+   "li_row": 247,
+   "note": "",
+   "battery_id_na": "mp-25658_Na",
+   "battery_id_li": "mp-540203_Li",
+   "na_charged_formula": "Co2P3O10",
+   "na_discharged_formula": "NaCo2P3O10",
+   "na_charged_id": "mp-540204",
+   "na_discharged_id": "mp-759675",
+   "li_charged_formula": "Co2P3O10",
+   "li_discharged_formula": "LiCo2P3O10",
+   "li_charged_id": "mp-540204",
+   "li_discharged_id": "mp-22042",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 4,
+   "na_row": 316,
+   "li_row": 315,
+   "note": "",
+   "battery_id_na": "mp-619196_Na",
+   "battery_id_li": "mp-1176783_Li",
+   "na_charged_formula": "CoPO4",
+   "na_discharged_formula": "NaCoPO4",
+   "na_charged_id": "mp-2761326",
+   "na_discharged_id": "mp-562796",
+   "li_charged_formula": "CoPO4",
+   "li_discharged_formula": "LiCoPO4",
+   "li_charged_id": "mp-1178446",
+   "li_discharged_id": "mp-758373",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 5,
+   "na_row": 343,
+   "li_row": 341,
+   "note": "",
+   "battery_id_na": "mp-19367_Na",
+   "battery_id_li": "mp-18727_Li",
+   "na_charged_formula": "Cr(SiO3)2",
+   "na_discharged_formula": "NaCr(SiO3)2",
+   "na_charged_id": "mp-25238",
+   "na_discharged_id": "mp-19367",
+   "li_charged_formula": "Cr(SiO3)2",
+   "li_discharged_formula": "LiCr(SiO3)2",
+   "li_charged_id": "mp-25238",
+   "li_discharged_id": "mp-18727",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 6,
+   "na_row": 361,
+   "li_row": 359,
+   "note": "",
+   "battery_id_na": "mp-1040460_Na",
+   "battery_id_li": "mp-1013922_Li",
+   "na_charged_formula": "Cr2P2O9",
+   "na_discharged_formula": "NaCr2P2O9",
+   "na_charged_id": "mp-1040982",
+   "na_discharged_id": "mp-1040460",
+   "li_charged_formula": "Cr2P2O9",
+   "li_discharged_formula": "LiCr2P2O9",
+   "li_charged_id": "mp-1040982",
+   "li_discharged_id": "mp-1013922",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 7,
+   "na_row": 391,
+   "li_row": 390,
+   "note": "",
+   "battery_id_na": "mp-1101719_Na",
+   "battery_id_li": "mp-699330_Li",
+   "na_charged_formula": "Cr3O8",
+   "na_discharged_formula": "NaCr3O8",
+   "na_charged_id": "mp-2220540",
+   "na_discharged_id": "mp-1101719",
+   "li_charged_formula": "Cr3O8",
+   "li_discharged_formula": "LiCr3O8",
+   "li_charged_id": "mp-2220540",
+   "li_discharged_id": "mp-674219",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 8,
+   "na_row": 462,
+   "li_row": 459,
+   "note": "",
+   "battery_id_na": "mp-1041961_Na",
+   "battery_id_li": "mp-1176774_Li",
+   "na_charged_formula": "CrO2",
+   "na_discharged_formula": "NaCr2O4",
+   "na_charged_id": "mp-1041961",
+   "na_discharged_id": "mp-1101673",
+   "li_charged_formula": "CrO2",
+   "li_discharged_formula": "LiCr2O4",
+   "li_charged_id": "mp-714929",
+   "li_discharged_id": "mp-1176774",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 9,
+   "na_row": 479,
+   "li_row": 477,
+   "note": "",
+   "battery_id_na": "mp-24925_Na",
+   "battery_id_li": "mp-1101597_Li",
+   "na_charged_formula": "CrP2O7",
+   "na_discharged_formula": "NaCrP2O7",
+   "na_charged_id": "mp-26974",
+   "na_discharged_id": "mp-17142",
+   "li_charged_formula": "CrP2O7",
+   "li_discharged_formula": "LiCrP2O7",
+   "li_charged_id": "mp-26778",
+   "li_discharged_id": "mp-1568351",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 10,
+   "na_row": 499,
+   "li_row": 496,
+   "note": "",
+   "battery_id_na": "mp-1238795_Na",
+   "battery_id_li": "mp-1045358_Li",
+   "na_charged_formula": "CrS2",
+   "na_discharged_formula": "Na(CrS2)2",
+   "na_charged_id": "mp-755263",
+   "na_discharged_id": "mp-1238795",
+   "li_charged_formula": "CrS2",
+   "li_discharged_formula": "Li(CrS2)2",
+   "li_charged_id": "mp-1442954",
+   "li_discharged_id": "mp-1045358",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 11,
+   "na_row": 520,
+   "li_row": 519,
+   "note": "",
+   "battery_id_na": "mp-1111822_Na",
+   "battery_id_li": "mp-1111847_Li",
+   "na_charged_formula": "Cs2MoBr6",
+   "na_discharged_formula": "Cs2NaMoBr6",
+   "na_charged_id": "mp-1207229",
+   "na_discharged_id": "mp-1111822",
+   "li_charged_formula": "Cs2MoBr6",
+   "li_discharged_formula": "Cs2LiMoBr6",
+   "li_charged_id": "mp-1207229",
+   "li_discharged_id": "mp-1111847",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 12,
+   "na_row": 523,
+   "li_row": 522,
+   "note": "",
+   "battery_id_na": "mp-1111434_Na",
+   "battery_id_li": "mp-1110989_Li",
+   "na_charged_formula": "Cs2MoCl6",
+   "na_discharged_formula": "Cs2NaMoCl6",
+   "na_charged_id": "mp-570990",
+   "na_discharged_id": "mp-1111434",
+   "li_charged_formula": "Cs2MoCl6",
+   "li_discharged_formula": "Cs2LiMoCl6",
+   "li_charged_id": "mp-570990",
+   "li_discharged_id": "mp-1110989",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 13,
+   "na_row": 527,
+   "li_row": 526,
+   "note": "",
+   "battery_id_na": "mp-1112142_Na",
+   "battery_id_li": "mp-1111835_Li",
+   "na_charged_formula": "Cs2SbBr6",
+   "na_discharged_formula": "Cs2NaSbBr6",
+   "na_charged_id": "mp-28269",
+   "na_discharged_id": "mp-1112142",
+   "li_charged_formula": "Cs2SbBr6",
+   "li_discharged_formula": "Cs2LiSbBr6",
+   "li_charged_id": "mp-28269",
+   "li_discharged_id": "mp-1111835",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 14,
+   "na_row": 532,
+   "li_row": 531,
+   "note": "",
+   "battery_id_na": "mp-1184201_Na",
+   "battery_id_li": "mp-1111439_Li",
+   "na_charged_formula": "Cs2SbCl6",
+   "na_discharged_formula": "Cs2NaSbCl6",
+   "na_charged_id": "mp-1184201",
+   "na_discharged_id": "mp-989514",
+   "li_charged_formula": "Cs2SbCl6",
+   "li_discharged_formula": "Cs2LiSbCl6",
+   "li_charged_id": "mp-1184201",
+   "li_discharged_id": "mp-1111439",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 15,
+   "na_row": 540,
+   "li_row": 539,
+   "note": "",
+   "battery_id_na": "mp-759981_Na",
+   "battery_id_li": "mp-759435_Li",
+   "na_charged_formula": "Cu(PO3)3",
+   "na_discharged_formula": "NaCu(PO3)3",
+   "na_charged_id": "mp-779530",
+   "na_discharged_id": "mp-759981",
+   "li_charged_formula": "Cu(PO3)3",
+   "li_discharged_formula": "LiCu(PO3)3",
+   "li_charged_id": "mp-766254",
+   "li_discharged_id": "mp-759435",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 16,
+   "na_row": 576,
+   "li_row": 575,
+   "note": "",
+   "battery_id_na": "mp-25205_Na",
+   "battery_id_li": "mp-25205_Li",
+   "na_charged_formula": "Cu5(Si2O7)2",
+   "na_discharged_formula": "Na2Cu5(Si2O7)2",
+   "na_charged_id": "mp-25205",
+   "na_discharged_id": "mp-573024",
+   "li_charged_formula": "Cu5(Si2O7)2",
+   "li_discharged_formula": "Li2Cu5(Si2O7)2",
+   "li_charged_id": "mp-25205",
+   "li_discharged_id": "mp-554014",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 17,
+   "na_row": 579,
+   "li_row": 578,
+   "note": "",
+   "battery_id_na": "mp-26304_Na",
+   "battery_id_li": "mp-26303_Li",
+   "na_charged_formula": "Cu9(PO4)8",
+   "na_discharged_formula": "Na6Cu9(PO4)8",
+   "na_charged_id": "mp-26304",
+   "na_discharged_id": "mp-560368",
+   "li_charged_formula": "Cu9(PO4)8",
+   "li_discharged_formula": "Li6Cu9(PO4)8",
+   "li_charged_id": "mp-26304",
+   "li_discharged_id": "mp-26303",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 18,
+   "na_row": 593,
+   "li_row": 591,
+   "note": "",
+   "battery_id_na": "mp-25378_Na",
+   "battery_id_li": "mp-25372_Li",
+   "na_charged_formula": "CuO2",
+   "na_discharged_formula": "NaCuO2",
+   "na_charged_id": "mp-25378",
+   "na_discharged_id": "mp-578606",
+   "li_charged_formula": "CuO2",
+   "li_discharged_formula": "LiCuO2",
+   "li_charged_id": "mp-25378",
+   "li_discharged_id": "mp-25372",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 19,
+   "na_row": 596,
+   "li_row": 595,
+   "note": "",
+   "battery_id_na": "mp-505090_Na",
+   "battery_id_li": "mp-18162_Li",
+   "na_charged_formula": "CuO",
+   "na_discharged_formula": "Na(CuO)2",
+   "na_charged_id": "mp-510752",
+   "na_discharged_id": "mp-505090",
+   "li_charged_formula": "CuO",
+   "li_discharged_formula": "Li(CuO)2",
+   "li_charged_id": "mp-510752",
+   "li_discharged_id": "mp-18162",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 20,
+   "na_row": 600,
+   "li_row": 599,
+   "note": "",
+   "battery_id_na": "mp-504265_Na",
+   "battery_id_li": "mp-25885_Li",
+   "na_charged_formula": "CuPO4",
+   "na_discharged_formula": "NaCuPO4",
+   "na_charged_id": "mp-504265",
+   "na_discharged_id": "mp-554777",
+   "li_charged_formula": "CuPO4",
+   "li_discharged_formula": "LiCuPO4",
+   "li_charged_id": "mp-25886",
+   "li_discharged_id": "mp-25885",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 21,
+   "na_row": 613,
+   "li_row": 612,
+   "note": "",
+   "battery_id_na": "mp-1043501_Na",
+   "battery_id_li": "mp-1043501_Li",
+   "na_charged_formula": "Fe(GeO3)2",
+   "na_discharged_formula": "NaFe(GeO3)2",
+   "na_charged_id": "mp-1043501",
+   "na_discharged_id": "mp-22614",
+   "li_charged_formula": "Fe(GeO3)2",
+   "li_discharged_formula": "LiFe(GeO3)2",
+   "li_charged_id": "mp-1043501",
+   "li_discharged_id": "mp-22173",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 22,
+   "na_row": 663,
+   "li_row": 662,
+   "note": "",
+   "battery_id_na": "mp-1101553_Na",
+   "battery_id_li": "mp-1101553_Li",
+   "na_charged_formula": "Fe3(PO4)4",
+   "na_discharged_formula": "Na3Fe3(PO4)4",
+   "na_charged_id": "mp-1101553",
+   "na_discharged_id": "mp-556540",
+   "li_charged_formula": "Fe3(PO4)4",
+   "li_discharged_formula": "Li3Fe3(PO4)4",
+   "li_charged_id": "mp-1101553",
+   "li_discharged_id": "mp-26807",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 23,
+   "na_row": 681,
+   "li_row": 679,
+   "note": "",
+   "battery_id_na": "mp-1040459_Na",
+   "battery_id_li": "mp-1013899_Li",
+   "na_charged_formula": "Fe3P3O13",
+   "na_discharged_formula": "NaFe3P3O13",
+   "na_charged_id": "mp-1356526",
+   "na_discharged_id": "mp-1040459",
+   "li_charged_formula": "Fe3P3O13",
+   "li_discharged_formula": "LiFe3P3O13",
+   "li_charged_id": "mp-1356526",
+   "li_discharged_id": "mp-1013899",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 24,
+   "na_row": 713,
+   "li_row": 712,
+   "note": "",
+   "battery_id_na": "mp-1178257_Na",
+   "battery_id_li": "mp-1178257_Li",
+   "na_charged_formula": "Fe7(PO4)8",
+   "na_discharged_formula": "Na8Fe7(PO4)8",
+   "na_charged_id": "mp-1178257",
+   "na_discharged_id": "mp-760263",
+   "li_charged_formula": "Fe7(PO4)8",
+   "li_discharged_formula": "Li8Fe7(PO4)8",
+   "li_charged_id": "mp-1178257",
+   "li_discharged_id": "mp-774835",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 25,
+   "na_row": 722,
+   "li_row": 721,
+   "note": "",
+   "battery_id_na": "mp-1178258_Na",
+   "battery_id_li": "mp-1178258_Li",
+   "na_charged_formula": "FeCSO7",
+   "na_discharged_formula": "NaFeCSO7",
+   "na_charged_id": "mp-1178258",
+   "na_discharged_id": "mp-768661",
+   "li_charged_formula": "FeCSO7",
+   "li_discharged_formula": "LiFeCSO7",
+   "li_charged_id": "mp-1178258",
+   "li_discharged_id": "mp-770901",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 26,
+   "na_row": 765,
+   "li_row": 764,
+   "note": "",
+   "battery_id_na": "mp-19226_Na",
+   "battery_id_li": "mp-1101554_Li",
+   "na_charged_formula": "FePO4",
+   "na_discharged_formula": "NaFePO4",
+   "na_charged_id": "mp-776288",
+   "na_discharged_id": "mp-19226",
+   "li_charged_formula": "FePO4",
+   "li_discharged_formula": "LiFePO4",
+   "li_charged_id": "mp-753395",
+   "li_discharged_id": "mp-19017",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 27,
+   "na_row": 774,
+   "li_row": 772,
+   "note": "",
+   "battery_id_na": "mp-1013797_Na",
+   "battery_id_li": "mp-1013795_Li",
+   "na_charged_formula": "Ge3(MoO6)2",
+   "na_discharged_formula": "Na3Ge3(MoO6)2",
+   "na_charged_id": "mp-1364316",
+   "na_discharged_id": "mp-1013797",
+   "li_charged_formula": "Ge3(MoO6)2",
+   "li_discharged_formula": "Li3Ge3(MoO6)2",
+   "li_charged_id": "mp-1364316",
+   "li_discharged_id": "mp-1013795",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 28,
+   "na_row": 811,
+   "li_row": 810,
+   "note": "",
+   "battery_id_na": "mp-1211950_Na",
+   "battery_id_li": "mp-1111927_Li",
+   "na_charged_formula": "K2CrF6",
+   "na_discharged_formula": "K2NaCrF6",
+   "na_charged_id": "mp-1211950",
+   "na_discharged_id": "mp-554252",
+   "li_charged_formula": "K2CrF6",
+   "li_discharged_formula": "K2LiCrF6",
+   "li_charged_id": "mp-1211950",
+   "li_discharged_id": "mp-1111927",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 29,
+   "na_row": 825,
+   "li_row": 824,
+   "note": "",
+   "battery_id_na": "mp-1110861_Na",
+   "battery_id_li": "mp-1110855_Li",
+   "na_charged_formula": "K2MoCl6",
+   "na_discharged_formula": "K2NaMoCl6",
+   "na_charged_id": "mp-27826",
+   "na_discharged_id": "mp-1110861",
+   "li_charged_formula": "K2MoCl6",
+   "li_discharged_formula": "K2LiMoCl6",
+   "li_charged_id": "mp-27826",
+   "li_discharged_id": "mp-1110855",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 30,
+   "na_row": 2053,
+   "li_row": 2052,
+   "note": "",
+   "battery_id_na": "mp-567904_Na",
+   "battery_id_li": "mp-705355_Li",
+   "na_charged_formula": "Mn(PO3)5",
+   "na_discharged_formula": "Na2Mn(PO3)5",
+   "na_charged_id": "mp-849736",
+   "na_discharged_id": "mp-553997",
+   "li_charged_formula": "Mn(PO3)5",
+   "li_discharged_formula": "Li2Mn(PO3)5",
+   "li_charged_id": "mp-849736",
+   "li_discharged_id": "mp-705355",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 31,
+   "na_row": 2064,
+   "li_row": 2061,
+   "note": "",
+   "battery_id_na": "mp-1142713_Na",
+   "battery_id_li": "mp-1142713_Li",
+   "na_charged_formula": "Mn(SiO3)2",
+   "na_discharged_formula": "NaMn(SiO3)2",
+   "na_charged_id": "mp-1142713",
+   "na_discharged_id": "mp-19349",
+   "li_charged_formula": "Mn(SiO3)2",
+   "li_discharged_formula": "LiMn(SiO3)2",
+   "li_charged_id": "mp-1142713",
+   "li_discharged_id": "mp-753447",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 32,
+   "na_row": 2074,
+   "li_row": 2073,
+   "note": "",
+   "battery_id_na": "mp-1101680_Na",
+   "battery_id_li": "mp-769450_Li",
+   "na_charged_formula": "Mn15O32",
+   "na_discharged_formula": "Na9Mn15O32",
+   "na_charged_id": "mp-776603",
+   "na_discharged_id": "mp-764537",
+   "li_charged_formula": "Mn15O32",
+   "li_discharged_formula": "Li9Mn15O32",
+   "li_charged_id": "mp-867971",
+   "li_discharged_id": "mp-769450",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 33,
+   "na_row": 2079,
+   "li_row": 2078,
+   "note": "",
+   "battery_id_na": "mp-764260_Na",
+   "battery_id_li": "mp-1177178_Li",
+   "na_charged_formula": "Mn21O40",
+   "na_discharged_formula": "Na9Mn21O40",
+   "na_charged_id": "mp-849596",
+   "na_discharged_id": "mp-761085",
+   "li_charged_formula": "Mn21O40",
+   "li_discharged_formula": "Li9Mn21O40",
+   "li_charged_id": "mp-849596",
+   "li_discharged_id": "mp-776365",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 34,
+   "na_row": 2114,
+   "li_row": 2111,
+   "note": "",
+   "battery_id_na": "mp-1040954_Na",
+   "battery_id_li": "mp-1040954_Li",
+   "na_charged_formula": "Mn2P2O9",
+   "na_discharged_formula": "NaMn2P2O9",
+   "na_charged_id": "mp-1040954",
+   "na_discharged_id": "mp-1099034",
+   "li_charged_formula": "Mn2P2O9",
+   "li_discharged_formula": "LiMn2P2O9",
+   "li_charged_id": "mp-1040954",
+   "li_discharged_id": "mp-1097049",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 35,
+   "na_row": 2187,
+   "li_row": 2184,
+   "note": "",
+   "battery_id_na": "mp-1012742_Na",
+   "battery_id_li": "mp-1013917_Li",
+   "na_charged_formula": "Mn3P3O13",
+   "na_discharged_formula": "NaMn3P3O13",
+   "na_charged_id": "mp-1047928",
+   "na_discharged_id": "mp-1012742",
+   "li_charged_formula": "Mn3P3O13",
+   "li_discharged_formula": "LiMn3P3O13",
+   "li_charged_id": "mp-1047928",
+   "li_discharged_id": "mp-1013917",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 36,
+   "na_row": 2272,
+   "li_row": 2271,
+   "note": "",
+   "battery_id_na": "mp-18999_Na",
+   "battery_id_li": "mp-769733_Li",
+   "na_charged_formula": "Mn7O12",
+   "na_discharged_formula": "NaMn7O12",
+   "na_charged_id": "mp-754430",
+   "na_discharged_id": "mp-18999",
+   "li_charged_formula": "Mn7O12",
+   "li_discharged_formula": "LiMn7O12",
+   "li_charged_id": "mp-754430",
+   "li_discharged_id": "mp-770641",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 37,
+   "na_row": 2279,
+   "li_row": 2278,
+   "note": "",
+   "battery_id_na": "mp-769958_Na",
+   "battery_id_li": "mp-769958_Li",
+   "na_charged_formula": "MnCSO7",
+   "na_discharged_formula": "Na2MnCSO7",
+   "na_charged_id": "mp-754649",
+   "na_discharged_id": "mp-771824",
+   "li_charged_formula": "MnCSO7",
+   "li_discharged_formula": "Li2MnCSO7",
+   "li_charged_id": "mp-754649",
+   "li_discharged_id": "mp-780526",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 38,
+   "na_row": 2300,
+   "li_row": 2299,
+   "note": "",
+   "battery_id_na": "mp-1176437_Na",
+   "battery_id_li": "mp-556560_Li",
+   "na_charged_formula": "MnF3",
+   "na_discharged_formula": "NaMnF3",
+   "na_charged_id": "mp-1176437",
+   "na_discharged_id": "mp-560242",
+   "li_charged_formula": "MnF3",
+   "li_discharged_formula": "LiMnF3",
+   "li_charged_id": "mp-556560",
+   "li_discharged_id": "mp-752938",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 39,
+   "na_row": 2347,
+   "li_row": 2333,
+   "note": "",
+   "battery_id_na": "mvc-11561_Na",
+   "battery_id_li": "mp-771583_Li",
+   "na_charged_formula": "MnO2",
+   "na_discharged_formula": "NaMn2O4",
+   "na_charged_id": "mp-644514",
+   "na_discharged_id": "mp-542710",
+   "li_charged_formula": "MnO2",
+   "li_discharged_formula": "LiMn2O4",
+   "li_charged_id": "mp-644514",
+   "li_discharged_id": "mp-1272804",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 40,
+   "na_row": 2348,
+   "li_row": 2337,
+   "note": "",
+   "battery_id_na": "mp-1016152_Na",
+   "battery_id_li": "mp-25542_Li",
+   "na_charged_formula": "MnO2",
+   "na_discharged_formula": "NaMnO2",
+   "na_charged_id": "mp-19326",
+   "na_discharged_id": "mp-1016152",
+   "li_charged_formula": "MnO2",
+   "li_discharged_formula": "LiMnO2",
+   "li_charged_id": "mp-25223",
+   "li_discharged_id": "mp-25542",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 41,
+   "na_row": 2356,
+   "li_row": 2354,
+   "note": "",
+   "battery_id_na": "mp-566311_Na",
+   "battery_id_li": "mp-1177902_Li",
+   "na_charged_formula": "MnP2O7",
+   "na_discharged_formula": "Na2MnP2O7",
+   "na_charged_id": "mp-771660",
+   "na_discharged_id": "mp-1198166",
+   "li_charged_formula": "MnP2O7",
+   "li_discharged_formula": "Li2MnP2O7",
+   "li_charged_id": "mp-757059",
+   "li_discharged_id": "mp-1177902",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 42,
+   "na_row": 2364,
+   "li_row": 2360,
+   "note": "",
+   "battery_id_na": "mp-1210501_Na",
+   "battery_id_li": "mp-772451_Li",
+   "na_charged_formula": "MnPO4",
+   "na_discharged_formula": "Na2Mn3(PO4)3",
+   "na_charged_id": "mp-768444",
+   "na_discharged_id": "mp-1210501",
+   "li_charged_formula": "MnPO4",
+   "li_discharged_formula": "Li2Mn3(PO4)3",
+   "li_charged_id": "mp-2767267",
+   "li_discharged_id": "mp-778864",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 43,
+   "na_row": 2365,
+   "li_row": 2363,
+   "note": "",
+   "battery_id_na": "mp-1101704_Na",
+   "battery_id_li": "mp-540474_Li",
+   "na_charged_formula": "MnPO4",
+   "na_discharged_formula": "NaMnPO4",
+   "na_charged_id": "mp-2767267",
+   "na_discharged_id": "mp-775855",
+   "li_charged_formula": "MnPO4",
+   "li_discharged_formula": "LiMnPO4",
+   "li_charged_id": "mp-2767267",
+   "li_discharged_id": "mp-18997",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 44,
+   "na_row": 2400,
+   "li_row": 2398,
+   "note": "",
+   "battery_id_na": "mp-1199740_Na",
+   "battery_id_li": "mp-1197196_Li",
+   "na_charged_formula": "Mo15Se19",
+   "na_discharged_formula": "Na2Mo15Se19",
+   "na_charged_id": "mp-568488",
+   "na_discharged_id": "mp-1199740",
+   "li_charged_formula": "Mo15Se19",
+   "li_discharged_formula": "Li2Mo15Se19",
+   "li_charged_id": "mp-568488",
+   "li_discharged_id": "mp-1197196",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 45,
+   "na_row": 2401,
+   "li_row": 2399,
+   "note": "",
+   "battery_id_na": "mp-1221553_Na",
+   "battery_id_li": "mp-1223482_Li",
+   "na_charged_formula": "Mo15Se19",
+   "na_discharged_formula": "Na3Mo15Se19",
+   "na_charged_id": "mp-570170",
+   "na_discharged_id": "mp-1221553",
+   "li_charged_formula": "Mo15Se19",
+   "li_discharged_formula": "Li3Mo15Se19",
+   "li_charged_id": "mp-570170",
+   "li_discharged_id": "mp-1223482",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 46,
+   "na_row": 2405,
+   "li_row": 2404,
+   "note": "",
+   "battery_id_na": "mp-1101595_Na",
+   "battery_id_li": "mp-1101595_Li",
+   "na_charged_formula": "Mo2(PO4)3",
+   "na_discharged_formula": "NaMo2(PO4)3",
+   "na_charged_id": "mp-32077",
+   "na_discharged_id": "mp-541674",
+   "li_charged_formula": "Mo2(PO4)3",
+   "li_discharged_formula": "LiMo2(PO4)3",
+   "li_charged_id": "mp-32077",
+   "li_discharged_id": "mp-585265",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 47,
+   "na_row": 2410,
+   "li_row": 2408,
+   "note": "",
+   "battery_id_na": "mp-1013843_Na",
+   "battery_id_li": "mp-1012668_Li",
+   "na_charged_formula": "Mo2P2O9",
+   "na_discharged_formula": "NaMo2P2O9",
+   "na_charged_id": "mp-1040930",
+   "na_discharged_id": "mp-1013843",
+   "li_charged_formula": "Mo2P2O9",
+   "li_discharged_formula": "LiMo2P2O9",
+   "li_charged_id": "mp-1040930",
+   "li_discharged_id": "mp-1012668",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 48,
+   "na_row": 2415,
+   "li_row": 2414,
+   "note": "",
+   "battery_id_na": "mp-32113_Na",
+   "battery_id_li": "mp-585184_Li",
+   "na_charged_formula": "Mo2P3O13",
+   "na_discharged_formula": "NaMo2P3O13",
+   "na_charged_id": "mp-32113",
+   "na_discharged_id": "mp-557638",
+   "li_charged_formula": "Mo2P3O13",
+   "li_discharged_formula": "LiMo2P3O13",
+   "li_charged_id": "mp-585184",
+   "li_discharged_id": "mp-32080",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 49,
+   "na_row": 2419,
+   "li_row": 2417,
+   "note": "",
+   "battery_id_na": "mp-1012678_Na",
+   "battery_id_li": "mp-1013898_Li",
+   "na_charged_formula": "Mo3P3O13",
+   "na_discharged_formula": "NaMo3P3O13",
+   "na_charged_id": "mp-1047920",
+   "na_discharged_id": "mp-1012678",
+   "li_charged_formula": "Mo3P3O13",
+   "li_discharged_formula": "LiMo3P3O13",
+   "li_charged_id": "mp-1047920",
+   "li_discharged_id": "mp-1013898",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 50,
+   "na_row": 2461,
+   "li_row": 920,
+   "note": "",
+   "battery_id_na": "mp-1041980_Na",
+   "battery_id_li": "mp-1172967_Li",
+   "na_charged_formula": "Na(NiO2)2",
+   "na_discharged_formula": "NaNiO2",
+   "na_charged_id": "mp-1176434",
+   "na_discharged_id": "mp-1274483",
+   "li_charged_formula": "Li(NiO2)2",
+   "li_discharged_formula": "LiNiO2",
+   "li_charged_id": "mp-1314210",
+   "li_discharged_id": "mp-752850",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 51,
+   "na_row": 2482,
+   "li_row": 988,
+   "note": "",
+   "battery_id_na": "mp-771032_Na",
+   "battery_id_li": "mp-768589_Li",
+   "na_charged_formula": "Na2CuAsCO7",
+   "na_discharged_formula": "Na3CuAsCO7",
+   "na_charged_id": "mp-771032",
+   "na_discharged_id": "mp-772153",
+   "li_charged_formula": "Li2CuAsCO7",
+   "li_discharged_formula": "Li3CuAsCO7",
+   "li_charged_id": "mp-770477",
+   "li_discharged_id": "mp-768589",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 52,
+   "na_row": 2490,
+   "li_row": 1008,
+   "note": "",
+   "battery_id_na": "mp-771494_Na",
+   "battery_id_li": "mp-770902_Li",
+   "na_charged_formula": "Na2FeAsCO7",
+   "na_discharged_formula": "Na3FeAsCO7",
+   "na_charged_id": "mp-772415",
+   "na_discharged_id": "mp-771144",
+   "li_charged_formula": "Li2FeAsCO7",
+   "li_discharged_formula": "Li3FeAsCO7",
+   "li_charged_id": "mp-771027",
+   "li_discharged_id": "mp-770939",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 53,
+   "na_row": 2491,
+   "li_row": 1009,
+   "note": "",
+   "battery_id_na": "mp-771393_Na",
+   "battery_id_li": "mp-1177952_Li",
+   "na_charged_formula": "Na2FeBAsO7",
+   "na_discharged_formula": "Na3FeBAsO7",
+   "na_charged_id": "mp-756330",
+   "na_discharged_id": "mp-771393",
+   "li_charged_formula": "Li2FeBAsO7",
+   "li_discharged_formula": "Li3FeBAsO7",
+   "li_charged_id": "mp-1177952",
+   "li_discharged_id": "mp-771029",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 54,
+   "na_row": 2492,
+   "li_row": 1011,
+   "note": "",
+   "battery_id_na": "mp-771743_Na",
+   "battery_id_li": "mp-771744_Li",
+   "na_charged_formula": "Na2FeBPO7",
+   "na_discharged_formula": "Na3FeBPO7",
+   "na_charged_id": "mp-756481",
+   "na_discharged_id": "mp-756274",
+   "li_charged_formula": "Li2FeBPO7",
+   "li_discharged_formula": "Li3FeBPO7",
+   "li_charged_id": "mp-777716",
+   "li_discharged_id": "mp-756319",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 55,
+   "na_row": 2495,
+   "li_row": 1019,
+   "note": "",
+   "battery_id_na": "mp-771513_Na",
+   "battery_id_li": "mp-772473_Li",
+   "na_charged_formula": "Na2FeSiCO7",
+   "na_discharged_formula": "Na3FeSiCO7",
+   "na_charged_id": "mp-772135",
+   "na_discharged_id": "mp-771204",
+   "li_charged_formula": "Li2FeSiCO7",
+   "li_discharged_formula": "Li3FeSiCO7",
+   "li_charged_id": "mp-772072",
+   "li_discharged_id": "mp-770822",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 56,
+   "na_row": 2498,
+   "li_row": 1055,
+   "note": "",
+   "battery_id_na": "mp-770900_Na",
+   "battery_id_li": "mp-770905_Li",
+   "na_charged_formula": "Na2MnAsCO7",
+   "na_discharged_formula": "Na3MnAsCO7",
+   "na_charged_id": "mp-773119",
+   "na_discharged_id": "mp-771035",
+   "li_charged_formula": "Li2MnAsCO7",
+   "li_discharged_formula": "Li3MnAsCO7",
+   "li_charged_id": "mp-771151",
+   "li_discharged_id": "mp-771034",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 57,
+   "na_row": 2499,
+   "li_row": 1056,
+   "note": "",
+   "battery_id_na": "mp-770765_Na",
+   "battery_id_li": "mp-771436_Li",
+   "na_charged_formula": "Na2MnBAsO7",
+   "na_discharged_formula": "Na3MnBAsO7",
+   "na_charged_id": "mp-771164",
+   "na_discharged_id": "mp-770765",
+   "li_charged_formula": "Li2MnBAsO7",
+   "li_discharged_formula": "Li3MnBAsO7",
+   "li_charged_id": "mp-772182",
+   "li_discharged_id": "mp-771037",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 58,
+   "na_row": 2500,
+   "li_row": 1057,
+   "note": "",
+   "battery_id_na": "mp-770015_Na",
+   "battery_id_li": "mp-771732_Li",
+   "na_charged_formula": "Na2MnBPO7",
+   "na_discharged_formula": "Na3MnBPO7",
+   "na_charged_id": "mp-768579",
+   "na_discharged_id": "mp-768574",
+   "li_charged_formula": "Li2MnBPO7",
+   "li_discharged_formula": "Li3MnBPO7",
+   "li_charged_id": "mp-771706",
+   "li_discharged_id": "mp-757046",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 59,
+   "na_row": 2505,
+   "li_row": 1071,
+   "note": "",
+   "battery_id_na": "mp-771406_Na",
+   "battery_id_li": "mp-770080_Li",
+   "na_charged_formula": "Na2MnSiCO7",
+   "na_discharged_formula": "Na3MnSiCO7",
+   "na_charged_id": "mp-770912",
+   "na_discharged_id": "mp-772101",
+   "li_charged_formula": "Li2MnSiCO7",
+   "li_discharged_formula": "Li3MnSiCO7",
+   "li_charged_id": "mp-768606",
+   "li_discharged_id": "mp-772668",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 60,
+   "na_row": 2518,
+   "li_row": 1121,
+   "note": "",
+   "battery_id_na": "mp-764131_Na",
+   "battery_id_li": "mp-1101492_Li",
+   "na_charged_formula": "Na2V2(PO4)3",
+   "na_discharged_formula": "Na3V2(PO4)3",
+   "na_charged_id": "mp-760126",
+   "na_discharged_id": "mp-776557",
+   "li_charged_formula": "Li2V2(PO4)3",
+   "li_discharged_formula": "Li3V2(PO4)3",
+   "li_charged_id": "mp-758511",
+   "li_discharged_id": "mp-705293",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 61,
+   "na_row": 2522,
+   "li_row": 1133,
+   "note": "",
+   "battery_id_na": "mp-770003_Na",
+   "battery_id_li": "mp-770014_Li",
+   "na_charged_formula": "Na2VBPO7",
+   "na_discharged_formula": "Na3VBPO7",
+   "na_charged_id": "mp-768554",
+   "na_discharged_id": "mp-756707",
+   "li_charged_formula": "Li2VBPO7",
+   "li_discharged_formula": "Li3VBPO7",
+   "li_charged_id": "mp-771701",
+   "li_discharged_id": "mp-768575",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 62,
+   "na_row": 2525,
+   "li_row": 1152,
+   "note": "",
+   "battery_id_na": "mp-771420_Na",
+   "battery_id_li": "mp-770088_Li",
+   "na_charged_formula": "Na2VSiCO7",
+   "na_discharged_formula": "Na3VSiCO7",
+   "na_charged_id": "mp-772154",
+   "na_discharged_id": "mp-770947",
+   "li_charged_formula": "Li2VSiCO7",
+   "li_discharged_formula": "Li3VSiCO7",
+   "li_charged_id": "mp-770348",
+   "li_discharged_id": "mp-768601",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 63,
+   "na_row": 2526,
+   "li_row": 1155,
+   "note": "",
+   "battery_id_na": "mvc-11564_Na",
+   "battery_id_li": "mp-1045644_Li",
+   "na_charged_formula": "Na3(CoO2)4",
+   "na_discharged_formula": "NaCoO2",
+   "na_charged_id": "mp-766225",
+   "na_discharged_id": "mp-18921",
+   "li_charged_formula": "Li3(CoO2)4",
+   "li_discharged_formula": "LiCoO2",
+   "li_charged_id": "mp-759191",
+   "li_discharged_id": "mp-22526",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 64,
+   "na_row": 2529,
+   "li_row": 1165,
+   "note": "",
+   "battery_id_na": "mp-764247_Na",
+   "battery_id_li": "mp-762930_Li",
+   "na_charged_formula": "Na3(NiO2)5",
+   "na_discharged_formula": "Na4(NiO2)5",
+   "na_charged_id": "mp-759923",
+   "na_discharged_id": "mp-753301",
+   "li_charged_formula": "Li3(NiO2)5",
+   "li_discharged_formula": "Li4(NiO2)5",
+   "li_charged_id": "mp-1311345",
+   "li_discharged_id": "mp-763578",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 65,
+   "na_row": 2549,
+   "li_row": 1362,
+   "note": "",
+   "battery_id_na": "mp-1176378_Na",
+   "battery_id_li": "mp-1177486_Li",
+   "na_charged_formula": "Na4Co2C4SO16",
+   "na_discharged_formula": "Na6Co2C4SO16",
+   "na_charged_id": "mp-1176378",
+   "na_discharged_id": "mp-780164",
+   "li_charged_formula": "Li4Co2C4SO16",
+   "li_discharged_formula": "Li6Co2C4SO16",
+   "li_charged_id": "mp-770944",
+   "li_discharged_id": "mp-780426",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 66,
+   "na_row": 2554,
+   "li_row": 1380,
+   "note": "",
+   "battery_id_na": "mp-779142_Na",
+   "battery_id_li": "mp-776330_Li",
+   "na_charged_formula": "Na4Cu2C4SO16",
+   "na_discharged_formula": "Na6Cu2C4SO16",
+   "na_charged_id": "mp-779142",
+   "na_discharged_id": "mp-780565",
+   "li_charged_formula": "Li4Cu2C4SO16",
+   "li_discharged_formula": "Li6Cu2C4SO16",
+   "li_charged_id": "mp-776330",
+   "li_discharged_id": "mp-780401",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 67,
+   "na_row": 2558,
+   "li_row": 1403,
+   "note": "",
+   "battery_id_na": "mp-1176431_Na",
+   "battery_id_li": "mp-771387_Li",
+   "na_charged_formula": "Na4Mn2C4SO16",
+   "na_discharged_formula": "Na6Mn2C4SO16",
+   "na_charged_id": "mp-777623",
+   "na_discharged_id": "mp-770525",
+   "li_charged_formula": "Li4Mn2C4SO16",
+   "li_discharged_formula": "Li6Mn2C4SO16",
+   "li_charged_id": "mp-776358",
+   "li_discharged_id": "mp-771387",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 68,
+   "na_row": 2560,
+   "li_row": 1443,
+   "note": "",
+   "battery_id_na": "mp-1176374_Na",
+   "battery_id_li": "mp-777109_Li",
+   "na_charged_formula": "Na4Ni2C4SO16",
+   "na_discharged_formula": "Na6Ni2C4SO16",
+   "na_charged_id": "mp-850975",
+   "na_discharged_id": "mp-776196",
+   "li_charged_formula": "Li4Ni2C4SO16",
+   "li_discharged_formula": "Li6Ni2C4SO16",
+   "li_charged_id": "mp-778481",
+   "li_discharged_id": "mp-776423",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 69,
+   "na_row": 2563,
+   "li_row": 1445,
+   "note": "",
+   "battery_id_na": "mp-759333_Na",
+   "battery_id_li": "mp-766543_Li",
+   "na_charged_formula": "Na4Ti11O24",
+   "na_discharged_formula": "Na7Ti11O24",
+   "na_charged_id": "mp-777965",
+   "na_discharged_id": "mp-759333",
+   "li_charged_formula": "Li4Ti11O24",
+   "li_discharged_formula": "Li7Ti11O24",
+   "li_charged_id": "mp-766548",
+   "li_discharged_id": "mp-766543",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 70,
+   "na_row": 2564,
+   "li_row": 1463,
+   "note": "",
+   "battery_id_na": "mp-754638_Na",
+   "battery_id_li": "mp-755266_Li",
+   "na_charged_formula": "Na4Ti3O8",
+   "na_discharged_formula": "Na5Ti3O8",
+   "na_charged_id": "mp-754638",
+   "na_discharged_id": "mp-759473",
+   "li_charged_formula": "Li4Ti3O8",
+   "li_discharged_formula": "Li5Ti3O8",
+   "li_charged_id": "mp-755266",
+   "li_discharged_id": "mp-756645",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 71,
+   "na_row": 2565,
+   "li_row": 1470,
+   "note": "",
+   "battery_id_na": "mp-769532_Na",
+   "battery_id_li": "mp-769578_Li",
+   "na_charged_formula": "Na4V2C4SO16",
+   "na_discharged_formula": "Na6V2C4SO16",
+   "na_charged_id": "mp-850995",
+   "na_discharged_id": "mp-850796",
+   "li_charged_formula": "Li4V2C4SO16",
+   "li_discharged_formula": "Li6V2C4SO16",
+   "li_charged_id": "mp-776347",
+   "li_discharged_id": "mp-776436",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 72,
+   "na_row": 2593,
+   "li_row": 1587,
+   "note": "",
+   "battery_id_na": "mp-25262_Na",
+   "battery_id_li": "mp-1177528_Li",
+   "na_charged_formula": "Na7Ti16O32",
+   "na_discharged_formula": "NaTi2O4",
+   "na_charged_id": "mp-760172",
+   "na_discharged_id": "mp-29356",
+   "li_charged_formula": "Li7Ti16O32",
+   "li_discharged_formula": "LiTi2O4",
+   "li_charged_id": "mp-530141",
+   "li_discharged_id": "mp-5670",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 73,
+   "na_row": 2604,
+   "li_row": 1651,
+   "note": "",
+   "battery_id_na": "mp-773215_Na",
+   "battery_id_li": "mp-772371_Li",
+   "na_charged_formula": "NaCoCSO7",
+   "na_discharged_formula": "Na2CoCSO7",
+   "na_charged_id": "mp-770820",
+   "na_discharged_id": "mp-772117",
+   "li_charged_formula": "LiCoCSO7",
+   "li_discharged_formula": "Li2CoCSO7",
+   "li_charged_id": "mp-773196",
+   "li_discharged_id": "mp-771972",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 74,
+   "na_row": 2607,
+   "li_row": 1680,
+   "note": "",
+   "battery_id_na": "mp-771454_Na",
+   "battery_id_li": "mp-770129_Li",
+   "na_charged_formula": "NaCrAsCO7",
+   "na_discharged_formula": "Na2CrAsCO7",
+   "na_charged_id": "mp-773138",
+   "na_discharged_id": "mp-771169",
+   "li_charged_formula": "LiCrAsCO7",
+   "li_discharged_formula": "Li2CrAsCO7",
+   "li_charged_id": "mp-768612",
+   "li_discharged_id": "mp-773176",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 75,
+   "na_row": 2608,
+   "li_row": 1681,
+   "note": "",
+   "battery_id_na": "mp-773175_Na",
+   "battery_id_li": "mp-770067_Li",
+   "na_charged_formula": "NaCrCSO7",
+   "na_discharged_formula": "Na2CrCSO7",
+   "na_charged_id": "mp-770829",
+   "na_discharged_id": "mp-773178",
+   "li_charged_formula": "LiCrCSO7",
+   "li_discharged_formula": "Li2CrCSO7",
+   "li_charged_id": "mp-773160",
+   "li_discharged_id": "mp-768607",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 76,
+   "na_row": 2613,
+   "li_row": 1691,
+   "note": "",
+   "battery_id_na": "mp-557171_Na",
+   "battery_id_li": "mp-26267_Li",
+   "na_charged_formula": "NaCu(PO3)4",
+   "na_discharged_formula": "Na2Cu(PO3)4",
+   "na_charged_id": "mp-776597",
+   "na_discharged_id": "mp-557171",
+   "li_charged_formula": "LiCu(PO3)4",
+   "li_discharged_formula": "Li2Cu(PO3)4",
+   "li_charged_id": "mp-672984",
+   "li_discharged_id": "mp-26267",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 77,
+   "na_row": 2614,
+   "li_row": 1701,
+   "note": "",
+   "battery_id_na": "mp-1176404_Na",
+   "battery_id_li": "mp-768599_Li",
+   "na_charged_formula": "NaCuCSO7",
+   "na_discharged_formula": "Na2CuCSO7",
+   "na_charged_id": "mp-772118",
+   "na_discharged_id": "mp-1176404",
+   "li_charged_formula": "LiCuCSO7",
+   "li_discharged_formula": "Li2CuCSO7",
+   "li_charged_id": "mp-768599",
+   "li_discharged_id": "mp-771969",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 78,
+   "na_row": 2616,
+   "li_row": 1704,
+   "note": "",
+   "battery_id_na": "mp-556822_Na",
+   "battery_id_li": "mp-25943_Li",
+   "na_charged_formula": "NaCuP2O7",
+   "na_discharged_formula": "Na2CuP2O7",
+   "na_charged_id": "mp-760957",
+   "na_discharged_id": "mp-556822",
+   "li_charged_formula": "LiCuP2O7",
+   "li_discharged_formula": "Li2CuP2O7",
+   "li_charged_id": "mp-684120",
+   "li_discharged_id": "mp-25943",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 79,
+   "na_row": 2620,
+   "li_row": 1734,
+   "note": "",
+   "battery_id_na": "mp-771494_Na",
+   "battery_id_li": "mp-770902_Li",
+   "na_charged_formula": "NaFeAsCO7",
+   "na_discharged_formula": "Na2FeAsCO7",
+   "na_charged_id": "mp-770821",
+   "na_discharged_id": "mp-772415",
+   "li_charged_formula": "LiFeAsCO7",
+   "li_discharged_formula": "Li2FeAsCO7",
+   "li_charged_id": "mp-770902",
+   "li_discharged_id": "mp-771027",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 80,
+   "na_row": 2621,
+   "li_row": 1736,
+   "note": "",
+   "battery_id_na": "mp-1178258_Na",
+   "battery_id_li": "mp-1178258_Li",
+   "na_charged_formula": "NaFeCSO7",
+   "na_discharged_formula": "Na2FeCSO7",
+   "na_charged_id": "mp-768661",
+   "na_discharged_id": "mp-771138",
+   "li_charged_formula": "LiFeCSO7",
+   "li_discharged_formula": "Li2FeCSO7",
+   "li_charged_id": "mp-770901",
+   "li_discharged_id": "mp-771011",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 81,
+   "na_row": 2622,
+   "li_row": 1750,
+   "note": "",
+   "battery_id_na": "mp-1176335_Na",
+   "battery_id_li": "mp-1176692_Li",
+   "na_charged_formula": "NaFePCO7",
+   "na_discharged_formula": "Na2FePCO7",
+   "na_charged_id": "mp-769633",
+   "na_discharged_id": "mp-1176399",
+   "li_charged_formula": "LiFePCO7",
+   "li_discharged_formula": "Li2FePCO7",
+   "li_charged_id": "mp-1176697",
+   "li_discharged_id": "mp-755726",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 82,
+   "na_row": 2627,
+   "li_row": 1789,
+   "note": "",
+   "battery_id_na": "mp-1002571_Na",
+   "battery_id_li": "mp-1097867_Li",
+   "na_charged_formula": "NaMn2O4",
+   "na_discharged_formula": "NaMnO2",
+   "na_charged_id": "mp-542710",
+   "na_discharged_id": "mp-18957",
+   "li_charged_formula": "LiMn2O4",
+   "li_discharged_formula": "LiMnO2",
+   "li_charged_id": "mp-1272804",
+   "li_discharged_id": "mp-754656",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 83,
+   "na_row": 2630,
+   "li_row": 1806,
+   "note": "",
+   "battery_id_na": "mp-770900_Na",
+   "battery_id_li": "mp-770905_Li",
+   "na_charged_formula": "NaMnAsCO7",
+   "na_discharged_formula": "Na2MnAsCO7",
+   "na_charged_id": "mp-770900",
+   "na_discharged_id": "mp-773119",
+   "li_charged_formula": "LiMnAsCO7",
+   "li_discharged_formula": "Li2MnAsCO7",
+   "li_charged_id": "mp-770905",
+   "li_discharged_id": "mp-771151",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 84,
+   "na_row": 2631,
+   "li_row": 1821,
+   "note": "",
+   "battery_id_na": "mp-1101480_Na",
+   "battery_id_li": "mp-1176894_Li",
+   "na_charged_formula": "NaMnPCO7",
+   "na_discharged_formula": "Na2MnPCO7",
+   "na_charged_id": "mp-769469",
+   "na_discharged_id": "mp-1176395",
+   "li_charged_formula": "LiMnPCO7",
+   "li_discharged_formula": "Li2MnPCO7",
+   "li_charged_id": "mp-756529",
+   "li_discharged_id": "mp-756699",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 85,
+   "na_row": 2635,
+   "li_row": 1858,
+   "note": "",
+   "battery_id_na": "mp-770108_Na",
+   "battery_id_li": "mp-770369_Li",
+   "na_charged_formula": "NaNiCSO7",
+   "na_discharged_formula": "Na2NiCSO7",
+   "na_charged_id": "mp-863078",
+   "na_discharged_id": "mp-768598",
+   "li_charged_formula": "LiNiCSO7",
+   "li_discharged_formula": "Li2NiCSO7",
+   "li_charged_id": "mp-770369",
+   "li_discharged_id": "mp-771145",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 86,
+   "na_row": 2645,
+   "li_row": 1886,
+   "note": "",
+   "battery_id_na": "mp-6761_Na",
+   "battery_id_li": "mp-1177523_Li",
+   "na_charged_formula": "NaTi2(PO4)3",
+   "na_discharged_formula": "Na3Ti2(PO4)3",
+   "na_charged_id": "mp-6761",
+   "na_discharged_id": "mp-761046",
+   "li_charged_formula": "LiTi2(PO4)3",
+   "li_discharged_formula": "Li3Ti2(PO4)3",
+   "li_charged_id": "mp-18640",
+   "li_discharged_id": "mp-25839",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 87,
+   "na_row": 2646,
+   "li_row": 1890,
+   "note": "",
+   "battery_id_na": "mp-25262_Na",
+   "battery_id_li": "mp-1185486_Li",
+   "na_charged_formula": "NaTi2O4",
+   "na_discharged_formula": "NaTiO2",
+   "na_charged_id": "mp-752643",
+   "na_discharged_id": "mp-761087",
+   "li_charged_formula": "LiTi2O4",
+   "li_discharged_formula": "LiTiO2",
+   "li_charged_id": "mp-5670",
+   "li_discharged_id": "mp-38280",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 88,
+   "na_row": 2649,
+   "li_row": 1908,
+   "note": "",
+   "battery_id_na": "mp-767550_Na",
+   "battery_id_li": "mp-25400_Li",
+   "na_charged_formula": "NaTiPCO7",
+   "na_discharged_formula": "Na2TiPCO7",
+   "na_charged_id": "mp-767556",
+   "na_discharged_id": "mp-767550",
+   "li_charged_formula": "LiTiPCO7",
+   "li_discharged_formula": "Li2TiPCO7",
+   "li_charged_id": "mp-25418",
+   "li_discharged_id": "mp-25400",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 89,
+   "na_row": 2650,
+   "li_row": 1929,
+   "note": "",
+   "battery_id_na": "mp-764131_Na",
+   "battery_id_li": "mp-1101492_Li",
+   "na_charged_formula": "NaV2(PO4)3",
+   "na_discharged_formula": "Na2V2(PO4)3",
+   "na_charged_id": "mp-764171",
+   "na_discharged_id": "mp-760126",
+   "li_charged_formula": "LiV2(PO4)3",
+   "li_discharged_formula": "Li2V2(PO4)3",
+   "li_charged_id": "mp-1101601",
+   "li_discharged_id": "mp-758511",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 90,
+   "na_row": 2656,
+   "li_row": 1952,
+   "note": "",
+   "battery_id_na": "mp-771418_Na",
+   "battery_id_li": "mp-771935_Li",
+   "na_charged_formula": "NaVAsCO7",
+   "na_discharged_formula": "Na2VAsCO7",
+   "na_charged_id": "mp-774241",
+   "na_discharged_id": "mp-771012",
+   "li_charged_formula": "LiVAsCO7",
+   "li_discharged_formula": "Li2VAsCO7",
+   "li_charged_id": "mp-756295",
+   "li_discharged_id": "mp-772133",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 91,
+   "na_row": 2658,
+   "li_row": 1976,
+   "note": "",
+   "battery_id_na": "mp-768103_Na",
+   "battery_id_li": "mp-769671_Li",
+   "na_charged_formula": "NaVPCO7",
+   "na_discharged_formula": "Na2VPCO7",
+   "na_charged_id": "mp-769564",
+   "na_discharged_id": "mp-770717",
+   "li_charged_formula": "LiVPCO7",
+   "li_discharged_formula": "Li2VPCO7",
+   "li_charged_id": "mp-753805",
+   "li_discharged_id": "mp-770949",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 92,
+   "na_row": 2659,
+   "li_row": 1982,
+   "note": "",
+   "battery_id_na": "mp-771420_Na",
+   "battery_id_li": "mp-770088_Li",
+   "na_charged_formula": "NaVSiCO7",
+   "na_discharged_formula": "Na2VSiCO7",
+   "na_charged_id": "mp-772044",
+   "na_discharged_id": "mp-772154",
+   "li_charged_formula": "LiVSiCO7",
+   "li_discharged_formula": "Li2VSiCO7",
+   "li_charged_id": "mp-770650",
+   "li_discharged_id": "mp-770348",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 93,
+   "na_row": 2684,
+   "li_row": 2683,
+   "note": "",
+   "battery_id_na": "mp-2207_Na",
+   "battery_id_li": "mp-1025496_Li",
+   "na_charged_formula": "NbSe2",
+   "na_discharged_formula": "NaNbSe2",
+   "na_charged_id": "mp-2207",
+   "na_discharged_id": "mp-7939",
+   "li_charged_formula": "NbSe2",
+   "li_discharged_formula": "LiNbSe2",
+   "li_charged_id": "mp-2207",
+   "li_discharged_id": "mp-1025496",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 94,
+   "na_row": 2691,
+   "li_row": 2690,
+   "note": "",
+   "battery_id_na": "mp-579459_Na",
+   "battery_id_li": "mp-765882_Li",
+   "na_charged_formula": "Ni(PO3)3",
+   "na_discharged_formula": "NaNi(PO3)3",
+   "na_charged_id": "mp-759840",
+   "na_discharged_id": "mp-557716",
+   "li_charged_formula": "Ni(PO3)3",
+   "li_discharged_formula": "LiNi(PO3)3",
+   "li_charged_id": "mp-759840",
+   "li_discharged_id": "mp-26001",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 95,
+   "na_row": 2711,
+   "li_row": 2710,
+   "note": "",
+   "battery_id_na": "mp-765614_Na",
+   "battery_id_li": "mp-656887_Li",
+   "na_charged_formula": "Ni3O4",
+   "na_discharged_formula": "NaNi3O4",
+   "na_charged_id": "mp-656887",
+   "na_discharged_id": "mp-759512",
+   "li_charged_formula": "Ni3O4",
+   "li_discharged_formula": "LiNi3O4",
+   "li_charged_id": "mp-656887",
+   "li_discharged_id": "mp-1273274",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 96,
+   "na_row": 2754,
+   "li_row": 2748,
+   "note": "",
+   "battery_id_na": "mvc-12901_Na",
+   "battery_id_li": "mp-1172967_Li",
+   "na_charged_formula": "NiO2",
+   "na_discharged_formula": "Na(NiO2)2",
+   "na_charged_id": "mp-35925",
+   "na_discharged_id": "mp-1176434",
+   "li_charged_formula": "NiO2",
+   "li_discharged_formula": "Li(NiO2)2",
+   "li_charged_id": "mp-25428",
+   "li_discharged_id": "mp-1314210",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 97,
+   "na_row": 2755,
+   "li_row": 2750,
+   "note": "",
+   "battery_id_na": "mp-25593_Na",
+   "battery_id_li": "mp-25587_Li",
+   "na_charged_formula": "NiO2",
+   "na_discharged_formula": "Na2(NiO2)5",
+   "na_charged_id": "mp-35925",
+   "na_discharged_id": "mp-760161",
+   "li_charged_formula": "NiO2",
+   "li_discharged_formula": "Li2(NiO2)5",
+   "li_charged_id": "mp-35925",
+   "li_discharged_id": "mp-762387",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 98,
+   "na_row": 2769,
+   "li_row": 2768,
+   "note": "",
+   "battery_id_na": "mp-540008_Na",
+   "battery_id_li": "mp-705448_Li",
+   "na_charged_formula": "NiPO4",
+   "na_discharged_formula": "NaNiPO4",
+   "na_charged_id": "mp-504165",
+   "na_discharged_id": "mp-776388",
+   "li_charged_formula": "NiPO4",
+   "li_discharged_formula": "LiNiPO4",
+   "li_charged_id": "mp-705637",
+   "li_discharged_id": "mp-705448",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 99,
+   "na_row": 2826,
+   "li_row": 2825,
+   "note": "",
+   "battery_id_na": "mp-1110703_Na",
+   "battery_id_li": "mp-1110711_Li",
+   "na_charged_formula": "Rb2MoBr6",
+   "na_discharged_formula": "Rb2NaMoBr6",
+   "na_charged_id": "mp-1205757",
+   "na_discharged_id": "mp-1110703",
+   "li_charged_formula": "Rb2MoBr6",
+   "li_discharged_formula": "Rb2LiMoBr6",
+   "li_charged_id": "mp-1205757",
+   "li_discharged_id": "mp-1110711",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 100,
+   "na_row": 2830,
+   "li_row": 2829,
+   "note": "",
+   "battery_id_na": "mp-1110700_Na",
+   "battery_id_li": "mp-1110708_Li",
+   "na_charged_formula": "Rb2SbBr6",
+   "na_discharged_formula": "Rb2NaSbBr6",
+   "na_charged_id": "mp-866668",
+   "na_discharged_id": "mp-1110700",
+   "li_charged_formula": "Rb2SbBr6",
+   "li_discharged_formula": "Rb2LiSbBr6",
+   "li_charged_id": "mp-866668",
+   "li_discharged_id": "mp-1110708",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 101,
+   "na_row": 2834,
+   "li_row": 2833,
+   "note": "",
+   "battery_id_na": "mp-1207160_Na",
+   "battery_id_li": "mp-1110680_Li",
+   "na_charged_formula": "Rb2SbCl6",
+   "na_discharged_formula": "Rb2NaSbCl6",
+   "na_charged_id": "mp-1207160",
+   "na_discharged_id": "mp-989545",
+   "li_charged_formula": "Rb2SbCl6",
+   "li_discharged_formula": "Rb2LiSbCl6",
+   "li_charged_id": "mp-1207160",
+   "li_discharged_id": "mp-1110680",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 102,
+   "na_row": 2837,
+   "li_row": 2836,
+   "note": "",
+   "battery_id_na": "mp-1206768_Na",
+   "battery_id_li": "mp-1206403_Li",
+   "na_charged_formula": "Rb2VCl6",
+   "na_discharged_formula": "Rb2NaVCl6",
+   "na_charged_id": "mp-1207222",
+   "na_discharged_id": "mp-1206768",
+   "li_charged_formula": "Rb2VCl6",
+   "li_discharged_formula": "Rb2LiVCl6",
+   "li_charged_id": "mp-1207222",
+   "li_discharged_id": "mp-1206403",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 103,
+   "na_row": 2904,
+   "li_row": 2903,
+   "note": "",
+   "battery_id_na": "mp-26446_Na",
+   "battery_id_li": "mp-540395_Li",
+   "na_charged_formula": "Sn4(PO4)3",
+   "na_discharged_formula": "NaSn4(PO4)3",
+   "na_charged_id": "mp-26446",
+   "na_discharged_id": "mp-6226",
+   "li_charged_formula": "Sn4(PO4)3",
+   "li_discharged_formula": "LiSn4(PO4)3",
+   "li_charged_id": "mp-540395",
+   "li_discharged_id": "mp-673101",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 104,
+   "na_row": 2919,
+   "li_row": 2916,
+   "note": "",
+   "battery_id_na": "mp-1022725_Na",
+   "battery_id_li": "mp-1022725_Li",
+   "na_charged_formula": "Sn",
+   "na_discharged_formula": "Na3Sn",
+   "na_charged_id": "mp-1022725",
+   "na_discharged_id": "mp-1186080",
+   "li_charged_formula": "Sn",
+   "li_discharged_formula": "Li3Sn",
+   "li_charged_id": "mp-1022725",
+   "li_discharged_id": "mp-1185265",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 105,
+   "na_row": 2980,
+   "li_row": 2978,
+   "note": "",
+   "battery_id_na": "mp-1105550_Na",
+   "battery_id_li": "mp-11206_Li",
+   "na_charged_formula": "Ti(SiO3)2",
+   "na_discharged_formula": "NaTi(SiO3)2",
+   "na_charged_id": "mp-25301",
+   "na_discharged_id": "mp-6465",
+   "li_charged_formula": "Ti(SiO3)2",
+   "li_discharged_formula": "LiTi(SiO3)2",
+   "li_charged_id": "mp-25301",
+   "li_discharged_id": "mp-11206",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 106,
+   "na_row": 3021,
+   "li_row": 3020,
+   "note": "",
+   "battery_id_na": "mp-1220892_Na",
+   "battery_id_li": "mp-757045_Li",
+   "na_charged_formula": "Ti3Nb(CuO4)3",
+   "na_discharged_formula": "NaTi3Nb(CuO4)3",
+   "na_charged_id": "mp-757045",
+   "na_discharged_id": "mp-1220892",
+   "li_charged_formula": "Ti3Nb(CuO4)3",
+   "li_discharged_formula": "LiTi3Nb(CuO4)3",
+   "li_charged_id": "mp-757045",
+   "li_discharged_id": "mp-849772",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 107,
+   "na_row": 3030,
+   "li_row": 3028,
+   "note": "",
+   "battery_id_na": "mp-1013874_Na",
+   "battery_id_li": "mp-1012865_Li",
+   "na_charged_formula": "Ti3P3O13",
+   "na_discharged_formula": "NaTi3P3O13",
+   "na_charged_id": "mp-1041196",
+   "na_discharged_id": "mp-1013874",
+   "li_charged_formula": "Ti3P3O13",
+   "li_discharged_formula": "LiTi3P3O13",
+   "li_charged_id": "mp-1041196",
+   "li_discharged_id": "mp-1012865",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 108,
+   "na_row": 3048,
+   "li_row": 3047,
+   "note": "",
+   "battery_id_na": "mp-28649_Na",
+   "battery_id_li": "mp-752989_Li",
+   "na_charged_formula": "Ti8O13",
+   "na_discharged_formula": "NaTi8O13",
+   "na_charged_id": "mp-752989",
+   "na_discharged_id": "mp-28649",
+   "li_charged_formula": "Ti8O13",
+   "li_discharged_formula": "LiTi8O13",
+   "li_charged_id": "mp-752989",
+   "li_discharged_id": "mp-755797",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 109,
+   "na_row": 3096,
+   "li_row": 3089,
+   "note": "",
+   "battery_id_na": "mp-25262_Na",
+   "battery_id_li": "mp-1177528_Li",
+   "na_charged_formula": "TiO2",
+   "na_discharged_formula": "Na3Ti8O16",
+   "na_charged_id": "mp-25262",
+   "na_discharged_id": "mp-760062",
+   "li_charged_formula": "TiO2",
+   "li_discharged_formula": "Li3Ti8O16",
+   "li_charged_id": "mp-390",
+   "li_discharged_id": "mp-531914",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 110,
+   "na_row": 3106,
+   "li_row": 3105,
+   "note": "",
+   "battery_id_na": "mp-560506_Na",
+   "battery_id_li": "mp-26629_Li",
+   "na_charged_formula": "TiP2O7",
+   "na_discharged_formula": "NaTiP2O7",
+   "na_charged_id": "mp-761010",
+   "na_discharged_id": "mp-560506",
+   "li_charged_formula": "TiP2O7",
+   "li_discharged_formula": "LiTiP2O7",
+   "li_charged_id": "mp-26630",
+   "li_discharged_id": "mp-26629",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 111,
+   "na_row": 3135,
+   "li_row": 3133,
+   "note": "",
+   "battery_id_na": "mp-1043195_Na",
+   "battery_id_li": "mp-566658_Li",
+   "na_charged_formula": "V(GeO3)2",
+   "na_discharged_formula": "NaV(GeO3)2",
+   "na_charged_id": "mp-1043195",
+   "na_discharged_id": "mp-558048",
+   "li_charged_formula": "V(GeO3)2",
+   "li_discharged_formula": "LiV(GeO3)2",
+   "li_charged_id": "mp-1043195",
+   "li_discharged_id": "mp-559680",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 112,
+   "na_row": 3148,
+   "li_row": 3146,
+   "note": "",
+   "battery_id_na": "mp-19287_Na",
+   "battery_id_li": "mp-761603_Li",
+   "na_charged_formula": "V(SiO3)2",
+   "na_discharged_formula": "NaV(SiO3)2",
+   "na_charged_id": "mp-1265975",
+   "na_discharged_id": "mp-19287",
+   "li_charged_formula": "V(SiO3)2",
+   "li_discharged_formula": "LiV(SiO3)2",
+   "li_charged_id": "mp-1265975",
+   "li_discharged_id": "mp-765346",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 113,
+   "na_row": 3177,
+   "li_row": 3173,
+   "note": "",
+   "battery_id_na": "mp-578824_Na",
+   "battery_id_li": "mp-849565_Li",
+   "na_charged_formula": "V2O5",
+   "na_discharged_formula": "Na9V14O35",
+   "na_charged_id": "mp-25279",
+   "na_discharged_id": "mp-560778",
+   "li_charged_formula": "V2O5",
+   "li_discharged_formula": "Li9V14O35",
+   "li_charged_id": "mp-25279",
+   "li_discharged_id": "mp-779050",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 114,
+   "na_row": 3178,
+   "li_row": 3174,
+   "note": "",
+   "battery_id_na": "mp-1101677_Na",
+   "battery_id_li": "mp-1188787_Li",
+   "na_charged_formula": "V2O5",
+   "na_discharged_formula": "NaV2O5",
+   "na_charged_id": "mp-776152",
+   "na_discharged_id": "mp-1101677",
+   "li_charged_formula": "V2O5",
+   "li_discharged_formula": "LiV2O5",
+   "li_charged_id": "mp-25279",
+   "li_discharged_id": "mp-777667",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 115,
+   "na_row": 3187,
+   "li_row": 3186,
+   "note": "",
+   "battery_id_na": "mp-1094113_Na",
+   "battery_id_li": "mp-1013850_Li",
+   "na_charged_formula": "V2P2O9",
+   "na_discharged_formula": "NaV2P2O9",
+   "na_charged_id": "mp-1350503",
+   "na_discharged_id": "mp-1094113",
+   "li_charged_formula": "V2P2O9",
+   "li_discharged_formula": "LiV2P2O9",
+   "li_charged_id": "mp-1350503",
+   "li_discharged_id": "mp-1013850",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 116,
+   "na_row": 3216,
+   "li_row": 3215,
+   "note": "",
+   "battery_id_na": "mp-1173562_Na",
+   "battery_id_li": "mp-767459_Li",
+   "na_charged_formula": "V3Fe2CuO12",
+   "na_discharged_formula": "NaV3Fe2CuO12",
+   "na_charged_id": "mp-773088",
+   "na_discharged_id": "mp-1173562",
+   "li_charged_formula": "V3Fe2CuO12",
+   "li_discharged_formula": "LiV3Fe2CuO12",
+   "li_charged_id": "mp-773088",
+   "li_discharged_id": "mp-766078",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 117,
+   "na_row": 3226,
+   "li_row": 3224,
+   "note": "",
+   "battery_id_na": "mp-555416_Na",
+   "battery_id_li": "mp-764115_Li",
+   "na_charged_formula": "V3O7",
+   "na_discharged_formula": "Na2V3O7",
+   "na_charged_id": "mp-622640",
+   "na_discharged_id": "mp-557315",
+   "li_charged_formula": "V3O7",
+   "li_discharged_formula": "Li2V3O7",
+   "li_charged_id": "mp-764115",
+   "li_discharged_id": "mp-772164",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 118,
+   "na_row": 3233,
+   "li_row": 3231,
+   "note": "",
+   "battery_id_na": "mp-1012791_Na",
+   "battery_id_li": "mp-1013878_Li",
+   "na_charged_formula": "V3P3O13",
+   "na_discharged_formula": "NaV3P3O13",
+   "na_charged_id": "mp-1047927",
+   "na_discharged_id": "mp-1012791",
+   "li_charged_formula": "V3P3O13",
+   "li_discharged_formula": "LiV3P3O13",
+   "li_charged_id": "mp-1047927",
+   "li_discharged_id": "mp-1013878",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 119,
+   "na_row": 3267,
+   "li_row": 3266,
+   "note": "",
+   "battery_id_na": "mp-19457_Na",
+   "battery_id_li": "mp-19457_Li",
+   "na_charged_formula": "V6O13",
+   "na_discharged_formula": "Na2V6O13",
+   "na_charged_id": "mp-870306",
+   "na_discharged_id": "mp-753267",
+   "li_charged_formula": "V6O13",
+   "li_discharged_formula": "Li2V6O13",
+   "li_charged_id": "mp-870306",
+   "li_discharged_id": "mp-555660",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 120,
+   "na_row": 3291,
+   "li_row": 3290,
+   "note": "",
+   "battery_id_na": "mp-1120756_Na",
+   "battery_id_li": "mp-765007_Li",
+   "na_charged_formula": "VF3",
+   "na_discharged_formula": "NaVF3",
+   "na_charged_id": "mp-759097",
+   "na_discharged_id": "mp-1120756",
+   "li_charged_formula": "VF3",
+   "li_discharged_formula": "LiVF3",
+   "li_charged_id": "mp-559931",
+   "li_discharged_id": "mp-752764",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 121,
+   "na_row": 3295,
+   "li_row": 3294,
+   "note": "",
+   "battery_id_na": "mp-559187_Na",
+   "battery_id_li": "mp-1177500_Li",
+   "na_charged_formula": "VF4",
+   "na_discharged_formula": "NaVF4",
+   "na_charged_id": "mp-554799",
+   "na_discharged_id": "mp-17999",
+   "li_charged_formula": "VF4",
+   "li_discharged_formula": "LiVF4",
+   "li_charged_id": "mp-554799",
+   "li_discharged_id": "mp-754895",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 122,
+   "na_row": 3325,
+   "li_row": 3320,
+   "note": "",
+   "battery_id_na": "mvc-11624_Na",
+   "battery_id_li": "mp-776137_Li",
+   "na_charged_formula": "VO2",
+   "na_discharged_formula": "NaV2O4",
+   "na_charged_id": "mp-541404",
+   "na_discharged_id": "mp-1296331",
+   "li_charged_formula": "VO2",
+   "li_discharged_formula": "LiV2O4",
+   "li_charged_id": "mp-541404",
+   "li_discharged_id": "mp-1288227",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 123,
+   "na_row": 3327,
+   "li_row": 3321,
+   "note": "",
+   "battery_id_na": "mp-764188_Na",
+   "battery_id_li": "mp-1222710_Li",
+   "na_charged_formula": "VO2",
+   "na_discharged_formula": "NaV5O10",
+   "na_charged_id": "mp-541404",
+   "na_discharged_id": "mp-752583",
+   "li_charged_formula": "VO2",
+   "li_discharged_formula": "LiV5O10",
+   "li_charged_id": "mp-849511",
+   "li_discharged_id": "mp-1222710",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 124,
+   "na_row": 3337,
+   "li_row": 3335,
+   "note": "",
+   "battery_id_na": "mp-25631_Na",
+   "battery_id_li": "mp-705024_Li",
+   "na_charged_formula": "VP2O7",
+   "na_discharged_formula": "NaVP2O7",
+   "na_charged_id": "mp-26728",
+   "na_discharged_id": "mp-752810",
+   "li_charged_formula": "VP2O7",
+   "li_discharged_formula": "LiVP2O7",
+   "li_charged_id": "mp-705024",
+   "li_discharged_id": "mp-705056",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 125,
+   "na_row": 3347,
+   "li_row": 3345,
+   "note": "",
+   "battery_id_na": "mp-566179_Na",
+   "battery_id_li": "mp-1046704_Li",
+   "na_charged_formula": "VPO5",
+   "na_discharged_formula": "NaVPO5",
+   "na_charged_id": "mp-763482",
+   "na_discharged_id": "mp-19291",
+   "li_charged_formula": "VPO5",
+   "li_discharged_formula": "LiVPO5",
+   "li_charged_id": "mp-763482",
+   "li_discharged_id": "mp-26963",
+   "na_charged_route": "lowest_ehull",
+   "na_discharged_route": "lowest_ehull",
+   "li_charged_route": "lowest_ehull",
+   "li_discharged_route": "lowest_ehull",
+   "formula_mismatch": ""
+  },
+  {
+   "pair": 126,
+   "na_row": 3355,
+   "li_row": 3352,
+   "note": "",
+   "battery_id_na": "mp-9561_Na",
+   "battery_id_li": "mp-7543_Li",
+   "na_charged_formula": "VS2",
+   "na_discharged_formula": "NaVS2",
+   "na_charged_id": "mp-9561",
+   "na_discharged_id": "mp-999454",
+   "li_charged_formula": "VS2",
+   "li_discharged_formula": "LiVS2",
+   "li_charged_id": "mp-9561",
+   "li_discharged_id": "mp-7543",
+   "na_charged_route": "battery_id",
+   "na_discharged_route": "battery_id",
+   "li_charged_route": "battery_id",
+   "li_discharged_route": "battery_id",
+   "formula_mismatch": ""
+  }
+ ],
+ "materials": {
+  "mp-1012668": {
+   "formula": "LiMo2P2O9",
+   "nsites": 56,
+   "energy_above_hull": 0.03898610446428208,
+   "spacegroup": "Pnma"
+  },
+  "mp-1012678": {
+   "formula": "NaMo3P3O13",
+   "nsites": 40,
+   "energy_above_hull": 0.01644566592857899,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-1012742": {
+   "formula": "NaMn3P3O13",
+   "nsites": 40,
+   "energy_above_hull": 0.00507692862500253,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-1012791": {
+   "formula": "NaV3P3O13",
+   "nsites": 40,
+   "energy_above_hull": 0.007806566749977151,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-1012865": {
+   "formula": "LiTi3P3O13",
+   "nsites": 40,
+   "energy_above_hull": 0.06084368065714685,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-1013795": {
+   "formula": "Li3Ge3(MoO6)2",
+   "nsites": 80,
+   "energy_above_hull": 0.11816962724999591,
+   "spacegroup": "Ia-3d"
+  },
+  "mp-1013797": {
+   "formula": "Na3Ge3(MoO6)2",
+   "nsites": 80,
+   "energy_above_hull": 0.05685745900000416,
+   "spacegroup": "Ia-3d"
+  },
+  "mp-1013843": {
+   "formula": "NaMo2P2O9",
+   "nsites": 56,
+   "energy_above_hull": 0.013518545714285679,
+   "spacegroup": "Pnma"
+  },
+  "mp-1013850": {
+   "formula": "LiV2P2O9",
+   "nsites": 56,
+   "energy_above_hull": 0.010699509821449738,
+   "spacegroup": "Pnma"
+  },
+  "mp-1013874": {
+   "formula": "NaTi3P3O13",
+   "nsites": 40,
+   "energy_above_hull": 0.05676081705314395,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-1013878": {
+   "formula": "LiV3P3O13",
+   "nsites": 40,
+   "energy_above_hull": 0.01516551537502231,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-1013898": {
+   "formula": "LiMo3P3O13",
+   "nsites": 40,
+   "energy_above_hull": 0.03386026692857946,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-1013899": {
+   "formula": "LiFe3P3O13",
+   "nsites": 40,
+   "energy_above_hull": 0.06065025087499887,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-1013917": {
+   "formula": "LiMn3P3O13",
+   "nsites": 40,
+   "energy_above_hull": 0.021897554083331272,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-1013922": {
+   "formula": "LiCr2P2O9",
+   "nsites": 56,
+   "energy_above_hull": 0.022310733392867377,
+   "spacegroup": "Pnma"
+  },
+  "mp-1016152": {
+   "formula": "NaMnO2",
+   "nsites": 16,
+   "energy_above_hull": 0.0826642843749994,
+   "spacegroup": "Pnma"
+  },
+  "mp-1022725": {
+   "formula": "Sn",
+   "nsites": 1,
+   "energy_above_hull": 0.23677220000000077,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-1025496": {
+   "formula": "LiNbSe2",
+   "nsites": 8,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P6_3/mmc"
+  },
+  "mp-1040459": {
+   "formula": "NaFe3P3O13",
+   "nsites": 40,
+   "energy_above_hull": 0.04210961641666877,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-1040460": {
+   "formula": "NaCr2P2O9",
+   "nsites": 56,
+   "energy_above_hull": 0.0018520671428658986,
+   "spacegroup": "Pnma"
+  },
+  "mp-1040930": {
+   "formula": "Mo2P2O9",
+   "nsites": 52,
+   "energy_above_hull": 0.04983881999999795,
+   "spacegroup": "Pnma"
+  },
+  "mp-1040954": {
+   "formula": "Mn2P2O9",
+   "nsites": 52,
+   "energy_above_hull": 0.0538286817307716,
+   "spacegroup": "Pnma"
+  },
+  "mp-1040982": {
+   "formula": "Cr2P2O9",
+   "nsites": 52,
+   "energy_above_hull": 0.07373049500000128,
+   "spacegroup": "Pnma"
+  },
+  "mp-1041196": {
+   "formula": "Ti3P3O13",
+   "nsites": 38,
+   "energy_above_hull": 0.03194598994235598,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-1041961": {
+   "formula": "CrO2",
+   "nsites": 6,
+   "energy_above_hull": 0.1756225049999678,
+   "spacegroup": "Cmcm"
+  },
+  "mp-1043195": {
+   "formula": "V(GeO3)2",
+   "nsites": 36,
+   "energy_above_hull": 0.11400025055554508,
+   "spacegroup": "C2/c"
+  },
+  "mp-1043501": {
+   "formula": "Fe(GeO3)2",
+   "nsites": 18,
+   "energy_above_hull": 0.17642614583333227,
+   "spacegroup": "C2/c"
+  },
+  "mp-1045358": {
+   "formula": "Li(CrS2)2",
+   "nsites": 14,
+   "energy_above_hull": 0.003622943571429005,
+   "spacegroup": "Fd-3m"
+  },
+  "mp-1047920": {
+   "formula": "Mo3P3O13",
+   "nsites": 38,
+   "energy_above_hull": 0.05211397947387297,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-1047927": {
+   "formula": "V3P3O13",
+   "nsites": 38,
+   "energy_above_hull": 0.07791481263157429,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-1047928": {
+   "formula": "Mn3P3O13",
+   "nsites": 38,
+   "energy_above_hull": 0.04147787315789664,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-1094113": {
+   "formula": "NaV2P2O9",
+   "nsites": 56,
+   "energy_above_hull": 0.0005672314285600777,
+   "spacegroup": "Pnma"
+  },
+  "mp-1097049": {
+   "formula": "LiMn2P2O9",
+   "nsites": 56,
+   "energy_above_hull": 0.024691294583327306,
+   "spacegroup": "Pnma"
+  },
+  "mp-1099034": {
+   "formula": "NaMn2P2O9",
+   "nsites": 56,
+   "energy_above_hull": 0.0058368019642909275,
+   "spacegroup": "Pnma"
+  },
+  "mp-1101553": {
+   "formula": "Fe3(PO4)4",
+   "nsites": 46,
+   "energy_above_hull": 0.12496929436594417,
+   "spacegroup": "P-1"
+  },
+  "mp-1101601": {
+   "formula": "LiV2(PO4)3",
+   "nsites": 72,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P2/c"
+  },
+  "mp-1101673": {
+   "formula": "NaCr2O4",
+   "nsites": 28,
+   "energy_above_hull": 0.0620536704761907,
+   "spacegroup": "Pmmn"
+  },
+  "mp-1101677": {
+   "formula": "NaV2O5",
+   "nsites": 16,
+   "energy_above_hull": 0.09472445874999558,
+   "spacegroup": "Pmmn"
+  },
+  "mp-1101719": {
+   "formula": "NaCr3O8",
+   "nsites": 24,
+   "energy_above_hull": 0.029265952916667004,
+   "spacegroup": "Pnnm"
+  },
+  "mp-1110680": {
+   "formula": "Rb2LiSbCl6",
+   "nsites": 10,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-1110700": {
+   "formula": "Rb2NaSbBr6",
+   "nsites": 10,
+   "energy_above_hull": 0.03137841575000344,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-1110703": {
+   "formula": "Rb2NaMoBr6",
+   "nsites": 10,
+   "energy_above_hull": 0.045588960458333716,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-1110708": {
+   "formula": "Rb2LiSbBr6",
+   "nsites": 10,
+   "energy_above_hull": 0.03290910175000361,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-1110711": {
+   "formula": "Rb2LiMoBr6",
+   "nsites": 10,
+   "energy_above_hull": 0.054742098458334,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-1110855": {
+   "formula": "K2LiMoCl6",
+   "nsites": 10,
+   "energy_above_hull": 0.0386477632499993,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-1110861": {
+   "formula": "K2NaMoCl6",
+   "nsites": 10,
+   "energy_above_hull": 0.03418404349999982,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-1110989": {
+   "formula": "Cs2LiMoCl6",
+   "nsites": 10,
+   "energy_above_hull": 0.03382268575000413,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-1111434": {
+   "formula": "Cs2NaMoCl6",
+   "nsites": 10,
+   "energy_above_hull": 0.00711355075000597,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-1111439": {
+   "formula": "Cs2LiSbCl6",
+   "nsites": 10,
+   "energy_above_hull": 0.018736179999997216,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-1111822": {
+   "formula": "Cs2NaMoBr6",
+   "nsites": 10,
+   "energy_above_hull": 0.029777837999998003,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-1111835": {
+   "formula": "Cs2LiSbBr6",
+   "nsites": 10,
+   "energy_above_hull": 0.022989746500001296,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-1111847": {
+   "formula": "Cs2LiMoBr6",
+   "nsites": 10,
+   "energy_above_hull": 0.0485634149999985,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-1111927": {
+   "formula": "K2LiCrF6",
+   "nsites": 10,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-1112142": {
+   "formula": "Cs2NaSbBr6",
+   "nsites": 10,
+   "energy_above_hull": 0.01358324050000137,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-11206": {
+   "formula": "LiTi(SiO3)2",
+   "nsites": 20,
+   "energy_above_hull": 0.034577460366669754,
+   "spacegroup": "C2/c"
+  },
+  "mp-1120756": {
+   "formula": "NaVF3",
+   "nsites": 20,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Pnma"
+  },
+  "mp-1142713": {
+   "formula": "Mn(SiO3)2",
+   "nsites": 18,
+   "energy_above_hull": 0.11874875583333377,
+   "spacegroup": "C2/c"
+  },
+  "mp-1173562": {
+   "formula": "NaV3Fe2CuO12",
+   "nsites": 38,
+   "energy_above_hull": 0.008073857368417592,
+   "spacegroup": "P1"
+  },
+  "mp-1176378": {
+   "formula": "Na4Co2C4SO16",
+   "nsites": 54,
+   "energy_above_hull": 0.053681964518514924,
+   "spacegroup": "P1"
+  },
+  "mp-1176395": {
+   "formula": "Na2MnPCO7",
+   "nsites": 48,
+   "energy_above_hull": 0.009306686666680442,
+   "spacegroup": "P1"
+  },
+  "mp-1176404": {
+   "formula": "Na2CuCSO7",
+   "nsites": 24,
+   "energy_above_hull": 0.025830923333334255,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-1176434": {
+   "formula": "Na(NiO2)2",
+   "nsites": 28,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Pc"
+  },
+  "mp-1176437": {
+   "formula": "MnF3",
+   "nsites": 16,
+   "energy_above_hull": 0.0018928274999989725,
+   "spacegroup": "Pnma"
+  },
+  "mp-1176697": {
+   "formula": "LiFePCO7",
+   "nsites": 22,
+   "energy_above_hull": 0.05974599528409108,
+   "spacegroup": "P-1"
+  },
+  "mp-1176774": {
+   "formula": "LiCr2O4",
+   "nsites": 7,
+   "energy_above_hull": 0.08051817174603393,
+   "spacegroup": "P2/m"
+  },
+  "mp-1177902": {
+   "formula": "Li2MnP2O7",
+   "nsites": 48,
+   "energy_above_hull": 0.03317222874997228,
+   "spacegroup": "P-1"
+  },
+  "mp-1177952": {
+   "formula": "Li2FeBAsO7",
+   "nsites": 24,
+   "energy_above_hull": 0.09542842260912465,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-1178257": {
+   "formula": "Fe7(PO4)8",
+   "nsites": 47,
+   "energy_above_hull": 0.10479411809397554,
+   "spacegroup": "Cm"
+  },
+  "mp-1178258": {
+   "formula": "FeCSO7",
+   "nsites": 20,
+   "energy_above_hull": 0.08934333341667244,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-1178446": {
+   "formula": "CoPO4",
+   "nsites": 48,
+   "energy_above_hull": 0.0302525383333343,
+   "spacegroup": "Pca2_1"
+  },
+  "mp-1184201": {
+   "formula": "Cs2SbCl6",
+   "nsites": 36,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-1185265": {
+   "formula": "Li3Sn",
+   "nsites": 4,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-1186080": {
+   "formula": "Na3Sn",
+   "nsites": 4,
+   "energy_above_hull": 0.04590408762499898,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-1197196": {
+   "formula": "Li2Mo15Se19",
+   "nsites": 72,
+   "energy_above_hull": 0.07164706749999894,
+   "spacegroup": "R-3c"
+  },
+  "mp-1199740": {
+   "formula": "Na2Mo15Se19",
+   "nsites": 72,
+   "energy_above_hull": 0.04336536041666861,
+   "spacegroup": "R-3c"
+  },
+  "mp-1205757": {
+   "formula": "Rb2MoBr6",
+   "nsites": 9,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-1206403": {
+   "formula": "Rb2LiVCl6",
+   "nsites": 10,
+   "energy_above_hull": 0.021466898999998207,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-1206768": {
+   "formula": "Rb2NaVCl6",
+   "nsites": 10,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-1207160": {
+   "formula": "Rb2SbCl6",
+   "nsites": 9,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-1207222": {
+   "formula": "Rb2VCl6",
+   "nsites": 9,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-1207229": {
+   "formula": "Cs2MoBr6",
+   "nsites": 9,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-1210501": {
+   "formula": "Na2Mn3(PO4)3",
+   "nsites": 40,
+   "energy_above_hull": 0.0,
+   "spacegroup": "C2/c"
+  },
+  "mp-1211950": {
+   "formula": "K2CrF6",
+   "nsites": 9,
+   "energy_above_hull": 0.001807286666667629,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-1220892": {
+   "formula": "NaTi3Nb(CuO4)3",
+   "nsites": 20,
+   "energy_above_hull": 0.07217531487499951,
+   "spacegroup": "R-3"
+  },
+  "mp-1221553": {
+   "formula": "Na3Mo15Se19",
+   "nsites": 74,
+   "energy_above_hull": 0.03852192432431778,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-1222710": {
+   "formula": "LiV5O10",
+   "nsites": 16,
+   "energy_above_hull": 0.0891546242187502,
+   "spacegroup": "C2"
+  },
+  "mp-1223482": {
+   "formula": "Li3Mo15Se19",
+   "nsites": 74,
+   "energy_above_hull": 0.043912810810812886,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-1238795": {
+   "formula": "Na(CrS2)2",
+   "nsites": 7,
+   "energy_above_hull": 0.045784899084820196,
+   "spacegroup": "P2/m"
+  },
+  "mp-1265975": {
+   "formula": "V(SiO3)2",
+   "nsites": 36,
+   "energy_above_hull": 0.08544586175926483,
+   "spacegroup": "P-1"
+  },
+  "mp-1273274": {
+   "formula": "LiNi3O4",
+   "nsites": 16,
+   "energy_above_hull": 0.003079798541667955,
+   "spacegroup": "C2/m"
+  },
+  "mp-1274483": {
+   "formula": "NaNiO2",
+   "nsites": 16,
+   "energy_above_hull": 0.012753404375000166,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-1314210": {
+   "formula": "Li(NiO2)2",
+   "nsites": 14,
+   "energy_above_hull": 6.878767857187995e-05,
+   "spacegroup": "Imma"
+  },
+  "mp-1350503": {
+   "formula": "V2P2O9",
+   "nsites": 52,
+   "energy_above_hull": 0.04534112711539251,
+   "spacegroup": "Pnma"
+  },
+  "mp-1356526": {
+   "formula": "Fe3P3O13",
+   "nsites": 38,
+   "energy_above_hull": 0.11696213434210456,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-1364316": {
+   "formula": "Ge3(MoO6)2",
+   "nsites": 68,
+   "energy_above_hull": 0.17547898117647076,
+   "spacegroup": "Ia-3d"
+  },
+  "mp-1442954": {
+   "formula": "CrS2",
+   "nsites": 12,
+   "energy_above_hull": 0.02946100666666851,
+   "spacegroup": "R-3m"
+  },
+  "mp-1568351": {
+   "formula": "LiCrP2O7",
+   "nsites": 44,
+   "energy_above_hull": 0.038718748863635355,
+   "spacegroup": "C2/m"
+  },
+  "mp-18162": {
+   "formula": "Li(CuO)2",
+   "nsites": 20,
+   "energy_above_hull": 0.004688839499999986,
+   "spacegroup": "Pnma"
+  },
+  "mp-18713": {
+   "formula": "Ba2Li(CuO2)3",
+   "nsites": 24,
+   "energy_above_hull": 0.008382105052080036,
+   "spacegroup": "Fmmm"
+  },
+  "mp-18727": {
+   "formula": "LiCr(SiO3)2",
+   "nsites": 40,
+   "energy_above_hull": 0.006077734666666501,
+   "spacegroup": "C2/c"
+  },
+  "mp-18999": {
+   "formula": "NaMn7O12",
+   "nsites": 20,
+   "energy_above_hull": 0.028777094025572936,
+   "spacegroup": "Im-3"
+  },
+  "mp-19226": {
+   "formula": "NaFePO4",
+   "nsites": 28,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Pnma"
+  },
+  "mp-19287": {
+   "formula": "NaV(SiO3)2",
+   "nsites": 40,
+   "energy_above_hull": 0.0,
+   "spacegroup": "C2/c"
+  },
+  "mp-19326": {
+   "formula": "MnO2",
+   "nsites": 12,
+   "energy_above_hull": 0.015701586388887634,
+   "spacegroup": "Pnma"
+  },
+  "mp-19349": {
+   "formula": "NaMn(SiO3)2",
+   "nsites": 20,
+   "energy_above_hull": 0.010692243399301304,
+   "spacegroup": "C2/c"
+  },
+  "mp-19367": {
+   "formula": "NaCr(SiO3)2",
+   "nsites": 20,
+   "energy_above_hull": 0.0,
+   "spacegroup": "C2/c"
+  },
+  "mp-2207": {
+   "formula": "NbSe2",
+   "nsites": 6,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P6_3/mmc"
+  },
+  "mp-22173": {
+   "formula": "LiFe(GeO3)2",
+   "nsites": 20,
+   "energy_above_hull": 0.02919872524999878,
+   "spacegroup": "C2/c"
+  },
+  "mp-2220540": {
+   "formula": "Cr3O8",
+   "nsites": 22,
+   "energy_above_hull": 0.04663253309090987,
+   "spacegroup": "P2_1/c"
+  },
+  "mp-22614": {
+   "formula": "NaFe(GeO3)2",
+   "nsites": 20,
+   "energy_above_hull": 0.0,
+   "spacegroup": "C2/c"
+  },
+  "mp-23621": {
+   "formula": "NaBi(PO3)4",
+   "nsites": 72,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P2_1/c"
+  },
+  "mp-25205": {
+   "formula": "Cu5(Si2O7)2",
+   "nsites": 23,
+   "energy_above_hull": 0.1222508279529011,
+   "spacegroup": "P-1"
+  },
+  "mp-25223": {
+   "formula": "MnO2",
+   "nsites": 3,
+   "energy_above_hull": 0.06357083222222215,
+   "spacegroup": "P-3m1"
+  },
+  "mp-25225": {
+   "formula": "Ba2(CuO2)3",
+   "nsites": 22,
+   "energy_above_hull": 0.058274485909092455,
+   "spacegroup": "Fmmm"
+  },
+  "mp-25238": {
+   "formula": "Cr(SiO3)2",
+   "nsites": 18,
+   "energy_above_hull": 0.11308937259257767,
+   "spacegroup": "C2/c"
+  },
+  "mp-25262": {
+   "formula": "TiO2",
+   "nsites": 12,
+   "energy_above_hull": 0.18523163333333237,
+   "spacegroup": "Fd-3m"
+  },
+  "mp-25301": {
+   "formula": "Ti(SiO3)2",
+   "nsites": 18,
+   "energy_above_hull": 0.045384069537037774,
+   "spacegroup": "C2/c"
+  },
+  "mp-25372": {
+   "formula": "LiCuO2",
+   "nsites": 4,
+   "energy_above_hull": 0.06798781749999971,
+   "spacegroup": "R-3m"
+  },
+  "mp-25378": {
+   "formula": "CuO2",
+   "nsites": 3,
+   "energy_above_hull": 0.18012035187499986,
+   "spacegroup": "R-3m"
+  },
+  "mp-25400": {
+   "formula": "Li2TiPCO7",
+   "nsites": 24,
+   "energy_above_hull": 0.13006719541666278,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-25418": {
+   "formula": "LiTiPCO7",
+   "nsites": 22,
+   "energy_above_hull": 0.024932997272729907,
+   "spacegroup": "P2_1"
+  },
+  "mp-25428": {
+   "formula": "NiO2",
+   "nsites": 12,
+   "energy_above_hull": 0.14018800527777842,
+   "spacegroup": "Fd-3m"
+  },
+  "mp-25542": {
+   "formula": "LiMnO2",
+   "nsites": 8,
+   "energy_above_hull": 0.011864195000001132,
+   "spacegroup": "Cm"
+  },
+  "mp-25885": {
+   "formula": "LiCuPO4",
+   "nsites": 14,
+   "energy_above_hull": 0.05374061499999616,
+   "spacegroup": "Fdd2"
+  },
+  "mp-25886": {
+   "formula": "CuPO4",
+   "nsites": 12,
+   "energy_above_hull": 0.08627906333334678,
+   "spacegroup": "Fdd2"
+  },
+  "mp-25943": {
+   "formula": "Li2CuP2O7",
+   "nsites": 48,
+   "energy_above_hull": 0.03879896374999969,
+   "spacegroup": "P2_1/c"
+  },
+  "mp-26267": {
+   "formula": "Li2Cu(PO3)4",
+   "nsites": 76,
+   "energy_above_hull": 0.021449327061409562,
+   "spacegroup": "Pnma"
+  },
+  "mp-26303": {
+   "formula": "Li6Cu9(PO4)8",
+   "nsites": 55,
+   "energy_above_hull": 0.025080087454552924,
+   "spacegroup": "P-1"
+  },
+  "mp-26304": {
+   "formula": "Cu9(PO4)8",
+   "nsites": 49,
+   "energy_above_hull": 0.018077431428571877,
+   "spacegroup": "P-1"
+  },
+  "mp-26446": {
+   "formula": "Sn4(PO4)3",
+   "nsites": 38,
+   "energy_above_hull": 0.0888428108552608,
+   "spacegroup": "R3c"
+  },
+  "mp-26574": {
+   "formula": "Bi(PO3)4",
+   "nsites": 68,
+   "energy_above_hull": 0.04116987044119824,
+   "spacegroup": "P2_1/c"
+  },
+  "mp-26629": {
+   "formula": "LiTiP2O7",
+   "nsites": 22,
+   "energy_above_hull": 0.05390715035497795,
+   "spacegroup": "P2_1"
+  },
+  "mp-26630": {
+   "formula": "TiP2O7",
+   "nsites": 20,
+   "energy_above_hull": 0.007766004499998758,
+   "spacegroup": "P2_1"
+  },
+  "mp-26778": {
+   "formula": "CrP2O7",
+   "nsites": 40,
+   "energy_above_hull": 0.13335600050000895,
+   "spacegroup": "C2/m"
+  },
+  "mp-26807": {
+   "formula": "Li3Fe3(PO4)4",
+   "nsites": 52,
+   "energy_above_hull": 0.04527056990384626,
+   "spacegroup": "C2/c"
+  },
+  "mp-27826": {
+   "formula": "K2MoCl6",
+   "nsites": 9,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-28269": {
+   "formula": "Cs2SbBr6",
+   "nsites": 9,
+   "energy_above_hull": 0.000332770833335605,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-28649": {
+   "formula": "NaTi8O13",
+   "nsites": 22,
+   "energy_above_hull": 0.004929603409074446,
+   "spacegroup": "R-3"
+  },
+  "mp-32077": {
+   "formula": "Mo2(PO4)3",
+   "nsites": 34,
+   "energy_above_hull": 0.008756508823529074,
+   "spacegroup": "C2"
+  },
+  "mp-32080": {
+   "formula": "LiMo2P3O13",
+   "nsites": 76,
+   "energy_above_hull": 0.03490295587719672,
+   "spacegroup": "P2_1"
+  },
+  "mp-32113": {
+   "formula": "Mo2P3O13",
+   "nsites": 36,
+   "energy_above_hull": 0.012988344861110335,
+   "spacegroup": "P-1"
+  },
+  "mp-504265": {
+   "formula": "CuPO4",
+   "nsites": 24,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P2_1/c"
+  },
+  "mp-504324": {
+   "formula": "Bi(PO3)4",
+   "nsites": 34,
+   "energy_above_hull": 0.03678670264708117,
+   "spacegroup": "P2_1"
+  },
+  "mp-505090": {
+   "formula": "Na(CuO)2",
+   "nsites": 20,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Pnma"
+  },
+  "mp-510752": {
+   "formula": "CuO",
+   "nsites": 16,
+   "energy_above_hull": 0.1527847362500001,
+   "spacegroup": "Pnma"
+  },
+  "mp-540395": {
+   "formula": "Sn4(PO4)3",
+   "nsites": 38,
+   "energy_above_hull": 0.09132771085526059,
+   "spacegroup": "P6_3"
+  },
+  "mp-541674": {
+   "formula": "NaMo2(PO4)3",
+   "nsites": 36,
+   "energy_above_hull": 0.016229179305552677,
+   "spacegroup": "R-3c"
+  },
+  "mp-554014": {
+   "formula": "Li2Cu5(Si2O7)2",
+   "nsites": 25,
+   "energy_above_hull": 0.07663433873333148,
+   "spacegroup": "P-1"
+  },
+  "mp-554252": {
+   "formula": "K2NaCrF6",
+   "nsites": 10,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-554777": {
+   "formula": "NaCuPO4",
+   "nsites": 28,
+   "energy_above_hull": 0.02728293285714667,
+   "spacegroup": "P2_1/c"
+  },
+  "mp-555660": {
+   "formula": "Li2V6O13",
+   "nsites": 21,
+   "energy_above_hull": 0.09111863494046979,
+   "spacegroup": "C2/m"
+  },
+  "mp-556540": {
+   "formula": "Na3Fe3(PO4)4",
+   "nsites": 52,
+   "energy_above_hull": 0.0,
+   "spacegroup": "C2/c"
+  },
+  "mp-556560": {
+   "formula": "MnF3",
+   "nsites": 8,
+   "energy_above_hull": 0.0,
+   "spacegroup": "C2/c"
+  },
+  "mp-556822": {
+   "formula": "Na2CuP2O7",
+   "nsites": 48,
+   "energy_above_hull": 0.00820552062500024,
+   "spacegroup": "P2_1/c"
+  },
+  "mp-557171": {
+   "formula": "Na2Cu(PO3)4",
+   "nsites": 38,
+   "energy_above_hull": 0.0,
+   "spacegroup": "C2/c"
+  },
+  "mp-557638": {
+   "formula": "NaMo2P3O13",
+   "nsites": 38,
+   "energy_above_hull": 0.012870764122812517,
+   "spacegroup": "P-1"
+  },
+  "mp-558048": {
+   "formula": "NaV(GeO3)2",
+   "nsites": 40,
+   "energy_above_hull": 0.0,
+   "spacegroup": "C2/c"
+  },
+  "mp-560242": {
+   "formula": "NaMnF3",
+   "nsites": 20,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Pnma"
+  },
+  "mp-560368": {
+   "formula": "Na6Cu9(PO4)8",
+   "nsites": 55,
+   "energy_above_hull": 0.0036292607272807587,
+   "spacegroup": "P-1"
+  },
+  "mp-560506": {
+   "formula": "NaTiP2O7",
+   "nsites": 44,
+   "energy_above_hull": 0.06147092974134427,
+   "spacegroup": "P2_1/c"
+  },
+  "mp-568488": {
+   "formula": "Mo15Se19",
+   "nsites": 68,
+   "energy_above_hull": 0.06543983102941198,
+   "spacegroup": "R-3c"
+  },
+  "mp-570170": {
+   "formula": "Mo15Se19",
+   "nsites": 68,
+   "energy_above_hull": 0.06381338147058813,
+   "spacegroup": "P6_3/m"
+  },
+  "mp-570990": {
+   "formula": "Cs2MoCl6",
+   "nsites": 9,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-573024": {
+   "formula": "Na2Cu5(Si2O7)2",
+   "nsites": 25,
+   "energy_above_hull": 0.0551140968333339,
+   "spacegroup": "P-1"
+  },
+  "mp-578606": {
+   "formula": "NaCuO2",
+   "nsites": 4,
+   "energy_above_hull": 0.13669345624999973,
+   "spacegroup": "R-3m"
+  },
+  "mp-585184": {
+   "formula": "Mo2P3O13",
+   "nsites": 72,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P2_1"
+  },
+  "mp-585265": {
+   "formula": "LiMo2(PO4)3",
+   "nsites": 36,
+   "energy_above_hull": 0.0,
+   "spacegroup": "C2"
+  },
+  "mp-6226": {
+   "formula": "NaSn4(PO4)3",
+   "nsites": 40,
+   "energy_above_hull": 0.0,
+   "spacegroup": "R3c"
+  },
+  "mp-6465": {
+   "formula": "NaTi(SiO3)2",
+   "nsites": 20,
+   "energy_above_hull": 0.013446209238093587,
+   "spacegroup": "C2/c"
+  },
+  "mp-6496": {
+   "formula": "Ba2Na(CuO2)3",
+   "nsites": 24,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Fmmm"
+  },
+  "mp-656887": {
+   "formula": "Ni3O4",
+   "nsites": 14,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Cmmm"
+  },
+  "mp-672984": {
+   "formula": "LiCu(PO3)4",
+   "nsites": 72,
+   "energy_above_hull": 0.04816635796295454,
+   "spacegroup": "P2_12_12_1"
+  },
+  "mp-673098": {
+   "formula": "LiBi(PO3)4",
+   "nsites": 36,
+   "energy_above_hull": 0.04069335083333403,
+   "spacegroup": "P2_1"
+  },
+  "mp-673101": {
+   "formula": "LiSn4(PO4)3",
+   "nsites": 40,
+   "energy_above_hull": 0.03933400933332898,
+   "spacegroup": "P6_3"
+  },
+  "mp-6761": {
+   "formula": "NaTi2(PO4)3",
+   "nsites": 36,
+   "energy_above_hull": 0.0,
+   "spacegroup": "R-3c"
+  },
+  "mp-684120": {
+   "formula": "LiCuP2O7",
+   "nsites": 44,
+   "energy_above_hull": 0.04691813492424224,
+   "spacegroup": "P2_1/c"
+  },
+  "mp-699599": {
+   "formula": "LiCa9Co(PO4)7",
+   "nsites": 92,
+   "energy_above_hull": 0.02483177288043681,
+   "spacegroup": "R3c"
+  },
+  "mp-705024": {
+   "formula": "VP2O7",
+   "nsites": 40,
+   "energy_above_hull": 0.0675697947499998,
+   "spacegroup": "P-1"
+  },
+  "mp-705056": {
+   "formula": "LiVP2O7",
+   "nsites": 44,
+   "energy_above_hull": 0.032393132045468676,
+   "spacegroup": "P1"
+  },
+  "mp-705293": {
+   "formula": "Li3V2(PO4)3",
+   "nsites": 40,
+   "energy_above_hull": 0.025548431500006963,
+   "spacegroup": "Cc"
+  },
+  "mp-705355": {
+   "formula": "Li2Mn(PO3)5",
+   "nsites": 46,
+   "energy_above_hull": 0.03080228289854947,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-705448": {
+   "formula": "LiNiPO4",
+   "nsites": 112,
+   "energy_above_hull": 0.06981763374999961,
+   "spacegroup": "Cc"
+  },
+  "mp-705637": {
+   "formula": "NiPO4",
+   "nsites": 96,
+   "energy_above_hull": 0.540968823020842,
+   "spacegroup": "Cc"
+  },
+  "mp-714929": {
+   "formula": "CrO2",
+   "nsites": 6,
+   "energy_above_hull": 0.18456060166663413,
+   "spacegroup": "C2/m"
+  },
+  "mp-752643": {
+   "formula": "NaTi2O4",
+   "nsites": 14,
+   "energy_above_hull": 0.038360103571429605,
+   "spacegroup": "Fd-3m"
+  },
+  "mp-752850": {
+   "formula": "LiNiO2",
+   "nsites": 16,
+   "energy_above_hull": 0.010501223958334194,
+   "spacegroup": "C2/m"
+  },
+  "mp-752938": {
+   "formula": "LiMnF3",
+   "nsites": 10,
+   "energy_above_hull": 0.034239468500000036,
+   "spacegroup": "R-3c"
+  },
+  "mp-752989": {
+   "formula": "Ti8O13",
+   "nsites": 21,
+   "energy_above_hull": 0.009953984761905232,
+   "spacegroup": "R-3"
+  },
+  "mp-753267": {
+   "formula": "Na2V6O13",
+   "nsites": 21,
+   "energy_above_hull": 0.058784580158731004,
+   "spacegroup": "C2/m"
+  },
+  "mp-753447": {
+   "formula": "LiMn(SiO3)2",
+   "nsites": 20,
+   "energy_above_hull": 0.03783304273470378,
+   "spacegroup": "C2/c"
+  },
+  "mp-7543": {
+   "formula": "LiVS2",
+   "nsites": 4,
+   "energy_above_hull": 0.05358763535714495,
+   "spacegroup": "P-3m1"
+  },
+  "mp-754430": {
+   "formula": "Mn7O12",
+   "nsites": 19,
+   "energy_above_hull": 0.0557821250657895,
+   "spacegroup": "Im-3"
+  },
+  "mp-754638": {
+   "formula": "Na4Ti3O8",
+   "nsites": 15,
+   "energy_above_hull": 0.08205854514285704,
+   "spacegroup": "C2/m"
+  },
+  "mp-755263": {
+   "formula": "CrS2",
+   "nsites": 3,
+   "energy_above_hull": 0.12411229119791756,
+   "spacegroup": "P-3m1"
+  },
+  "mp-755266": {
+   "formula": "Li4Ti3O8",
+   "nsites": 15,
+   "energy_above_hull": 0.05955124016666513,
+   "spacegroup": "C2/m"
+  },
+  "mp-755726": {
+   "formula": "Li2FePCO7",
+   "nsites": 24,
+   "energy_above_hull": 0.030147476145830687,
+   "spacegroup": "P-1"
+  },
+  "mp-755797": {
+   "formula": "LiTi8O13",
+   "nsites": 22,
+   "energy_above_hull": 0.05978826068180787,
+   "spacegroup": "R-3"
+  },
+  "mp-756330": {
+   "formula": "Na2FeBAsO7",
+   "nsites": 24,
+   "energy_above_hull": 0.05585872014880788,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-756645": {
+   "formula": "Li5Ti3O8",
+   "nsites": 16,
+   "energy_above_hull": 0.02244760843749738,
+   "spacegroup": "R-3m"
+  },
+  "mp-757045": {
+   "formula": "Ti3Nb(CuO4)3",
+   "nsites": 19,
+   "energy_above_hull": 0.0737541212922892,
+   "spacegroup": "R-3"
+  },
+  "mp-757059": {
+   "formula": "MnP2O7",
+   "nsites": 20,
+   "energy_above_hull": 0.22971092924999947,
+   "spacegroup": "P-1"
+  },
+  "mp-758373": {
+   "formula": "LiCoPO4",
+   "nsites": 56,
+   "energy_above_hull": 0.005501331964280709,
+   "spacegroup": "Pca2_1"
+  },
+  "mp-758511": {
+   "formula": "Li2V2(PO4)3",
+   "nsites": 38,
+   "energy_above_hull": 0.004772949495620793,
+   "spacegroup": "P-1"
+  },
+  "mp-759097": {
+   "formula": "VF3",
+   "nsites": 16,
+   "energy_above_hull": 0.0013429462500003098,
+   "spacegroup": "Pnma"
+  },
+  "mp-759333": {
+   "formula": "Na7Ti11O24",
+   "nsites": 42,
+   "energy_above_hull": 0.021544257874149153,
+   "spacegroup": "C2/m"
+  },
+  "mp-759435": {
+   "formula": "LiCu(PO3)3",
+   "nsites": 56,
+   "energy_above_hull": 0.008968164107154841,
+   "spacegroup": "P2_12_12_1"
+  },
+  "mp-759473": {
+   "formula": "Na5Ti3O8",
+   "nsites": 16,
+   "energy_above_hull": 0.04478238995210759,
+   "spacegroup": "R-3m"
+  },
+  "mp-759981": {
+   "formula": "NaCu(PO3)3",
+   "nsites": 56,
+   "energy_above_hull": 0.019008263035725115,
+   "spacegroup": "P-1"
+  },
+  "mp-760062": {
+   "formula": "Na3Ti8O16",
+   "nsites": 54,
+   "energy_above_hull": 0.03846399604938355,
+   "spacegroup": "Pmmn"
+  },
+  "mp-760263": {
+   "formula": "Na8Fe7(PO4)8",
+   "nsites": 55,
+   "energy_above_hull": 0.061339868318182056,
+   "spacegroup": "Cm"
+  },
+  "mp-760957": {
+   "formula": "NaCuP2O7",
+   "nsites": 44,
+   "energy_above_hull": 0.019174254393941048,
+   "spacegroup": "P2_1/c"
+  },
+  "mp-761010": {
+   "formula": "TiP2O7",
+   "nsites": 40,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P2_1/c"
+  },
+  "mp-761046": {
+   "formula": "Na3Ti2(PO4)3",
+   "nsites": 40,
+   "energy_above_hull": 0.057389009243145495,
+   "spacegroup": "R-3"
+  },
+  "mp-761087": {
+   "formula": "NaTiO2",
+   "nsites": 16,
+   "energy_above_hull": 0.04269689433668589,
+   "spacegroup": "Fd-3m"
+  },
+  "mp-764115": {
+   "formula": "V3O7",
+   "nsites": 60,
+   "energy_above_hull": 0.0948164035000012,
+   "spacegroup": "P31c"
+  },
+  "mp-764537": {
+   "formula": "Na9Mn15O32",
+   "nsites": 56,
+   "energy_above_hull": 0.045451255044640426,
+   "spacegroup": "P1"
+  },
+  "mp-766254": {
+   "formula": "Cu(PO3)3",
+   "nsites": 52,
+   "energy_above_hull": 0.019600165288473193,
+   "spacegroup": "P2_12_12_1"
+  },
+  "mp-766543": {
+   "formula": "Li7Ti11O24",
+   "nsites": 42,
+   "energy_above_hull": 0.031106062142857382,
+   "spacegroup": "Pm"
+  },
+  "mp-766548": {
+   "formula": "Li4Ti11O24",
+   "nsites": 39,
+   "energy_above_hull": 0.044183230576923194,
+   "spacegroup": "P1"
+  },
+  "mp-767550": {
+   "formula": "Na2TiPCO7",
+   "nsites": 24,
+   "energy_above_hull": 0.08060773283020417,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-767556": {
+   "formula": "NaTiPCO7",
+   "nsites": 22,
+   "energy_above_hull": 0.02413546849746684,
+   "spacegroup": "P2_1"
+  },
+  "mp-768444": {
+   "formula": "MnPO4",
+   "nsites": 36,
+   "energy_above_hull": 0.026512535000001947,
+   "spacegroup": "C2/c"
+  },
+  "mp-768589": {
+   "formula": "Li3CuAsCO7",
+   "nsites": 26,
+   "energy_above_hull": 0.05516209730768562,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-768599": {
+   "formula": "LiCuCSO7",
+   "nsites": 22,
+   "energy_above_hull": 0.06004448859848388,
+   "spacegroup": "P2_1"
+  },
+  "mp-768661": {
+   "formula": "NaFeCSO7",
+   "nsites": 22,
+   "energy_above_hull": 0.05304213166666827,
+   "spacegroup": "P2_1"
+  },
+  "mp-769450": {
+   "formula": "Li9Mn15O32",
+   "nsites": 56,
+   "energy_above_hull": 0.005941570803557283,
+   "spacegroup": "P1"
+  },
+  "mp-769469": {
+   "formula": "NaMnPCO7",
+   "nsites": 44,
+   "energy_above_hull": 0.02144671568182588,
+   "spacegroup": "P1"
+  },
+  "mp-769564": {
+   "formula": "NaVPCO7",
+   "nsites": 44,
+   "energy_above_hull": 0.03670100545454513,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-770369": {
+   "formula": "LiNiCSO7",
+   "nsites": 22,
+   "energy_above_hull": 0.06649821693182201,
+   "spacegroup": "P2_1"
+  },
+  "mp-770477": {
+   "formula": "Li2CuAsCO7",
+   "nsites": 24,
+   "energy_above_hull": 0.04356025805555053,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-770525": {
+   "formula": "Na6Mn2C4SO16",
+   "nsites": 58,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Fd-3"
+  },
+  "mp-770717": {
+   "formula": "Na2VPCO7",
+   "nsites": 48,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-770765": {
+   "formula": "Na3MnBAsO7",
+   "nsites": 52,
+   "energy_above_hull": 0.01684696361607685,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-770900": {
+   "formula": "NaMnAsCO7",
+   "nsites": 22,
+   "energy_above_hull": 0.01565530620707367,
+   "spacegroup": "P2_1"
+  },
+  "mp-770901": {
+   "formula": "LiFeCSO7",
+   "nsites": 22,
+   "energy_above_hull": 0.052603958371216564,
+   "spacegroup": "P2_1"
+  },
+  "mp-770902": {
+   "formula": "LiFeAsCO7",
+   "nsites": 22,
+   "energy_above_hull": 0.06906473613636166,
+   "spacegroup": "P2_1"
+  },
+  "mp-770905": {
+   "formula": "LiMnAsCO7",
+   "nsites": 22,
+   "energy_above_hull": 0.047601954469691954,
+   "spacegroup": "P2_1"
+  },
+  "mp-770939": {
+   "formula": "Li3FeAsCO7",
+   "nsites": 52,
+   "energy_above_hull": 0.048485174615385596,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-771011": {
+   "formula": "Li2FeCSO7",
+   "nsites": 24,
+   "energy_above_hull": 0.2212630814583374,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-771027": {
+   "formula": "Li2FeAsCO7",
+   "nsites": 48,
+   "energy_above_hull": 0.026211699999994842,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-771029": {
+   "formula": "Li3FeBAsO7",
+   "nsites": 26,
+   "energy_above_hull": 0.0923926243956057,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-771032": {
+   "formula": "Na2CuAsCO7",
+   "nsites": 24,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-771034": {
+   "formula": "Li3MnAsCO7",
+   "nsites": 52,
+   "energy_above_hull": 0.06042090115384635,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-771035": {
+   "formula": "Na3MnAsCO7",
+   "nsites": 52,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-771138": {
+   "formula": "Na2FeCSO7",
+   "nsites": 48,
+   "energy_above_hull": 0.035865378333335585,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-771145": {
+   "formula": "Li2NiCSO7",
+   "nsites": 48,
+   "energy_above_hull": 0.06106806229167372,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-771151": {
+   "formula": "Li2MnAsCO7",
+   "nsites": 48,
+   "energy_above_hull": 0.026254811597210548,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-771164": {
+   "formula": "Na2MnBAsO7",
+   "nsites": 24,
+   "energy_above_hull": 0.059976801666678625,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-771387": {
+   "formula": "Li6Mn2C4SO16",
+   "nsites": 58,
+   "energy_above_hull": 0.05105504543103301,
+   "spacegroup": "Fd-3"
+  },
+  "mp-771393": {
+   "formula": "Na3FeBAsO7",
+   "nsites": 26,
+   "energy_above_hull": 0.030033047390113587,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-771969": {
+   "formula": "Li2CuCSO7",
+   "nsites": 24,
+   "energy_above_hull": 0.0770650989583217,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-772118": {
+   "formula": "NaCuCSO7",
+   "nsites": 22,
+   "energy_above_hull": 0.02945565583333476,
+   "spacegroup": "P2_1"
+  },
+  "mp-772153": {
+   "formula": "Na3CuAsCO7",
+   "nsites": 26,
+   "energy_above_hull": 0.00978030000000274,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-772164": {
+   "formula": "Li2V3O7",
+   "nsites": 72,
+   "energy_above_hull": 0.08552283878471645,
+   "spacegroup": "P31c"
+  },
+  "mp-773088": {
+   "formula": "V3Fe2CuO12",
+   "nsites": 36,
+   "energy_above_hull": 0.05014015031246899,
+   "spacegroup": "P-1"
+  },
+  "mp-773119": {
+   "formula": "Na2MnAsCO7",
+   "nsites": 24,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-774835": {
+   "formula": "Li8Fe7(PO4)8",
+   "nsites": 55,
+   "energy_above_hull": 0.030107899727263465,
+   "spacegroup": "Cm"
+  },
+  "mp-776152": {
+   "formula": "V2O5",
+   "nsites": 28,
+   "energy_above_hull": 0.004515061428572054,
+   "spacegroup": "Pnma"
+  },
+  "mp-776196": {
+   "formula": "Na6Ni2C4SO16",
+   "nsites": 58,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Fd-3"
+  },
+  "mp-776288": {
+   "formula": "FePO4",
+   "nsites": 24,
+   "energy_above_hull": 0.047334713333333944,
+   "spacegroup": "Pnma"
+  },
+  "mp-776330": {
+   "formula": "Li4Cu2C4SO16",
+   "nsites": 54,
+   "energy_above_hull": 0.08662487262345664,
+   "spacegroup": "Fddd"
+  },
+  "mp-776347": {
+   "formula": "Li4V2C4SO16",
+   "nsites": 54,
+   "energy_above_hull": 0.06642971972222167,
+   "spacegroup": "Fddd"
+  },
+  "mp-776358": {
+   "formula": "Li4Mn2C4SO16",
+   "nsites": 54,
+   "energy_above_hull": 0.06791401898149374,
+   "spacegroup": "Fddd"
+  },
+  "mp-776365": {
+   "formula": "Li9Mn21O40",
+   "nsites": 70,
+   "energy_above_hull": 0.005166711714278627,
+   "spacegroup": "P1"
+  },
+  "mp-776436": {
+   "formula": "Li6V2C4SO16",
+   "nsites": 58,
+   "energy_above_hull": 0.07169582502022376,
+   "spacegroup": "Fd-3"
+  },
+  "mp-776597": {
+   "formula": "NaCu(PO3)4",
+   "nsites": 36,
+   "energy_above_hull": 0.0061074131250133945,
+   "spacegroup": "Cc"
+  },
+  "mp-776603": {
+   "formula": "Mn15O32",
+   "nsites": 47,
+   "energy_above_hull": 0.13769114324468035,
+   "spacegroup": "C2/m"
+  },
+  "mp-777623": {
+   "formula": "Na4Mn2C4SO16",
+   "nsites": 54,
+   "energy_above_hull": 0.02985805302469302,
+   "spacegroup": "Fddd"
+  },
+  "mp-777965": {
+   "formula": "Na4Ti11O24",
+   "nsites": 39,
+   "energy_above_hull": 0.1110097615384511,
+   "spacegroup": "Cm"
+  },
+  "mp-779142": {
+   "formula": "Na4Cu2C4SO16",
+   "nsites": 54,
+   "energy_above_hull": 0.05160347537037424,
+   "spacegroup": "Fddd"
+  },
+  "mp-779530": {
+   "formula": "Cu(PO3)3",
+   "nsites": 52,
+   "energy_above_hull": 0.053529774326935176,
+   "spacegroup": "P-1"
+  },
+  "mp-780164": {
+   "formula": "Na6Co2C4SO16",
+   "nsites": 58,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Fd-3"
+  },
+  "mp-780401": {
+   "formula": "Li6Cu2C4SO16",
+   "nsites": 58,
+   "energy_above_hull": 0.06811816974137841,
+   "spacegroup": "Fd-3"
+  },
+  "mp-780565": {
+   "formula": "Na6Cu2C4SO16",
+   "nsites": 58,
+   "energy_above_hull": 0.04355205189655287,
+   "spacegroup": "Fd-3"
+  },
+  "mp-780573": {
+   "formula": "Ca9Co(PO4)7",
+   "nsites": 90,
+   "energy_above_hull": 0.004759217181216968,
+   "spacegroup": "R3c"
+  },
+  "mp-7939": {
+   "formula": "NaNbSe2",
+   "nsites": 8,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P6_3/mmc"
+  },
+  "mp-849511": {
+   "formula": "VO2",
+   "nsites": 15,
+   "energy_above_hull": 0.0636305126666521,
+   "spacegroup": "P-1"
+  },
+  "mp-849596": {
+   "formula": "Mn21O40",
+   "nsites": 61,
+   "energy_above_hull": 0.057628469911204405,
+   "spacegroup": "C2"
+  },
+  "mp-849736": {
+   "formula": "Mn(PO3)5",
+   "nsites": 42,
+   "energy_above_hull": 0.07073649087301703,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-849772": {
+   "formula": "LiTi3Nb(CuO4)3",
+   "nsites": 20,
+   "energy_above_hull": 0.08365767687500192,
+   "spacegroup": "P1"
+  },
+  "mp-850796": {
+   "formula": "Na6V2C4SO16",
+   "nsites": 58,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Fd-3"
+  },
+  "mp-850975": {
+   "formula": "Na4Ni2C4SO16",
+   "nsites": 54,
+   "energy_above_hull": 0.04666743731481482,
+   "spacegroup": "Fddd"
+  },
+  "mp-850995": {
+   "formula": "Na4V2C4SO16",
+   "nsites": 54,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Fddd"
+  },
+  "mp-866668": {
+   "formula": "Rb2SbBr6",
+   "nsites": 9,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-867971": {
+   "formula": "Mn15O32",
+   "nsites": 47,
+   "energy_above_hull": 0.11738687856382946,
+   "spacegroup": "C2/m"
+  },
+  "mp-870306": {
+   "formula": "V6O13",
+   "nsites": 38,
+   "energy_above_hull": 0.0430091634210541,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-9561": {
+   "formula": "VS2",
+   "nsites": 3,
+   "energy_above_hull": 0.014418861666664284,
+   "spacegroup": "P-3m1"
+  },
+  "mp-989514": {
+   "formula": "Cs2NaSbCl6",
+   "nsites": 10,
+   "energy_above_hull": 0.002034741999999312,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-989545": {
+   "formula": "Rb2NaSbCl6",
+   "nsites": 10,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Fm-3m"
+  },
+  "mp-999454": {
+   "formula": "NaVS2",
+   "nsites": 4,
+   "energy_above_hull": 0.02354756249999923,
+   "spacegroup": "P-3m1"
+  },
+  "mp-562419": {
+   "formula": "NaCa9Co(PO4)7",
+   "nsites": 92,
+   "energy_above_hull": 0.009460332282610118,
+   "spacegroup": "R3c"
+  },
+  "mp-540204": {
+   "formula": "Co2P3O10",
+   "nsites": 30,
+   "energy_above_hull": 0.010320031444437383,
+   "spacegroup": "P-1"
+  },
+  "mp-759675": {
+   "formula": "NaCo2P3O10",
+   "nsites": 32,
+   "energy_above_hull": 0.013573701614584266,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-22042": {
+   "formula": "LiCo2P3O10",
+   "nsites": 32,
+   "energy_above_hull": 0.001841549921876684,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-2761326": {
+   "formula": "CoPO4",
+   "nsites": 24,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P2/m"
+  },
+  "mp-562796": {
+   "formula": "NaCoPO4",
+   "nsites": 28,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P2_1/c"
+  },
+  "mp-674219": {
+   "formula": "LiCr3O8",
+   "nsites": 24,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Pnnm"
+  },
+  "mp-26974": {
+   "formula": "CrP2O7",
+   "nsites": 20,
+   "energy_above_hull": 0.025434357250008865,
+   "spacegroup": "P2_1"
+  },
+  "mp-17142": {
+   "formula": "NaCrP2O7",
+   "nsites": 44,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P2_1/c"
+  },
+  "mp-753395": {
+   "formula": "FePO4",
+   "nsites": 12,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P-1"
+  },
+  "mp-19017": {
+   "formula": "LiFePO4",
+   "nsites": 28,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Pnma"
+  },
+  "mp-553997": {
+   "formula": "Na2Mn(PO3)5",
+   "nsites": 46,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-761085": {
+   "formula": "Na9Mn21O40",
+   "nsites": 70,
+   "energy_above_hull": 0.03241065308928626,
+   "spacegroup": "C2"
+  },
+  "mp-770641": {
+   "formula": "LiMn7O12",
+   "nsites": 80,
+   "energy_above_hull": 0.05413542056666465,
+   "spacegroup": "I4_1/acd"
+  },
+  "mp-754649": {
+   "formula": "MnCSO7",
+   "nsites": 20,
+   "energy_above_hull": 0.08898641213888858,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-771824": {
+   "formula": "Na2MnCSO7",
+   "nsites": 24,
+   "energy_above_hull": 0.036719868749989004,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-780526": {
+   "formula": "Li2MnCSO7",
+   "nsites": 48,
+   "energy_above_hull": 0.06812439562500305,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-644514": {
+   "formula": "MnO2",
+   "nsites": 18,
+   "energy_above_hull": 0.0,
+   "spacegroup": "C2/m"
+  },
+  "mp-542710": {
+   "formula": "NaMn2O4",
+   "nsites": 28,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Pnma"
+  },
+  "mp-1272804": {
+   "formula": "LiMn2O4",
+   "nsites": 14,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Imma"
+  },
+  "mp-771660": {
+   "formula": "MnP2O7",
+   "nsites": 40,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P-1"
+  },
+  "mp-1198166": {
+   "formula": "Na2MnP2O7",
+   "nsites": 48,
+   "energy_above_hull": 0.0036536136111147144,
+   "spacegroup": "P1"
+  },
+  "mp-2767267": {
+   "formula": "MnPO4",
+   "nsites": 12,
+   "energy_above_hull": 0.0,
+   "spacegroup": "C2/c"
+  },
+  "mp-778864": {
+   "formula": "Li2Mn3(PO4)3",
+   "nsites": 40,
+   "energy_above_hull": 0.03963854550000878,
+   "spacegroup": "C2/c"
+  },
+  "mp-775855": {
+   "formula": "NaMnPO4",
+   "nsites": 28,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Pnma"
+  },
+  "mp-18997": {
+   "formula": "LiMnPO4",
+   "nsites": 28,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Pnma"
+  },
+  "mp-772415": {
+   "formula": "Na2FeAsCO7",
+   "nsites": 48,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-771144": {
+   "formula": "Na3FeAsCO7",
+   "nsites": 52,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-756481": {
+   "formula": "Na2FeBPO7",
+   "nsites": 24,
+   "energy_above_hull": 0.05539853564235564,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-756274": {
+   "formula": "Na3FeBPO7",
+   "nsites": 26,
+   "energy_above_hull": 0.02332231561813547,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-777716": {
+   "formula": "Li2FeBPO7",
+   "nsites": 24,
+   "energy_above_hull": 0.37320695883928234,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-756319": {
+   "formula": "Li3FeBPO7",
+   "nsites": 26,
+   "energy_above_hull": 0.23472120662087992,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-772135": {
+   "formula": "Na2FeSiCO7",
+   "nsites": 24,
+   "energy_above_hull": 0.04573463225694674,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-771204": {
+   "formula": "Na3FeSiCO7",
+   "nsites": 26,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-772072": {
+   "formula": "Li2FeSiCO7",
+   "nsites": 48,
+   "energy_above_hull": 0.10027944284722334,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-770822": {
+   "formula": "Li3FeSiCO7",
+   "nsites": 26,
+   "energy_above_hull": 0.2144363832692191,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-772182": {
+   "formula": "Li2MnBAsO7",
+   "nsites": 24,
+   "energy_above_hull": 0.0839331520734099,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-771037": {
+   "formula": "Li3MnBAsO7",
+   "nsites": 52,
+   "energy_above_hull": 0.09196512802655832,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-768579": {
+   "formula": "Na2MnBPO7",
+   "nsites": 24,
+   "energy_above_hull": 0.07341930586806278,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-768574": {
+   "formula": "Na3MnBPO7",
+   "nsites": 52,
+   "energy_above_hull": 0.007923116267177122,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-771706": {
+   "formula": "Li2MnBPO7",
+   "nsites": 24,
+   "energy_above_hull": 0.07461867802951438,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-757046": {
+   "formula": "Li3MnBPO7",
+   "nsites": 52,
+   "energy_above_hull": 0.08140493078925903,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-770912": {
+   "formula": "Na2MnSiCO7",
+   "nsites": 48,
+   "energy_above_hull": 0.026295848020835066,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-772101": {
+   "formula": "Na3MnSiCO7",
+   "nsites": 52,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-768606": {
+   "formula": "Li2MnSiCO7",
+   "nsites": 48,
+   "energy_above_hull": 0.07327730798611132,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-772668": {
+   "formula": "Li3MnSiCO7",
+   "nsites": 26,
+   "energy_above_hull": 0.04134151003924291,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-760126": {
+   "formula": "Na2V2(PO4)3",
+   "nsites": 76,
+   "energy_above_hull": 0.03575177092104642,
+   "spacegroup": "P2_1/c"
+  },
+  "mp-776557": {
+   "formula": "Na3V2(PO4)3",
+   "nsites": 40,
+   "energy_above_hull": 0.0,
+   "spacegroup": "C2/c"
+  },
+  "mp-768554": {
+   "formula": "Na2VBPO7",
+   "nsites": 48,
+   "energy_above_hull": 0.0903726230208548,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-756707": {
+   "formula": "Na3VBPO7",
+   "nsites": 52,
+   "energy_above_hull": 0.013613313935471716,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-771701": {
+   "formula": "Li2VBPO7",
+   "nsites": 48,
+   "energy_above_hull": 0.09443133258927539,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-768575": {
+   "formula": "Li3VBPO7",
+   "nsites": 26,
+   "energy_above_hull": 0.08819071576921989,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-772154": {
+   "formula": "Na2VSiCO7",
+   "nsites": 48,
+   "energy_above_hull": 0.02842685954861146,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-770947": {
+   "formula": "Na3VSiCO7",
+   "nsites": 52,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-770348": {
+   "formula": "Li2VSiCO7",
+   "nsites": 48,
+   "energy_above_hull": 0.07471652347221891,
+   "spacegroup": "P2_1"
+  },
+  "mp-768601": {
+   "formula": "Li3VSiCO7",
+   "nsites": 52,
+   "energy_above_hull": 0.03403948812500257,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-766225": {
+   "formula": "Na3(CoO2)4",
+   "nsites": 30,
+   "energy_above_hull": 0.0015495435000030255,
+   "spacegroup": "Pmmn"
+  },
+  "mp-18921": {
+   "formula": "NaCoO2",
+   "nsites": 4,
+   "energy_above_hull": 0.0,
+   "spacegroup": "R-3m"
+  },
+  "mp-759191": {
+   "formula": "Li3(CoO2)4",
+   "nsites": 15,
+   "energy_above_hull": 0.05243315424999917,
+   "spacegroup": "R-3m"
+  },
+  "mp-22526": {
+   "formula": "LiCoO2",
+   "nsites": 4,
+   "energy_above_hull": 0.0,
+   "spacegroup": "R-3m"
+  },
+  "mp-759923": {
+   "formula": "Na3(NiO2)5",
+   "nsites": 36,
+   "energy_above_hull": 0.006990582129628997,
+   "spacegroup": "P-1"
+  },
+  "mp-753301": {
+   "formula": "Na4(NiO2)5",
+   "nsites": 19,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P-1"
+  },
+  "mp-1311345": {
+   "formula": "Li3(NiO2)5",
+   "nsites": 36,
+   "energy_above_hull": 0.03295658337962948,
+   "spacegroup": "P1"
+  },
+  "mp-763578": {
+   "formula": "Li4(NiO2)5",
+   "nsites": 19,
+   "energy_above_hull": 0.012038484671053062,
+   "spacegroup": "P-1"
+  },
+  "mp-770944": {
+   "formula": "Li4Co2C4SO16",
+   "nsites": 54,
+   "energy_above_hull": 0.08744368672839897,
+   "spacegroup": "P1"
+  },
+  "mp-780426": {
+   "formula": "Li6Co2C4SO16",
+   "nsites": 58,
+   "energy_above_hull": 0.042529975086206484,
+   "spacegroup": "Fd-3"
+  },
+  "mp-778481": {
+   "formula": "Li4Ni2C4SO16",
+   "nsites": 54,
+   "energy_above_hull": 0.09792930194444516,
+   "spacegroup": "Fddd"
+  },
+  "mp-776423": {
+   "formula": "Li6Ni2C4SO16",
+   "nsites": 58,
+   "energy_above_hull": 0.04172341818965819,
+   "spacegroup": "Fd-3"
+  },
+  "mp-760172": {
+   "formula": "Na7Ti16O32",
+   "nsites": 55,
+   "energy_above_hull": 0.024896854515150224,
+   "spacegroup": "I-42m"
+  },
+  "mp-29356": {
+   "formula": "NaTi2O4",
+   "nsites": 28,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Pnma"
+  },
+  "mp-530141": {
+   "formula": "Li7Ti16O32",
+   "nsites": 55,
+   "energy_above_hull": 0.01109863036363734,
+   "spacegroup": "I-42m"
+  },
+  "mp-5670": {
+   "formula": "LiTi2O4",
+   "nsites": 14,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Fd-3m"
+  },
+  "mp-770820": {
+   "formula": "NaCoCSO7",
+   "nsites": 22,
+   "energy_above_hull": 0.030786000530302893,
+   "spacegroup": "P2_1"
+  },
+  "mp-772117": {
+   "formula": "Na2CoCSO7",
+   "nsites": 48,
+   "energy_above_hull": 0.03426643583332645,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-773196": {
+   "formula": "LiCoCSO7",
+   "nsites": 22,
+   "energy_above_hull": 0.06216703522727052,
+   "spacegroup": "P2_1"
+  },
+  "mp-771972": {
+   "formula": "Li2CoCSO7",
+   "nsites": 48,
+   "energy_above_hull": 0.06191865291666687,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-773138": {
+   "formula": "NaCrAsCO7",
+   "nsites": 22,
+   "energy_above_hull": 0.05328407440542371,
+   "spacegroup": "P2_1"
+  },
+  "mp-771169": {
+   "formula": "Na2CrAsCO7",
+   "nsites": 24,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-768612": {
+   "formula": "LiCrAsCO7",
+   "nsites": 22,
+   "energy_above_hull": 0.06957324067339776,
+   "spacegroup": "P2_1"
+  },
+  "mp-773176": {
+   "formula": "Li2CrAsCO7",
+   "nsites": 48,
+   "energy_above_hull": 0.026140855555554232,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-770829": {
+   "formula": "NaCrCSO7",
+   "nsites": 22,
+   "energy_above_hull": 0.04597325227272275,
+   "spacegroup": "P2_1"
+  },
+  "mp-773178": {
+   "formula": "Na2CrCSO7",
+   "nsites": 24,
+   "energy_above_hull": 0.05363364579624008,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-773160": {
+   "formula": "LiCrCSO7",
+   "nsites": 22,
+   "energy_above_hull": 0.037364464374999073,
+   "spacegroup": "P2_1"
+  },
+  "mp-768607": {
+   "formula": "Li2CrCSO7",
+   "nsites": 48,
+   "energy_above_hull": 0.10624671341678393,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-770821": {
+   "formula": "NaFeAsCO7",
+   "nsites": 22,
+   "energy_above_hull": 0.0486946898863625,
+   "spacegroup": "P2_1"
+  },
+  "mp-769633": {
+   "formula": "NaFePCO7",
+   "nsites": 22,
+   "energy_above_hull": 0.04468483602272588,
+   "spacegroup": "P2_1"
+  },
+  "mp-1176399": {
+   "formula": "Na2FePCO7",
+   "nsites": 24,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-18957": {
+   "formula": "NaMnO2",
+   "nsites": 4,
+   "energy_above_hull": 0.0,
+   "spacegroup": "C2/m"
+  },
+  "mp-754656": {
+   "formula": "LiMnO2",
+   "nsites": 4,
+   "energy_above_hull": 0.0,
+   "spacegroup": "C2/m"
+  },
+  "mp-756529": {
+   "formula": "LiMnPCO7",
+   "nsites": 22,
+   "energy_above_hull": 0.01922003184343879,
+   "spacegroup": "P-1"
+  },
+  "mp-756699": {
+   "formula": "Li2MnPCO7",
+   "nsites": 24,
+   "energy_above_hull": 0.010904708587958112,
+   "spacegroup": "P-1"
+  },
+  "mp-863078": {
+   "formula": "NaNiCSO7",
+   "nsites": 22,
+   "energy_above_hull": 0.0450193600000004,
+   "spacegroup": "P2_1"
+  },
+  "mp-768598": {
+   "formula": "Na2NiCSO7",
+   "nsites": 48,
+   "energy_above_hull": 0.03501061562499164,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-18640": {
+   "formula": "LiTi2(PO4)3",
+   "nsites": 36,
+   "energy_above_hull": 0.0,
+   "spacegroup": "R-3c"
+  },
+  "mp-25839": {
+   "formula": "Li3Ti2(PO4)3",
+   "nsites": 80,
+   "energy_above_hull": 0.05530988060714481,
+   "spacegroup": "P2_1/c"
+  },
+  "mp-38280": {
+   "formula": "LiTiO2",
+   "nsites": 8,
+   "energy_above_hull": 0.0,
+   "spacegroup": "I4_1/amd"
+  },
+  "mp-764171": {
+   "formula": "NaV2(PO4)3",
+   "nsites": 72,
+   "energy_above_hull": 0.019532506944451633,
+   "spacegroup": "P2_1/c"
+  },
+  "mp-774241": {
+   "formula": "NaVAsCO7",
+   "nsites": 22,
+   "energy_above_hull": 0.05021177954544953,
+   "spacegroup": "P2_1"
+  },
+  "mp-771012": {
+   "formula": "Na2VAsCO7",
+   "nsites": 48,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-756295": {
+   "formula": "LiVAsCO7",
+   "nsites": 44,
+   "energy_above_hull": 0.04985753545454319,
+   "spacegroup": "P2_1"
+  },
+  "mp-772133": {
+   "formula": "Li2VAsCO7",
+   "nsites": 48,
+   "energy_above_hull": 0.04141836216666395,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-753805": {
+   "formula": "LiVPCO7",
+   "nsites": 44,
+   "energy_above_hull": 0.04338029954545508,
+   "spacegroup": "P2_1/m"
+  },
+  "mp-770949": {
+   "formula": "Li2VPCO7",
+   "nsites": 24,
+   "energy_above_hull": 0.013545932604165145,
+   "spacegroup": "P2_1"
+  },
+  "mp-772044": {
+   "formula": "NaVSiCO7",
+   "nsites": 22,
+   "energy_above_hull": 0.08967052015151644,
+   "spacegroup": "P2_1"
+  },
+  "mp-770650": {
+   "formula": "LiVSiCO7",
+   "nsites": 22,
+   "energy_above_hull": 0.09395528696969979,
+   "spacegroup": "P2_1"
+  },
+  "mp-759840": {
+   "formula": "Ni(PO3)3",
+   "nsites": 52,
+   "energy_above_hull": 0.04491246413462946,
+   "spacegroup": "Pccn"
+  },
+  "mp-557716": {
+   "formula": "NaNi(PO3)3",
+   "nsites": 112,
+   "energy_above_hull": 0.0023031569345244307,
+   "spacegroup": "Pcca"
+  },
+  "mp-26001": {
+   "formula": "LiNi(PO3)3",
+   "nsites": 56,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P2_12_12_1"
+  },
+  "mp-759512": {
+   "formula": "NaNi3O4",
+   "nsites": 16,
+   "energy_above_hull": 0.040043627187500874,
+   "spacegroup": "P-1"
+  },
+  "mp-35925": {
+   "formula": "NiO2",
+   "nsites": 3,
+   "energy_above_hull": 0.126580159444444,
+   "spacegroup": "R-3m"
+  },
+  "mp-760161": {
+   "formula": "Na2(NiO2)5",
+   "nsites": 17,
+   "energy_above_hull": 0.00829610872549047,
+   "spacegroup": "P-1"
+  },
+  "mp-762387": {
+   "formula": "Li2(NiO2)5",
+   "nsites": 17,
+   "energy_above_hull": 0.06288675976715563,
+   "spacegroup": "P-1"
+  },
+  "mp-504165": {
+   "formula": "NiPO4",
+   "nsites": 24,
+   "energy_above_hull": 0.10933961479167564,
+   "spacegroup": "Pnma"
+  },
+  "mp-776388": {
+   "formula": "NaNiPO4",
+   "nsites": 28,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Pnma"
+  },
+  "mp-390": {
+   "formula": "TiO2",
+   "nsites": 6,
+   "energy_above_hull": 0.0,
+   "spacegroup": "I4_1/amd"
+  },
+  "mp-531914": {
+   "formula": "Li3Ti8O16",
+   "nsites": 54,
+   "energy_above_hull": 0.023169062777771643,
+   "spacegroup": "Pmmn"
+  },
+  "mp-559680": {
+   "formula": "LiV(GeO3)2",
+   "nsites": 40,
+   "energy_above_hull": 0.010198125562499882,
+   "spacegroup": "P2_1/c"
+  },
+  "mp-765346": {
+   "formula": "LiV(SiO3)2",
+   "nsites": 80,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Pbca"
+  },
+  "mp-25279": {
+   "formula": "V2O5",
+   "nsites": 14,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Pmmn"
+  },
+  "mp-560778": {
+   "formula": "Na9V14O35",
+   "nsites": 116,
+   "energy_above_hull": 0.012506995517242103,
+   "spacegroup": "P2/c"
+  },
+  "mp-779050": {
+   "formula": "Li9V14O35",
+   "nsites": 116,
+   "energy_above_hull": 0.07252442810344917,
+   "spacegroup": "P2/c"
+  },
+  "mp-777667": {
+   "formula": "LiV2O5",
+   "nsites": 32,
+   "energy_above_hull": 0.00915778874999873,
+   "spacegroup": "Pnma"
+  },
+  "mp-766078": {
+   "formula": "LiV3Fe2CuO12",
+   "nsites": 38,
+   "energy_above_hull": 0.017189321578939598,
+   "spacegroup": "P1"
+  },
+  "mp-622640": {
+   "formula": "V3O7",
+   "nsites": 60,
+   "energy_above_hull": 0.020618242333334535,
+   "spacegroup": "C2/c"
+  },
+  "mp-557315": {
+   "formula": "Na2V3O7",
+   "nsites": 72,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P-3"
+  },
+  "mp-559931": {
+   "formula": "VF3",
+   "nsites": 8,
+   "energy_above_hull": 0.0,
+   "spacegroup": "R-3c"
+  },
+  "mp-752764": {
+   "formula": "LiVF3",
+   "nsites": 10,
+   "energy_above_hull": 0.018508798999998355,
+   "spacegroup": "R3c"
+  },
+  "mp-554799": {
+   "formula": "VF4",
+   "nsites": 10,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P2_1/c"
+  },
+  "mp-17999": {
+   "formula": "NaVF4",
+   "nsites": 24,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P2_1/c"
+  },
+  "mp-754895": {
+   "formula": "LiVF4",
+   "nsites": 12,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P2_1/c"
+  },
+  "mp-541404": {
+   "formula": "VO2",
+   "nsites": 12,
+   "energy_above_hull": 0.0,
+   "spacegroup": "C2/m"
+  },
+  "mp-1296331": {
+   "formula": "NaV2O4",
+   "nsites": 28,
+   "energy_above_hull": 0.011000901630964677,
+   "spacegroup": "Pmn2_1"
+  },
+  "mp-1288227": {
+   "formula": "LiV2O4",
+   "nsites": 14,
+   "energy_above_hull": 0.01287099821428761,
+   "spacegroup": "Imma"
+  },
+  "mp-752583": {
+   "formula": "NaV5O10",
+   "nsites": 16,
+   "energy_above_hull": 0.07695137514322781,
+   "spacegroup": "P1"
+  },
+  "mp-26728": {
+   "formula": "VP2O7",
+   "nsites": 20,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P-1"
+  },
+  "mp-752810": {
+   "formula": "NaVP2O7",
+   "nsites": 44,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P2_1"
+  },
+  "mp-763482": {
+   "formula": "VPO5",
+   "nsites": 14,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P4/n"
+  },
+  "mp-19291": {
+   "formula": "NaVPO5",
+   "nsites": 32,
+   "energy_above_hull": 0.0,
+   "spacegroup": "P2_1/c"
+  },
+  "mp-26963": {
+   "formula": "LiVPO5",
+   "nsites": 32,
+   "energy_above_hull": 0.0,
+   "spacegroup": "Pnma"
+  },
+  "mp-32686": {
+   "formula": "CoO2",
+   "nsites": 6,
+   "energy_above_hull": 0.10748609833333234,
+   "spacegroup": "P-3m1"
+  }
+ },
+ "seconds": 143.49475598335266,
+ "versions": {
+  "python": "3.12.16",
+  "mp-api": "0.47.2",
+  "pymatgen": "2026.10.24",
+  "emmet-core": "0.88.3",
+  "pandas": "3.1.1",
+  "numpy": "2.5.5",
+  "note": "read from the same throw-away environment on 2026-11-26"
+ }
+}

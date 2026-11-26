@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Li3FeSiCO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.44827042
+_cell_length_b   5.03454093
+_cell_length_c   8.38596437
+_cell_angle_alpha   85.92619871
+_cell_angle_beta   89.99999782
+_cell_angle_gamma   89.99999964
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li3FeSiCO7
+_chemical_formula_sum   'Li6 Fe2 Si2 C2 O14'
+_cell_volume   271.55477347
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.75000011  0.22703103  0.89065329  1
+  Li  Li1  1  0.97540240  0.75466837  0.72004807  1
+  Li  Li2  1  0.52459796  0.75466882  0.72004812  1
+  Li  Li3  1  0.47540241  0.24533164  0.27995184  1
+  Li  Li4  1  0.02459778  0.24533207  0.27995196  1
+  Li  Li5  1  0.24999988  0.77296897  0.10934645  1
+  Fe  Fe6  1  0.25000030  0.20201532  0.66541071  1
+  Fe  Fe7  1  0.75000011  0.79798441  0.33458827  1
+  Si  Si8  1  0.75000039  0.28171777  0.57987746  1
+  Si  Si9  1  0.25000024  0.71828239  0.42012247  1
+  C  C10  1  0.24999985  0.29344945  0.96739414  1
+  C  C11  1  0.74999991  0.70655046  0.03260695  1
+  O  O12  1  0.74999989  0.63444248  0.88753809  1
+  O  O13  1  0.25000004  0.04652939  0.93382781  1
+  O  O14  1  0.24999978  0.47348946  0.84697536  1
+  O  O15  1  0.94573140  0.17722862  0.69351924  1
+  O  O16  1  0.55426928  0.17722845  0.69351968  1
+  O  O17  1  0.74999940  0.61167940  0.55177582  1
+  O  O18  1  0.25000027  0.83342603  0.59762365  1
+  O  O19  1  0.75000015  0.16657316  0.40237653  1
+  O  O20  1  0.24999872  0.38831934  0.44822411  1
+  O  O21  1  0.44573060  0.82277259  0.30648072  1
+  O  O22  1  0.05426976  0.82277259  0.30648091  1
+  O  O23  1  0.74999986  0.52651000  0.15302454  1
+  O  O24  1  0.74999973  0.95346980  0.06617135  1
+  O  O25  1  0.24999985  0.36555814  0.11246238  1

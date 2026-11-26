@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_NaTiPCO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.43190316
+_cell_length_b   5.51246407
+_cell_length_c   9.17122543
+_cell_angle_alpha   86.69858997
+_cell_angle_beta   89.99999990
+_cell_angle_gamma   90.00000002
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaTiPCO7
+_chemical_formula_sum   'Na2 Ti2 P2 C2 O14'
+_cell_volume   324.63196762
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.49566762  0.77337316  0.80913541  1
+  Na  Na1  1  -0.00433250  0.22662693  0.19086456  1
+  Ti  Ti2  1  0.23785753  0.21779534  0.65557482  1
+  Ti  Ti3  1  0.73785750  0.78220438  0.34442488  1
+  P  P4  1  0.74410981  0.26252467  0.55760158  1
+  P  P5  1  0.24410974  0.73747516  0.44239834  1
+  C  C6  1  0.26086127  0.28118565  0.91447956  1
+  C  C7  1  0.76086128  0.71881375  0.08551954  1
+  O  O8  1  0.76653618  0.68471689  0.95422750  1
+  O  O9  1  0.24977544  0.06415112  0.85607510  1
+  O  O10  1  0.26217749  0.45758954  0.80714063  1
+  O  O11  1  0.94047976  0.21450690  0.65220851  1
+  O  O12  1  0.55214853  0.20172615  0.65194453  1
+  O  O13  1  0.25110609  0.89731431  0.57606606  1
+  O  O14  1  0.74143226  0.53351483  0.50233848  1
+  O  O15  1  0.24143227  0.46648512  0.49766160  1
+  O  O16  1  0.75110612  0.10268594  0.42393388  1
+  O  O17  1  0.05214869  0.79827385  0.34805541  1
+  O  O18  1  0.44047973  0.78549296  0.34779159  1
+  O  O19  1  0.76217754  0.54241155  0.19285983  1
+  O  O20  1  0.74977541  0.93584831  0.14392515  1
+  O  O21  1  0.26653626  0.31528367  0.04577306  1

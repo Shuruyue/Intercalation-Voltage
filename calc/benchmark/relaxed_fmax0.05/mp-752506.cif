@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_NaFeP2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.90529001
+_cell_length_b   7.16826694
+_cell_length_c   8.25674274
+_cell_angle_alpha   89.99929267
+_cell_angle_beta   89.99934553
+_cell_angle_gamma   107.10868224
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaFeP2O7
+_chemical_formula_sum   'Na2 Fe2 P4 O14'
+_cell_volume   277.47969741
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.22734366  0.73727793  0.91538933  1
+  Na  Na1  1  0.77266035  0.26272483  0.41536712  1
+  Fe  Fe2  1  0.78085868  0.26511809  0.99908691  1
+  Fe  Fe3  1  0.21913319  0.73483225  0.49908229  1
+  P  P4  1  0.38449524  0.49592897  0.19391747  1
+  P  P5  1  0.61551705  0.50408327  0.69392985  1
+  P  P6  1  0.23064980  0.11258165  0.76533294  1
+  P  P7  1  0.76934125  0.88741258  0.26534956  1
+  O  O8  1  0.03307694  0.82742938  0.30920867  1
+  O  O9  1  0.96691477  0.17257226  0.80918861  1
+  O  O10  1  0.15795239  0.92692232  0.66350199  1
+  O  O11  1  0.84203050  0.07306795  0.16350003  1
+  O  O12  1  0.15798379  0.45346358  0.06139039  1
+  O  O13  1  0.84202882  0.54654914  0.56139801  1
+  O  O14  1  0.26418733  0.50238870  0.36405531  1
+  O  O15  1  0.73582669  0.49761324  0.86406243  1
+  O  O16  1  0.41787860  0.63363479  0.68677279  1
+  O  O17  1  0.58213044  0.36637693  0.18675304  1
+  O  O18  1  0.59165959  0.90865411  0.41434391  1
+  O  O19  1  0.40834312  0.09134673  0.91432687  1
+  O  O20  1  0.57010043  0.72002007  0.14718316  1
+  O  O21  1  0.42988637  0.28000222  0.64717533  1

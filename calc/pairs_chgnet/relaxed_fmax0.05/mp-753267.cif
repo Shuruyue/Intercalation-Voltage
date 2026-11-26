@@ -1,0 +1,47 @@
+# generated using pymatgen
+data_Na2V6O13
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.34794197
+_cell_length_b   6.34794194
+_cell_length_c   10.93984907
+_cell_angle_alpha   80.92141031
+_cell_angle_beta   80.92141106
+_cell_angle_gamma   34.70364174
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2V6O13
+_chemical_formula_sum   'Na2 V6 O13'
+_cell_volume   247.52885330
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.94858755  0.94858750  0.66263558  1
+  Na  Na1  1  0.05141250  0.05141248  0.33736443  1
+  V  V2  1  0.35086785  0.35086774  0.45984381  1
+  V  V3  1  0.40993593  0.40993591  0.10984374  1
+  V  V4  1  0.28594428  0.28594426  0.86820638  1
+  V  V5  1  0.71405577  0.71405575  0.13179354  1
+  V  V6  1  0.59006407  0.59006416  0.89015623  1
+  V  V7  1  0.64913217  0.64913217  0.54015627  1
+  O  O8  1  0.39188810  0.39188798  0.30295073  1
+  O  O9  1  0.43264658  0.43264671  0.92685826  1
+  O  O10  1  0.88177435  0.88177455  0.12130139  1
+  O  O11  1  0.33289489  0.33289490  0.71555412  1
+  O  O12  1  0.18251976  0.18251962  0.49494980  1
+  O  O13  1  0.24710843  0.24710849  0.08945513  1
+  O  O14  1  0.75289154  0.75289159  0.91054490  1
+  O  O15  1  0.81748025  0.81748033  0.50505025  1
+  O  O16  1  0.66710506  0.66710506  0.28444585  1
+  O  O17  1  0.11822563  0.11822551  0.87869855  1
+  O  O18  1  0.56735345  0.56735326  0.07314172  1
+  O  O19  1  0.60811170  0.60811216  0.69704930  1
+  O  O20  1  0.50000013  0.49999986  0.50000001  1

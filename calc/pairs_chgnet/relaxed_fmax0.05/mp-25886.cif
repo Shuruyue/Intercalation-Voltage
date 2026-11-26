@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_CuPO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.24079070
+_cell_length_b   6.07056475
+_cell_length_c   5.51977224
+_cell_angle_alpha   77.16208690
+_cell_angle_beta   54.82802711
+_cell_angle_gamma   48.00988654
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CuPO4
+_chemical_formula_sum   'Cu2 P2 O8'
+_cell_volume   141.99382737
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu  Cu0  1  0.02341282  0.47658724  0.02341264  1
+  Cu  Cu1  1  0.77341271  0.22658726  0.77341289  1
+  P  P2  1  0.38729389  0.11270610  0.38729394  1
+  P  P3  1  0.13729380  0.86270619  0.13729406  1
+  O  O4  1  0.00180141  0.17973737  0.06392199  1
+  O  O5  1  0.60209746  0.76277704  0.36163292  1
+  O  O6  1  0.36163317  0.27349208  0.60209754  1
+  O  O7  1  0.97650776  0.88836702  0.48722307  1
+  O  O8  1  0.48722297  0.64790251  0.97650775  1
+  O  O9  1  0.07026239  0.24819889  0.49546099  1
+  O  O10  1  0.06392201  0.75453916  0.00180156  1
+  O  O11  1  0.49546062  0.18607814  0.07026265  1

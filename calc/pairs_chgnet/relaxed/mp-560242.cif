@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_NaMnF3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.59355406
+_cell_length_b   5.84526518
+_cell_length_c   8.10357148
+_cell_angle_alpha   89.99999640
+_cell_angle_beta   89.99999847
+_cell_angle_gamma   90.00000396
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaMnF3
+_chemical_formula_sum   'Na4 Mn4 F12'
+_cell_volume   264.95280755
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.48228378  0.94007125  0.24999983  1
+  Na  Na1  1  0.98228364  0.55992875  0.75000011  1
+  Na  Na2  1  0.01771635  0.44007124  0.24999993  1
+  Na  Na3  1  0.51771623  0.05992887  0.75000014  1
+  Mn  Mn4  1  0.50000003  0.49999985  -0.00000006  1
+  Mn  Mn5  1  0.00000008  -0.00000006  0.00000002  1
+  Mn  Mn6  1  0.00000005  0.00000007  0.50000004  1
+  Mn  Mn7  1  0.50000004  0.49999997  0.49999999  1
+  F  F8  1  0.62056970  0.55403692  0.24999982  1
+  F  F9  1  0.12056968  0.94596313  0.74999993  1
+  F  F10  1  0.87943034  0.05403702  0.25000017  1
+  F  F11  1  0.37943034  0.44596302  0.74999983  1
+  F  F12  1  0.80976664  0.30487939  0.93666112  1
+  F  F13  1  0.30976671  0.19511992  0.06333884  1
+  F  F14  1  0.69023312  0.80487896  0.56333891  1
+  F  F15  1  0.19023335  0.69512016  0.43666103  1
+  F  F16  1  0.80976680  0.30488028  0.56333895  1
+  F  F17  1  0.30976685  0.19512097  0.43666132  1
+  F  F18  1  0.69023296  0.80487933  0.93666137  1
+  F  F19  1  0.19023331  0.69512096  0.06333872  1

@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Na(CrS2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.47135012
+_cell_length_b   5.93637934
+_cell_length_c   6.74407962
+_cell_angle_alpha   90.17097099
+_cell_angle_beta   90.00000696
+_cell_angle_gamma   89.99999977
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na(CrS2)2
+_chemical_formula_sum   'Na1 Cr2 S4'
+_cell_volume   138.97632386
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  -0.00000054  0.00000049  0.50000055  1
+  Cr  Cr1  1  0.50000014  0.50000011  0.00000002  1
+  Cr  Cr2  1  0.00000001  -0.00000029  -0.00000027  1
+  S  S3  1  0.00000005  0.33611497  0.19646074  1
+  S  S4  1  0.50000023  0.83518440  0.19583390  1
+  S  S5  1  0.50000013  0.16481556  0.80416605  1
+  S  S6  1  -0.00000002  0.66388478  0.80353901  1

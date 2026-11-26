@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_CrP2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.80154789
+_cell_length_b   6.97365069
+_cell_length_c   8.02598232
+_cell_angle_alpha   89.99811678
+_cell_angle_beta   90.01090301
+_cell_angle_gamma   106.27022857
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CrP2O7
+_chemical_formula_sum   'Cr2 P4 O14'
+_cell_volume   257.98158723
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cr  Cr0  1  0.21935289  0.72754805  0.50556664  1
+  Cr  Cr1  1  0.78064794  0.27244116  0.00554890  1
+  P  P2  1  0.61227493  0.49177981  0.68760533  1
+  P  P3  1  0.38774566  0.50821880  0.18760873  1
+  P  P4  1  0.23554112  0.10449231  0.77121667  1
+  P  P5  1  0.76441568  0.89552884  0.27121498  1
+  O  O6  1  0.27898986  0.51132309  0.36545683  1
+  O  O7  1  0.72108293  0.48866603  0.86545619  1
+  O  O8  1  0.13924723  0.91396591  0.67179187  1
+  O  O9  1  0.86070399  0.08600995  0.17178843  1
+  O  O10  1  0.97190079  0.17139779  0.82586080  1
+  O  O11  1  0.02814917  0.82862701  0.32585143  1
+  O  O12  1  0.42912533  0.09300813  0.92270668  1
+  O  O13  1  0.57093549  0.90698190  0.42270720  1
+  O  O14  1  0.41963928  0.27005701  0.64243014  1
+  O  O15  1  0.58029549  0.72994235  0.14241624  1
+  O  O16  1  0.58096024  0.36627518  0.17912107  1
+  O  O17  1  0.41906149  0.63375558  0.67915885  1
+  O  O18  1  0.14602696  0.46129995  0.05784271  1
+  O  O19  1  0.85390754  0.53868016  0.55784930  1

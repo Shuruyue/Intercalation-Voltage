@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_LiV5O10
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.33335189
+_cell_length_b   7.32486091
+_cell_length_c   5.68447008
+_cell_angle_alpha   78.82280770
+_cell_angle_beta   80.15172922
+_cell_angle_gamma   137.03601797
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiV5O10
+_chemical_formula_sum   'Li1 V5 O10'
+_cell_volume   180.42297865
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.98422299  0.01925226  0.01097444  1
+  V  V1  1  0.61078539  0.41196617  -0.00301032  1
+  V  V2  1  0.20388019  0.77993782  0.00190971  1
+  V  V3  1  0.29994690  0.71964595  0.49186512  1
+  V  V4  1  0.88502625  0.08550999  0.51769290  1
+  V  V5  1  0.48940489  0.46278837  0.50282210  1
+  O  O6  1  0.82039775  0.62510327  0.19030493  1
+  O  O7  1  0.42618475  0.03362823  0.18619132  1
+  O  O8  1  0.08991057  0.49265779  0.26305180  1
+  O  O9  1  0.66945737  0.85401351  0.31916817  1
+  O  O10  1  0.27433575  0.27054248  0.30385892  1
+  O  O11  1  0.54408129  0.94353876  0.70504668  1
+  O  O12  1  0.12012566  0.31816479  0.69562366  1
+  O  O13  1  0.70593770  0.69972159  0.73915957  1
+  O  O14  1  0.37239160  0.17759496  0.78608006  1
+  O  O15  1  1.00391182  0.60593309  0.78926097  1

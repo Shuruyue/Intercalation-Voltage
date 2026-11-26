@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Na3FeBPO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.68960514
+_cell_length_b   5.24941898
+_cell_length_c   8.94143486
+_cell_angle_alpha   89.03446471
+_cell_angle_beta   89.99999875
+_cell_angle_gamma   90.00000139
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na3FeBPO7
+_chemical_formula_sum   'Na6 Fe2 B2 P2 O14'
+_cell_volume   313.94767355
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.74999996  0.24400499  0.92651395  1
+  Na  Na1  1  0.99652035  0.74784475  0.74810063  1
+  Na  Na2  1  0.50347974  0.74784465  0.74810063  1
+  Na  Na3  1  0.49652015  0.25215540  0.25189940  1
+  Na  Na4  1  0.00347985  0.25215530  0.25189941  1
+  Na  Na5  1  0.25000004  0.75599534  0.07348608  1
+  Fe  Fe6  1  0.25000005  0.22176404  0.66048745  1
+  Fe  Fe7  1  0.75000000  0.77823556  0.33951245  1
+  B  B8  1  0.25000003  0.26433326  0.93296503  1
+  B  B9  1  0.74999989  0.73566696  0.06703478  1
+  P  P10  1  0.75000002  0.28490635  0.57543175  1
+  P  P11  1  0.25000017  0.71509303  0.42456841  1
+  O  O12  1  0.75000007  0.70492466  0.91765273  1
+  O  O13  1  0.24999995  0.02852680  0.86150180  1
+  O  O14  1  0.25000012  0.46819465  0.82754573  1
+  O  O15  1  0.93578195  0.22125283  0.67318386  1
+  O  O16  1  0.56421803  0.22125267  0.67318381  1
+  O  O17  1  0.74999948  0.57610180  0.53453421  1
+  O  O18  1  0.25000007  0.86885390  0.57055226  1
+  O  O19  1  0.75000003  0.13114544  0.42944772  1
+  O  O20  1  0.24999996  0.42389774  0.46546607  1
+  O  O21  1  0.43578210  0.77874741  0.32681621  1
+  O  O22  1  0.06421829  0.77874788  0.32681606  1
+  O  O23  1  0.75000006  0.53180541  0.17245396  1
+  O  O24  1  0.74999965  0.97147284  0.13849838  1
+  O  O25  1  0.25000000  0.29507631  0.08234725  1

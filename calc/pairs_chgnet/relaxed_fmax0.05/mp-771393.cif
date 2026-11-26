@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Na3FeBAsO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.86642565
+_cell_length_b   5.29807633
+_cell_length_c   9.11177224
+_cell_angle_alpha   88.88409662
+_cell_angle_beta   89.99999957
+_cell_angle_gamma   90.00000038
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na3FeBAsO7
+_chemical_formula_sum   'Na6 Fe2 B2 As2 O14'
+_cell_volume   331.41290421
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.75000003  0.24484229  0.92801446  1
+  Na  Na1  1  -0.00051767  0.75099202  0.75716297  1
+  Na  Na2  1  0.50051760  0.75099199  0.75716296  1
+  Na  Na3  1  0.49948239  0.24900762  0.24283697  1
+  Na  Na4  1  1.00051761  0.24900825  0.24283708  1
+  Na  Na5  1  0.25000001  0.75515801  0.07198557  1
+  Fe  Fe6  1  0.24999999  0.22035201  0.66922893  1
+  Fe  Fe7  1  0.75000003  0.77964789  0.33077115  1
+  B  B8  1  0.25000000  0.26589903  0.93713340  1
+  B  B9  1  0.75000003  0.73410098  0.06286660  1
+  As  As10  1  0.75000006  0.29251639  0.57597530  1
+  As  As11  1  0.25000015  0.70748325  0.42402462  1
+  O  O12  1  0.75000001  0.70206121  0.91606332  1
+  O  O13  1  0.25000005  0.03110168  0.86815162  1
+  O  O14  1  0.25000000  0.46728861  0.83326433  1
+  O  O15  1  0.94640251  0.21817504  0.68562694  1
+  O  O16  1  0.55359794  0.21817593  0.68562718  1
+  O  O17  1  0.75000001  0.61407351  0.53520653  1
+  O  O18  1  0.24999942  0.86434435  0.58623054  1
+  O  O19  1  0.74999949  0.13565608  0.41376950  1
+  O  O20  1  0.25000001  0.38592652  0.46479338  1
+  O  O21  1  0.44640247  0.78182519  0.31437310  1
+  O  O22  1  0.05359781  0.78182390  0.31437278  1
+  O  O23  1  0.75000003  0.53271149  0.16673569  1
+  O  O24  1  0.75000000  0.96889830  0.13184840  1
+  O  O25  1  0.25000001  0.29793844  0.08393670  1

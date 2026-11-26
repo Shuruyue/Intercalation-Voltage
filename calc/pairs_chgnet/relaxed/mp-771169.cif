@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Na2CrAsCO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.13862235
+_cell_length_b   6.74670683
+_cell_length_c   5.35885466
+_cell_angle_alpha   89.99897343
+_cell_angle_beta   87.77637987
+_cell_angle_gamma   90.00215468
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2CrAsCO7
+_chemical_formula_sum   'Na4 Cr2 As2 C2 O14'
+_cell_volume   330.15463864
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.21959981  0.00217309  0.23720061  1
+  Na  Na1  1  0.21960864  0.49780373  0.23721406  1
+  Na  Na2  1  0.78038166  0.50220095  0.76278191  1
+  Na  Na3  1  0.78039675  0.99783114  0.76279481  1
+  Cr  Cr4  1  0.34544247  0.74998815  0.79025762  1
+  Cr  Cr5  1  0.65456723  0.25000873  0.20972519  1
+  As  As6  1  0.42601415  0.25000023  0.71205957  1
+  As  As7  1  0.57398566  0.74999789  0.28792382  1
+  C  C8  1  0.07999194  0.74999991  0.72416920  1
+  C  C9  1  0.92000193  0.25000318  0.27585770  1
+  O  O10  1  0.05477567  0.24998832  0.31047480  1
+  O  O11  1  0.13780923  0.74998973  0.94594223  1
+  O  O12  1  0.18093668  0.74999171  0.53922258  1
+  O  O13  1  0.32313636  0.04858939  0.80269292  1
+  O  O14  1  0.32312653  0.45138882  0.80269913  1
+  O  O15  1  0.40722287  0.74999096  0.15036723  1
+  O  O16  1  0.45469338  0.25000975  0.38995838  1
+  O  O17  1  0.54531597  0.74997879  0.61002520  1
+  O  O18  1  0.59277228  0.25000660  0.84962862  1
+  O  O19  1  0.67687327  0.54861468  0.19726985  1
+  O  O20  1  0.67686688  0.95140437  0.19729177  1
+  O  O21  1  0.81904984  0.25001303  0.46078739  1
+  O  O22  1  0.86220424  0.25000974  0.05407440  1
+  O  O23  1  0.94522358  0.75001511  0.68958007  1

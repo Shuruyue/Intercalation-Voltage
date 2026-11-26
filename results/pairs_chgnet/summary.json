@@ -1,0 +1,95 @@
+{
+ "what": "Li/Na pairs with CHGNet: CHGNet voltages of the matched Li/Na hosts",
+ "settings": {
+  "fmax_eV_per_A": 0.02,
+  "max_steps": 1000,
+  "relax_cell": true,
+  "optimizer": "FIRE",
+  "ase_filter": "FrechetCellFilter"
+ },
+ "trial": {
+  "materials_project": 3.447627067565918,
+  "builders": 3.447770118713379
+ },
+ "trial_mp_ids": {
+  "LiCoO2": "mp-22526",
+  "CoO2-O1": "mp-32686"
+ },
+ "metals_eV_per_atom": {
+  "Li": -1.8802554607391357,
+  "Na": -1.2889347076416016
+ },
+ "n_pairs": 127,
+ "n_complete": 121,
+ "n_structures": 429,
+ "routes": {
+  "battery_id": 338,
+  "lowest_ehull": 170
+ },
+ "all_complete": {
+  "n": 121,
+  "gap_dft_mean_V": -0.22203721024678594,
+  "gap_chgnet_mean_V": -0.24327201006935756,
+  "gap_model_mean_V": -0.5239269842455757,
+  "gap_chgnet_shared_host_mean_V": -0.18563622113608533,
+  "mae_gap_chgnet_vs_dft_V": 0.15275177024532627,
+  "mae_gap_model_vs_dft_V": 0.4694228945994359,
+  "mae_v_chgnet_li_vs_dft_V": 0.18874557488822893,
+  "mae_v_chgnet_na_vs_dft_V": 0.18148462280277808,
+  "bias_v_chgnet_li_V": -0.025349833089802595,
+  "bias_v_chgnet_na_V": -0.04658463291237424,
+  "frac_na_lower_dft": 0.7272727272727273,
+  "frac_na_lower_chgnet": 0.8099173553719008,
+  "spearman_gap_chgnet_dft": 0.7144289391681342
+ },
+ "complete_without_volume_flag": {
+  "n": 116,
+  "gap_dft_mean_V": -0.21944256290289735,
+  "gap_chgnet_mean_V": -0.23619645126021227,
+  "gap_model_mean_V": -0.5138970679397308,
+  "gap_chgnet_shared_host_mean_V": -0.17167282522770397,
+  "mae_gap_chgnet_vs_dft_V": 0.15321231832951018,
+  "mae_gap_model_vs_dft_V": 0.46352170061682696,
+  "mae_v_chgnet_li_vs_dft_V": 0.19016222973040772,
+  "mae_v_chgnet_na_vs_dft_V": 0.18263688542249312,
+  "bias_v_chgnet_li_V": -0.03209929088109104,
+  "bias_v_chgnet_na_V": -0.04885317923840599,
+  "frac_na_lower_dft": 0.7241379310344828,
+  "frac_na_lower_chgnet": 0.8017241379310345,
+  "spearman_gap_chgnet_dft": 0.7094222119709377
+ },
+ "all_four_from_battery_id": {
+  "n": 64,
+  "gap_dft_mean_V": -0.14644139292751707,
+  "gap_chgnet_mean_V": -0.16897923085424638,
+  "gap_model_mean_V": -0.431359923971032,
+  "gap_chgnet_shared_host_mean_V": -0.12189230108572766,
+  "mae_gap_chgnet_vs_dft_V": 0.10589394709559971,
+  "mae_gap_model_vs_dft_V": 0.45699345257915336,
+  "mae_v_chgnet_li_vs_dft_V": 0.17137642218766463,
+  "mae_v_chgnet_na_vs_dft_V": 0.17936101286163064,
+  "bias_v_chgnet_li_V": -0.038290384579785994,
+  "bias_v_chgnet_na_V": -0.06082822250651529,
+  "frac_na_lower_dft": 0.640625,
+  "frac_na_lower_chgnet": 0.6875,
+  "spearman_gap_chgnet_dft": 0.8711080586080586
+ },
+ "device": "cuda",
+ "structures_retrieved_utc": "2026-11-26T02:02:37Z",
+ "versions": {
+  "python": "3.12.16",
+  "numpy": "2.5.3",
+  "scikit-learn": "1.9.1",
+  "pymatgen": "2026.10.24",
+  "chgnet": "0.4.2",
+  "torch": "2.11.0+cu128",
+  "gpaw": null,
+  "chgnet_model": "0.3.0"
+ },
+ "commit": {
+  "head": "b5d487c2fc27ca7c907cf373d24a6357698c7c78",
+  "uncommitted_changes": true
+ },
+ "finished_utc": "2026-11-26T08:41:32+00:00",
+ "relax_seconds_total": 4645.5695650577545
+}

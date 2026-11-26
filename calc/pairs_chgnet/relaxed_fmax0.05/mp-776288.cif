@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_FePO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.78004449
+_cell_length_b   6.59138700
+_cell_length_c   8.74984532
+_cell_angle_alpha   90.00000081
+_cell_angle_beta   90.00000041
+_cell_angle_gamma   89.99999968
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   FePO4
+_chemical_formula_sum   'Fe4 P4 O16'
+_cell_volume   275.68245359
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Fe  Fe0  1  -0.00000006  -0.00000003  0.00000001  1
+  Fe  Fe1  1  -0.00000007  0.50000004  -0.00000000  1
+  Fe  Fe2  1  0.49999995  0.00000001  0.49999999  1
+  Fe  Fe3  1  0.49999990  0.49999997  0.50000002  1
+  P  P4  1  0.47195796  0.24999994  0.17493282  1
+  P  P5  1  0.97195791  0.75000004  0.32506713  1
+  P  P6  1  0.02804218  0.24999997  0.67493279  1
+  P  P7  1  0.52804211  0.75000000  0.82506727  1
+  O  O8  1  0.32668109  0.05620863  0.11957315  1
+  O  O9  1  0.32668116  0.44379138  0.11957319  1
+  O  O10  1  0.78332388  0.24999992  0.11917633  1
+  O  O11  1  0.94195750  0.74999998  0.14469466  1
+  O  O12  1  0.44195757  0.25000000  0.35530527  1
+  O  O13  1  0.28332384  0.74999996  0.38082367  1
+  O  O14  1  0.82668115  0.55620865  0.38042682  1
+  O  O15  1  0.82668109  0.94379146  0.38042688  1
+  O  O16  1  0.17331888  0.05620864  0.61957310  1
+  O  O17  1  0.17331895  0.44379146  0.61957305  1
+  O  O18  1  0.71667599  0.24999988  0.61917656  1
+  O  O19  1  0.55804257  0.74999996  0.64469496  1
+  O  O20  1  0.05804258  0.25000001  0.85530510  1
+  O  O21  1  0.21667599  0.75000009  0.88082330  1
+  O  O22  1  0.67331893  0.55620867  0.88042699  1
+  O  O23  1  0.67331896  0.94379135  0.88042697  1

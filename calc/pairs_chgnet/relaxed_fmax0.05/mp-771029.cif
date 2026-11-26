@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Li3FeBAsO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.59758144
+_cell_length_b   5.09417086
+_cell_length_c   8.57351664
+_cell_angle_alpha   86.17125832
+_cell_angle_beta   89.99999998
+_cell_angle_gamma   90.00000008
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li3FeBAsO7
+_chemical_formula_sum   'Li6 Fe2 B2 As2 O14'
+_cell_volume   287.50597572
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.75000000  0.26144139  0.91384376  1
+  Li  Li1  1  0.01351323  0.76251059  0.77832522  1
+  Li  Li2  1  0.48648678  0.76251058  0.77832519  1
+  Li  Li3  1  0.51351324  0.23748935  0.22167479  1
+  Li  Li4  1  0.98648679  0.23748936  0.22167482  1
+  Li  Li5  1  0.25000000  0.73855853  0.08615622  1
+  Fe  Fe6  1  0.25000001  0.21915578  0.68248592  1
+  Fe  Fe7  1  0.74999997  0.78084432  0.31751401  1
+  B  B8  1  0.25000000  0.27722949  0.96351300  1
+  B  B9  1  0.75000001  0.72277047  0.03648696  1
+  As  As10  1  0.74999999  0.27849778  0.57806937  1
+  As  As11  1  0.24999997  0.72150230  0.42193071  1
+  O  O12  1  0.74999999  0.66037580  0.88520238  1
+  O  O13  1  0.25000000  0.02400638  0.91000060  1
+  O  O14  1  0.24999997  0.48084921  0.84221396  1
+  O  O15  1  0.94597440  0.18040830  0.70108512  1
+  O  O16  1  0.55402564  0.18040831  0.70108508  1
+  O  O17  1  0.74999997  0.61377766  0.53682443  1
+  O  O18  1  0.25000002  0.85347150  0.60033286  1
+  O  O19  1  0.75000000  0.14652854  0.39966712  1
+  O  O20  1  0.24999997  0.38622212  0.46317562  1
+  O  O21  1  0.44597441  0.81959182  0.29891491  1
+  O  O22  1  0.05402562  0.81959178  0.29891491  1
+  O  O23  1  0.74999999  0.51915080  0.15778606  1
+  O  O24  1  0.74999999  0.97599368  0.08999937  1
+  O  O25  1  0.25000001  0.33962418  0.11479761  1

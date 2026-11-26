@@ -1,0 +1,64 @@
+{
+ "key": "Na-bcc",
+ "mode": "relax",
+ "formula": "Na",
+ "n_atoms": 1,
+ "E_start_eV": -1.3184045353118472,
+ "E_total_eV": -1.3184045353118472,
+ "E_per_atom_eV": -1.3184045353118472,
+ "relax_steps": 0,
+ "relax_converged": true,
+ "fmax_final_eV_per_A": 2.028242919666608e-29,
+ "volume_start_A3": 37.823998264433975,
+ "volume_A3": 37.823998264433975,
+ "cell": [
+  [
+   3.66265862,
+   0.0,
+   0.0
+  ],
+  [
+   -1.2208862076014053,
+   3.453187662834003,
+   0.0
+  ],
+  [
+   -1.2208862051906244,
+   -1.7265938325475416,
+   2.990548240380739
+  ]
+ ],
+ "positions_A": [
+  [
+   0.0,
+   0.0,
+   0.0
+  ]
+ ],
+ "symbols": [
+  "Na"
+ ],
+ "magmom": null,
+ "U_eV": {},
+ "ecut_eV": 520.0,
+ "pulay_correction": "dedecut=estimate (gpaw.old)",
+ "kmesh": [
+  10,
+  10,
+  10
+ ],
+ "k_density_per_inv_A": 4.74,
+ "n_irreducible_k": 102,
+ "spinpol": false,
+ "mpi_ranks": 8,
+ "first_scf_minutes": 0.030109866460164388,
+ "minutes": 0.0334438681602478,
+ "gpaw_version": "26.7.0",
+ "gpaw_setups": "gpaw-data 1.0.1",
+ "versions": {
+  "python": "3.12.16",
+  "gpaw": "26.7.0",
+  "ase": "3.29.0",
+  "numpy": "2.5.5"
+ }
+}

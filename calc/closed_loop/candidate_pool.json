@@ -1,0 +1,38 @@
+{
+ "n_li_reactions": 2043,
+ "n_dropped_in_na_data": 127,
+ "n_dropped_duplicate": 1,
+ "n_dropped_nonfinite_features": 0,
+ "n_candidates": 1915,
+ "n_green": 90,
+ "n_red": 1825,
+ "green_width_tertiles_V": [
+  2.6658611940055317,
+  4.4298307801977765
+ ],
+ "n_eligible": {
+  "green_narrow": 30,
+  "green_wide": 30,
+  "red": 1825
+ },
+ "interval_method": "gp_std",
+ "li_coverage_ext2": {
+  "rf_spread": 0.8908467939304944,
+  "quantile_gbr": 0.8213411649534997,
+  "conformal": 0.911404796867352,
+  "gp_std": 0.9045521292217328
+ },
+ "distance_threshold": 11.794792752689837,
+ "gp_kernel": "2.16**2 * RBF(length_scale=12.6) + WhiteKernel(noise_level=0.228)",
+ "seconds": 85.6669487953186,
+ "versions": {
+  "python": "3.12.16",
+  "numpy": "2.5.3",
+  "scikit-learn": "1.9.1",
+  "pymatgen": "2026.10.24",
+  "chgnet": "0.4.2",
+  "torch": "2.11.0+cu128",
+  "gpaw": null,
+  "chgnet_model": null
+ }
+}

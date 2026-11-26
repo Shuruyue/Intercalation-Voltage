@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_NaNiO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.04902557
+_cell_length_b   5.06850243
+_cell_length_c   10.65726885
+_cell_angle_alpha   89.99729736
+_cell_angle_beta   90.00276621
+_cell_angle_gamma   85.63797157
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaNiO2
+_chemical_formula_sum   'Na4 Ni4 O8'
+_cell_volume   164.22029686
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.47768667  0.15451276  0.25000763  1
+  Na  Na1  1  0.97769223  0.65449096  0.24998816  1
+  Na  Na2  1  0.02230700  0.34548677  0.75001165  1
+  Na  Na3  1  0.52230349  0.84550862  0.74998937  1
+  Ni  Ni4  1  0.49999921  0.49999269  0.49999867  1
+  Ni  Ni5  1  0.00000145  1.00000705  1.00000111  1
+  Ni  Ni6  1  0.00000305  1.00000687  0.49999968  1
+  Ni  Ni7  1  0.49999973  0.49999416  1.00000178  1
+  O  O8  1  0.95928633  0.31911148  0.40155698  1
+  O  O9  1  0.45929322  0.81911204  0.40155735  1
+  O  O10  1  0.54071012  0.18089227  0.59844059  1
+  O  O11  1  0.04071618  0.68088398  0.59844176  1
+  O  O12  1  0.54067423  0.18090681  0.90156072  1
+  O  O13  1  0.04066903  0.68090649  0.90156001  1
+  O  O14  1  0.95933079  0.31908995  0.09844180  1
+  O  O15  1  0.45932527  0.81909810  0.09844274  1

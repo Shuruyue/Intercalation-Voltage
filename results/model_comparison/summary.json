@@ -1,0 +1,91 @@
+{
+ "what": "model comparison: five models x three tests, four 90 % interval methods",
+ "settings": {
+  "ridge": "VarianceThreshold(std>1e-9) + StandardScaler + RidgeCV(alphas=logspace(-3,3,13))",
+  "rf": "RandomForestRegressor(n_estimators=500, min_samples_leaf=2, n_jobs=-1, random_state=0)",
+  "gbr": "GradientBoostingRegressor({'n_estimators': 400, 'learning_rate': 0.05, 'max_depth': 4, 'subsample': 0.8, 'random_state': 0})",
+  "gp": "VarianceThreshold + StandardScaler + GPR(ConstantKernel()*RBF(10.0)+WhiteKernel(0.1), normalize_y=True, n_restarts_optimizer=2, random_state=0)",
+  "mlp": "VarianceThreshold + StandardScaler + MLPRegressor((128, 64), alpha=1e-3, early_stopping=True, max_iter=2000, random_state=0)",
+  "quantile_gbr": "GradientBoostingRegressor(loss='quantile', alpha=0.05 / 0.95, {'n_estimators': 400, 'learning_rate': 0.05, 'max_depth': 4, 'subsample': 0.8, 'random_state': 0})",
+  "conformal": "grouped split conformal: inner GroupKFold(4) inside each outer training fold, q = ceil(0.9(n+1))-th smallest |y - y_hat|; Na: q from all Li out-of-fold residuals",
+  "rf_spread": "5th to 95th percentile of the 500 tree predictions",
+  "gp_std": "y_hat +- 1.645 sigma (predictive, includes the white-noise term)"
+ },
+ "seed": 0,
+ "distance_threshold": 11.794792752689837,
+ "n": {
+  "li": 2043,
+  "na": 327,
+  "pairs": 127
+ },
+ "folds": "GroupKFold(n_splits=5) by host system on the Li reactions, as learning.group_cv",
+ "ridge_alpha_all_li": 10.0,
+ "gp_kernel_all_li": "2.16**2 * RBF(length_scale=12.6) + WhiteKernel(noise_level=0.228)",
+ "conformal_q": {
+  "per_fold": [
+   1.0213078010356906,
+   1.0273507018567605,
+   1.0593769231953738,
+   1.0209090274335988,
+   0.9951417981583921
+  ],
+  "na": 0.9726786123015887
+ },
+ "li_coverage": {
+  "rf_spread": 0.8908467939304944,
+  "quantile_gbr": 0.8213411649534997,
+  "conformal": 0.911404796867352,
+  "gp_std": 0.9045521292217328
+ },
+ "interval_for_closed_loop": {
+  "closest_to_nominal": "gp_std",
+  "closest_adaptive": "gp_std",
+  "note": "conformal intervals have one width per fold, so they cannot rank candidates by width"
+ },
+ "checks": {
+  "gbr_li_group_cv_mae": {
+   "now": 0.4353821424280765,
+   "stored": 0.4353821424280765,
+   "ok": true
+  },
+  "gbr_li_to_na_mae": {
+   "now": 0.5754972782162817,
+   "stored": 0.5754972782162817,
+   "ok": true
+  },
+  "gbr_pairs_gap": {
+   "now": -0.5308023700201292,
+   "stored": -0.5308023700201292,
+   "ok": true
+  },
+  "conformal_li_coverage_in_0.88_0.92": {
+   "now": 0.911404796867352,
+   "ok": true
+  },
+  "no_missing_values_where_expected": {
+   "ok": true,
+   "files": {
+    "model_scores": true,
+    "predictions": true,
+    "intervals": true,
+    "coverage": true
+   }
+  }
+ },
+ "versions": {
+  "python": "3.12.16",
+  "numpy": "2.5.3",
+  "scikit-learn": "1.9.1",
+  "pymatgen": "2026.10.24",
+  "chgnet": "0.4.2",
+  "torch": "2.11.0+cu128",
+  "gpaw": null,
+  "chgnet_model": null
+ },
+ "commit": {
+  "head": "b5d487c2fc27ca7c907cf373d24a6357698c7c78",
+  "uncommitted_changes": true
+ },
+ "finished_utc": "2026-11-26T08:41:27+00:00",
+ "seconds_this_run": 0.366727352142334
+}

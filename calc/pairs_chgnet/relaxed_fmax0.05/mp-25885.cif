@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_LiCuPO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.31377572
+_cell_length_b   6.12910841
+_cell_length_c   5.60448850
+_cell_angle_alpha   76.97383059
+_cell_angle_beta   54.73176608
+_cell_angle_gamma   48.29440543
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiCuPO4
+_chemical_formula_sum   'Li2 Cu2 P2 O8'
+_cell_volume   147.85234844
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.81696887  0.18303104  0.81696908  1
+  Li  Li1  1  0.06696896  0.43303107  0.06696912  1
+  Cu  Cu2  1  0.72337300  0.77662683  0.72337333  1
+  Cu  Cu3  1  0.47337324  0.52662681  0.47337308  1
+  P  P4  1  0.11676124  0.88323879  0.11676141  1
+  P  P5  1  0.36676107  0.13323861  0.36676104  1
+  O  O6  1  0.39630089  0.26747965  0.53292146  1
+  O  O7  1  0.53292142  0.80329799  0.39630276  1
+  O  O8  1  0.44670168  0.71707898  0.98252257  1
+  O  O9  1  0.98252376  0.85369558  0.44670180  1
+  O  O10  1  0.51316993  0.13324799  0.02560842  1
+  O  O11  1  0.92202714  0.22439117  0.11675139  1
+  O  O12  1  0.11675203  0.73683017  0.92202652  1
+  O  O13  1  0.02560877  0.32797332  0.51316999  1

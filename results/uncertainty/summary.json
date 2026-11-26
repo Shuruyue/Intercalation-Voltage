@@ -1,0 +1,76 @@
+{
+ "what": "error ranges of the headline numbers (bootstrap 95 % intervals, per-fold MAE)",
+ "n_boot": 2000,
+ "seed": 0,
+ "percentiles": [
+  2.5,
+  97.5
+ ],
+ "fold_sd": "sample standard deviation (ddof = 1) of the 5 fold MAEs",
+ "checks": [
+  {
+   "quantity": "li_group_mae",
+   "resample": "by_host",
+   "value_matches_stored": true,
+   "interval_contains_value": true
+  },
+  {
+   "quantity": "li_random_mae",
+   "resample": "by_row",
+   "value_matches_stored": true,
+   "interval_contains_value": true
+  },
+  {
+   "quantity": "li_to_na_mae",
+   "resample": "by_row",
+   "value_matches_stored": true,
+   "interval_contains_value": true
+  },
+  {
+   "quantity": "pair_gap_dft",
+   "resample": "by_row",
+   "value_matches_stored": true,
+   "interval_contains_value": true
+  },
+  {
+   "quantity": "pair_gap_model",
+   "resample": "by_row",
+   "value_matches_stored": true,
+   "interval_contains_value": true
+  },
+  {
+   "quantity": "li_to_na_mae",
+   "resample": "by_host",
+   "value_matches_stored": true,
+   "interval_contains_value": true
+  },
+  {
+   "quantity": "pair_gap_dft",
+   "resample": "by_host",
+   "value_matches_stored": true,
+   "interval_contains_value": true
+  },
+  {
+   "quantity": "pair_gap_model",
+   "resample": "by_host",
+   "value_matches_stored": true,
+   "interval_contains_value": true
+  }
+ ],
+ "all_ok": true,
+ "versions": {
+  "python": "3.12.16",
+  "numpy": "2.5.3",
+  "scikit-learn": "1.9.1",
+  "pymatgen": "2026.10.24",
+  "chgnet": "0.4.2",
+  "torch": "2.11.0+cu128",
+  "gpaw": null,
+  "chgnet_model": null
+ },
+ "commit": {
+  "head": "b5d487c2fc27ca7c907cf373d24a6357698c7c78",
+  "uncommitted_changes": true
+ },
+ "finished_utc": "2026-11-26T08:41:22+00:00"
+}

@@ -79,6 +79,22 @@ def build(raw_csv=paths.RAW_CSV, clean_csv=paths.CLEAN_CSV, features_npz=paths.F
     return log
 
 
+def build_features(clean_csv=paths.CLEAN_CSV, features_npz=paths.FEATURES):
+    """data/features.npz from data/clean.csv alone, the same arrays build() writes (the .npz, 7 MB, is not in the
+    repository; a fresh clone makes it with this in about a minute)."""
+    agg = pd.read_csv(clean_csv, float_precision="round_trip")  # the default parser can differ in the last bit
+    X = featurize(agg)
+    np.savez(
+        features_npz,
+        X=X,
+        y=agg.average_voltage.values,
+        ion=agg.working_ion.values.astype(str),
+        group=agg.group.values.astype(str),
+        names=np.array(ft.feature_names()),
+    )
+    return X
+
+
 def load():
     """Feature matrix and labels as a dict: X, y, ion, group, names (plain arrays, no pickle)."""
     z = np.load(paths.FEATURES)

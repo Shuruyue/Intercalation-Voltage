@@ -1,0 +1,507 @@
+{
+ "source": "Materials Project (materials.insertion_electrodes, materials.summary), CC BY 4.0",
+ "retrieved_utc": "2026-11-26T02:15:59Z",
+ "rule": "first 4 per stratum by predicted voltage; electrode found, both structures, discharged cell <= 50 atoms",
+ "accepted": {
+  "green_narrow": [
+   {
+    "id": 3307,
+    "rank": 2,
+    "battery_id": "mp-1177767_Li",
+    "na_discharge": "NaVFeP2(HO5)2",
+    "formula_charge": "VFeP2(HO5)2",
+    "mp_charge": "mp-753646",
+    "mp_li_discharge": "mp-765988",
+    "n_atoms": 34,
+    "n_atoms_charge": 32
+   },
+   {
+    "id": 758,
+    "rank": 6,
+    "battery_id": "mp-705884_Li",
+    "na_discharge": "NaFePHO5",
+    "formula_charge": "FePHO5",
+    "mp_charge": "mp-757067",
+    "mp_li_discharge": "mp-756507",
+    "n_atoms": 18,
+    "n_atoms_charge": 16
+   },
+   {
+    "id": 1000,
+    "rank": 13,
+    "battery_id": "mp-1177422_Li",
+    "na_discharge": "Na4Fe2P4H3O16",
+    "formula_charge": "Na2Fe2P4H3O16",
+    "mp_charge": "mp-752522",
+    "mp_li_discharge": "mp-1177422",
+    "n_atoms": 29,
+    "n_atoms_charge": 27
+   },
+   {
+    "id": 1035,
+    "rank": 14,
+    "battery_id": "mp-763324_Li",
+    "na_discharge": "Na4Mn2P4H3O16",
+    "formula_charge": "Na2Mn2P4H3O16",
+    "mp_charge": "mp-763324",
+    "mp_li_discharge": "mp-771909",
+    "n_atoms": 29,
+    "n_atoms_charge": 27
+   }
+  ],
+  "green_wide": [
+   {
+    "id": 1087,
+    "rank": 3,
+    "battery_id": "mp-1177892_Li",
+    "na_discharge": "NaNiBO3",
+    "formula_charge": "Na2Ni3(BO3)3",
+    "mp_charge": "mp-1177892",
+    "mp_li_discharge": "mp-755271",
+    "n_atoms": 36,
+    "n_atoms_charge": 34
+   },
+   {
+    "id": 1733,
+    "rank": 5,
+    "battery_id": "mp-1176725_Li",
+    "na_discharge": "NaFe4(BO3)4",
+    "formula_charge": "NaFe8(BO3)8",
+    "mp_charge": "mp-764478",
+    "mp_li_discharge": "mp-764738",
+    "n_atoms": 42,
+    "n_atoms_charge": 41
+   },
+   {
+    "id": 1730,
+    "rank": 6,
+    "battery_id": "mp-1177681_Li",
+    "na_discharge": "Na3Fe8(BO3)8",
+    "formula_charge": "NaFe4(BO3)4",
+    "mp_charge": "mp-757684",
+    "mp_li_discharge": "mp-761215",
+    "n_atoms": 43,
+    "n_atoms_charge": 42
+   },
+   {
+    "id": 1731,
+    "rank": 8,
+    "battery_id": "mp-1176725_Li",
+    "na_discharge": "NaFe2(BO3)2",
+    "formula_charge": "NaFe4(BO3)4",
+    "mp_charge": "mp-764738",
+    "mp_li_discharge": "mp-764904",
+    "n_atoms": 44,
+    "n_atoms_charge": 42
+   }
+  ],
+  "red": [
+   {
+    "id": 2713,
+    "rank": 2,
+    "battery_id": "mp-1048029_Li",
+    "na_discharge": "NaNi3P3O13",
+    "formula_charge": "Ni3P3O13",
+    "mp_charge": "mp-1048029",
+    "mp_li_discharge": "mp-1094143",
+    "n_atoms": 40,
+    "n_atoms_charge": 38
+   },
+   {
+    "id": 102,
+    "rank": 5,
+    "battery_id": "mp-26835_Li",
+    "na_discharge": "Na3Bi5(PO4)6",
+    "formula_charge": "Bi5(PO4)6",
+    "mp_charge": "mp-673116",
+    "mp_li_discharge": "mp-26835",
+    "n_atoms": 38,
+    "n_atoms_charge": 35
+   },
+   {
+    "id": 807,
+    "rank": 7,
+    "battery_id": "mp-1111150_Li",
+    "na_discharge": "K2NaCoF6",
+    "formula_charge": "K2CoF6",
+    "mp_charge": "mp-1206883",
+    "mp_li_discharge": "mp-1111150",
+    "n_atoms": 10,
+    "n_atoms_charge": 9
+   },
+   {
+    "id": 105,
+    "rank": 15,
+    "battery_id": "mp-27743_Li",
+    "na_discharge": "NaBiF5",
+    "formula_charge": "BiF5",
+    "mp_charge": "mp-27743",
+    "mp_li_discharge": "mp-752483",
+    "n_atoms": 7,
+    "n_atoms_charge": 6
+   }
+  ]
+ },
+ "with_order_limit_20": {
+  "green_narrow": [
+   758
+  ],
+  "green_wide": [],
+  "red": [
+   807,
+   105
+  ]
+ },
+ "examined": {
+  "green_narrow": [
+   {
+    "id": 2309,
+    "rank": 1,
+    "battery_id": "mp-771543_Li",
+    "na_discharge": "NaMnH4(SO5)2",
+    "formula_charge": "MnH4(SO5)2",
+    "skipped": "battery_id not in the Materials Project"
+   },
+   {
+    "id": 3307,
+    "rank": 2,
+    "battery_id": "mp-1177767_Li",
+    "na_discharge": "NaVFeP2(HO5)2",
+    "formula_charge": "VFeP2(HO5)2",
+    "mp_charge": "mp-753646",
+    "mp_li_discharge": "mp-765988",
+    "n_atoms": 34,
+    "n_atoms_charge": 32
+   },
+   {
+    "id": 2386,
+    "rank": 3,
+    "battery_id": "mp-1176607_Li",
+    "na_discharge": "NaMnVP2(HO5)2",
+    "formula_charge": "MnVP2(HO5)2",
+    "skipped": "battery_id not in the Materials Project"
+   },
+   {
+    "id": 2313,
+    "rank": 4,
+    "battery_id": "mp-1176694_Li",
+    "na_discharge": "NaMnH8(SO6)2",
+    "formula_charge": "MnH8(SO6)2",
+    "skipped": "discharged cell has 96 atoms",
+    "n_atoms": 96
+   },
+   {
+    "id": 3284,
+    "rank": 5,
+    "battery_id": "mp-765067_Li",
+    "na_discharge": "NaVCrP2(HO5)2",
+    "formula_charge": "VCrP2(HO5)2",
+    "skipped": "battery_id not in the Materials Project"
+   },
+   {
+    "id": 758,
+    "rank": 6,
+    "battery_id": "mp-705884_Li",
+    "na_discharge": "NaFePHO5",
+    "formula_charge": "FePHO5",
+    "mp_charge": "mp-757067",
+    "mp_li_discharge": "mp-756507",
+    "n_atoms": 18,
+    "n_atoms_charge": 16
+   },
+   {
+    "id": 2311,
+    "rank": 7,
+    "battery_id": "mp-778774_Li",
+    "na_discharge": "Na4MnH6(S2O9)2",
+    "formula_charge": "MnH6(S2O9)2",
+    "skipped": "battery_id not in the Materials Project"
+   },
+   {
+    "id": 1814,
+    "rank": 8,
+    "battery_id": "mp-771543_Li",
+    "na_discharge": "Na2MnH4(SO5)2",
+    "formula_charge": "NaMnH4(SO5)2",
+    "skipped": "battery_id not in the Materials Project"
+   },
+   {
+    "id": 484,
+    "rank": 9,
+    "battery_id": "mp-765883_Li",
+    "na_discharge": "NaCrPHO5",
+    "formula_charge": "CrPHO5",
+    "skipped": "battery_id not in the Materials Project"
+   },
+   {
+    "id": 2357,
+    "rank": 10,
+    "battery_id": "mp-769993_Li",
+    "na_discharge": "NaMnPHO5",
+    "formula_charge": "MnPHO5",
+    "skipped": "battery_id not in the Materials Project"
+   },
+   {
+    "id": 1746,
+    "rank": 11,
+    "battery_id": "mp-762277_Li",
+    "na_discharge": "Na2FeP2HO8",
+    "formula_charge": "NaFeP2HO8",
+    "skipped": "battery_id not in the Materials Project"
+   },
+   {
+    "id": 1940,
+    "rank": 12,
+    "battery_id": "mp-1176514_Li",
+    "na_discharge": "NaVP2HO8",
+    "formula_charge": "NaV2P4(HO8)2",
+    "skipped": "battery_id not in the Materials Project"
+   },
+   {
+    "id": 1000,
+    "rank": 13,
+    "battery_id": "mp-1177422_Li",
+    "na_discharge": "Na4Fe2P4H3O16",
+    "formula_charge": "Na2Fe2P4H3O16",
+    "mp_charge": "mp-752522",
+    "mp_li_discharge": "mp-1177422",
+    "n_atoms": 29,
+    "n_atoms_charge": 27
+   },
+   {
+    "id": 1035,
+    "rank": 14,
+    "battery_id": "mp-763324_Li",
+    "na_discharge": "Na4Mn2P4H3O16",
+    "formula_charge": "Na2Mn2P4H3O16",
+    "mp_charge": "mp-763324",
+    "mp_li_discharge": "mp-771909",
+    "n_atoms": 29,
+    "n_atoms_charge": 27
+   }
+  ],
+  "green_wide": [
+   {
+    "id": 2625,
+    "rank": 1,
+    "battery_id": "mp-763833_Li",
+    "na_discharge": "Na2MnPCO7",
+    "formula_charge": "NaMnPCO7",
+    "skipped": "battery_id not in the Materials Project"
+   },
+   {
+    "id": 283,
+    "rank": 2,
+    "battery_id": "mp-766751_Li",
+    "na_discharge": "NaCoBO3",
+    "formula_charge": "CoBO3",
+    "skipped": "battery_id not in the Materials Project"
+   },
+   {
+    "id": 1087,
+    "rank": 3,
+    "battery_id": "mp-1177892_Li",
+    "na_discharge": "NaNiBO3",
+    "formula_charge": "Na2Ni3(BO3)3",
+    "mp_charge": "mp-1177892",
+    "mp_li_discharge": "mp-755271",
+    "n_atoms": 36,
+    "n_atoms_charge": 34
+   },
+   {
+    "id": 1185,
+    "rank": 4,
+    "battery_id": "mp-1176987_Li",
+    "na_discharge": "Na2CrPCO7",
+    "formula_charge": "Na3Cr2P2(CO7)2",
+    "skipped": "battery_id not in the Materials Project"
+   },
+   {
+    "id": 1733,
+    "rank": 5,
+    "battery_id": "mp-1176725_Li",
+    "na_discharge": "NaFe4(BO3)4",
+    "formula_charge": "NaFe8(BO3)8",
+    "mp_charge": "mp-764478",
+    "mp_li_discharge": "mp-764738",
+    "n_atoms": 42,
+    "n_atoms_charge": 41
+   },
+   {
+    "id": 1730,
+    "rank": 6,
+    "battery_id": "mp-1177681_Li",
+    "na_discharge": "Na3Fe8(BO3)8",
+    "formula_charge": "NaFe4(BO3)4",
+    "mp_charge": "mp-757684",
+    "mp_li_discharge": "mp-761215",
+    "n_atoms": 43,
+    "n_atoms_charge": 42
+   },
+   {
+    "id": 1636,
+    "rank": 7,
+    "battery_id": "mp-763318_Li",
+    "na_discharge": "NaCoBO3",
+    "formula_charge": "NaCo2(BO3)2",
+    "skipped": "battery_id not in the Materials Project"
+   },
+   {
+    "id": 1731,
+    "rank": 8,
+    "battery_id": "mp-1176725_Li",
+    "na_discharge": "NaFe2(BO3)2",
+    "formula_charge": "NaFe4(BO3)4",
+    "mp_charge": "mp-764738",
+    "mp_li_discharge": "mp-764904",
+    "n_atoms": 44,
+    "n_atoms_charge": 42
+   }
+  ],
+  "red": [
+   {
+    "id": 2724,
+    "rank": 1,
+    "battery_id": "mp-1101542_Li",
+    "na_discharge": "NaNi5(P2O7)4",
+    "formula_charge": "Ni5(P2O7)4",
+    "skipped": "battery_id not in the Materials Project"
+   },
+   {
+    "id": 2713,
+    "rank": 2,
+    "battery_id": "mp-1048029_Li",
+    "na_discharge": "NaNi3P3O13",
+    "formula_charge": "Ni3P3O13",
+    "mp_charge": "mp-1048029",
+    "mp_li_discharge": "mp-1094143",
+    "n_atoms": 40,
+    "n_atoms_charge": 38
+   },
+   {
+    "id": 2716,
+    "rank": 3,
+    "battery_id": "mp-1101501_Li",
+    "na_discharge": "NaNi3P4O15",
+    "formula_charge": "Ni3P4O15",
+    "skipped": "discharged cell has 92 atoms",
+    "n_atoms": 92
+   },
+   {
+    "id": 2158,
+    "rank": 4,
+    "battery_id": "mp-765801_Li",
+    "na_discharge": "NaMn3F10",
+    "formula_charge": "Mn3F10",
+    "skipped": "battery_id not in the Materials Project"
+   },
+   {
+    "id": 102,
+    "rank": 5,
+    "battery_id": "mp-26835_Li",
+    "na_discharge": "Na3Bi5(PO4)6",
+    "formula_charge": "Bi5(PO4)6",
+    "mp_charge": "mp-673116",
+    "mp_li_discharge": "mp-26835",
+    "n_atoms": 38,
+    "n_atoms_charge": 35
+   },
+   {
+    "id": 618,
+    "rank": 6,
+    "battery_id": "mp-540145_Li",
+    "na_discharge": "NaFe(PO3)5",
+    "formula_charge": "Fe(PO3)5",
+    "skipped": "no electrode step with these formulas"
+   },
+   {
+    "id": 807,
+    "rank": 7,
+    "battery_id": "mp-1111150_Li",
+    "na_discharge": "K2NaCoF6",
+    "formula_charge": "K2CoF6",
+    "mp_charge": "mp-1206883",
+    "mp_li_discharge": "mp-1111150",
+    "n_atoms": 10,
+    "n_atoms_charge": 9
+   },
+   {
+    "id": 263,
+    "rank": 8,
+    "battery_id": "mp-776676_Li",
+    "na_discharge": "NaCo3P4O15",
+    "formula_charge": "Co3P4O15",
+    "skipped": "battery_id not in the Materials Project"
+   },
+   {
+    "id": 2093,
+    "rank": 9,
+    "battery_id": "mp-764468_Li",
+    "na_discharge": "NaMn2F7",
+    "formula_charge": "Mn2F7",
+    "skipped": "battery_id not in the Materials Project"
+   },
+   {
+    "id": 2488,
+    "rank": 10,
+    "battery_id": "mp-19616_Li",
+    "na_discharge": "NaFe(Si2O5)3",
+    "formula_charge": "Na2Fe(Si2O5)3",
+    "skipped": "battery_id not in the Materials Project"
+   },
+   {
+    "id": 2693,
+    "rank": 11,
+    "battery_id": "mp-540171_Li",
+    "na_discharge": "NaNi(PO3)4",
+    "formula_charge": "Ni(PO3)4",
+    "skipped": "battery_id not in the Materials Project"
+   },
+   {
+    "id": 656,
+    "rank": 12,
+    "battery_id": "mp-778552_Li",
+    "na_discharge": "NaFe3(OF3)2",
+    "formula_charge": "Fe3(OF3)2",
+    "skipped": "battery_id not in the Materials Project"
+   },
+   {
+    "id": 220,
+    "rank": 13,
+    "battery_id": "mp-1178046_Li",
+    "na_discharge": "NaCo2(CO3)4",
+    "formula_charge": "Co(CO3)2",
+    "skipped": "no electrode step with these formulas"
+   },
+   {
+    "id": 2703,
+    "rank": 14,
+    "battery_id": "mp-32356_Li",
+    "na_discharge": "NaNi2P5O16",
+    "formula_charge": "Ni2P5O16",
+    "skipped": "battery_id not in the Materials Project"
+   },
+   {
+    "id": 105,
+    "rank": 15,
+    "battery_id": "mp-27743_Li",
+    "na_discharge": "NaBiF5",
+    "formula_charge": "BiF5",
+    "mp_charge": "mp-27743",
+    "mp_li_discharge": "mp-752483",
+    "n_atoms": 7,
+    "n_atoms_charge": 6
+   }
+  ]
+ },
+ "seconds": 23.760839462280273,
+ "versions": {
+  "python": "3.12.16",
+  "mp-api": "0.47.2",
+  "pymatgen": "2026.10.24",
+  "emmet-core": "0.88.3",
+  "pandas": "3.1.1",
+  "numpy": "2.5.5",
+  "note": "read from the same throw-away environment on 2026-11-26"
+ }
+}

@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Fe(GeO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.74749471
+_cell_length_b   6.74751024
+_cell_length_c   5.63590516
+_cell_angle_alpha   75.53529617
+_cell_angle_beta   75.53511144
+_cell_angle_gamma   82.38328299
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Fe(GeO3)2
+_chemical_formula_sum   'Fe2 Ge4 O12'
+_cell_volume   239.91187971
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Fe  Fe0  1  0.09500338  0.90499673  0.75000013  1
+  Fe  Fe1  1  0.90499609  0.09500317  0.25000148  1
+  Ge  Ge2  1  0.20030408  0.38100583  0.76312843  1
+  Ge  Ge3  1  0.61899279  0.79969294  0.73687613  1
+  Ge  Ge4  1  0.79969964  0.61899161  0.23687341  1
+  Ge  Ge5  1  0.38100850  0.20030676  0.26312610  1
+  O  O6  1  0.33754256  0.38006056  0.45311334  1
+  O  O7  1  0.61993668  0.66245957  1.04686975  1
+  O  O8  1  0.66245693  0.61994256  0.54688765  1
+  O  O9  1  0.38006021  0.33754229  -0.04688210  1
+  O  O10  1  0.62605398  0.07170626  0.24490247  1
+  O  O11  1  0.92829376  0.37394258  0.25510208  1
+  O  O12  1  0.37394454  0.92829307  0.75510124  1
+  O  O13  1  0.07170476  0.62605838  0.74490022  1
+  O  O14  1  0.02695562  0.18040322  0.87165171  1
+  O  O15  1  0.81959658  0.97304335  0.62834934  1
+  O  O16  1  0.97304388  0.81959510  0.12835049  1
+  O  O17  1  0.18040583  0.02695599  0.37164837  1

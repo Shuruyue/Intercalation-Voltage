@@ -1,0 +1,389 @@
+{
+ "source": "Materials Project (materials.summary, materials.insertion_electrodes), CC BY 4.0",
+ "retrieved_utc": "2026-11-26T08:12:57Z",
+ "rows": [
+  {
+   "id": "L01",
+   "notes": [
+    "no Materials Project electrode with exactly these two structures"
+   ],
+   "mp_discharge": "mp-22526",
+   "sg_found_discharge": "R-3m",
+   "ehull_discharge": 0.0,
+   "nsites_discharge": 4,
+   "mp_charge": "mp-32686",
+   "sg_found_charge": "P-3m1",
+   "ehull_charge": 0.10748609833333234,
+   "nsites_charge": 6,
+   "v_mp_dft_V": null,
+   "v_mp_dft_from": ""
+  },
+  {
+   "id": "L02",
+   "notes": [
+    "no Materials Project electrode with exactly these two structures"
+   ],
+   "mp_discharge": "mp-25411",
+   "sg_found_discharge": "R-3m",
+   "ehull_discharge": 0.012589003333333793,
+   "nsites_discharge": 4,
+   "mp_charge": "mp-35925",
+   "sg_found_charge": "R-3m",
+   "ehull_charge": 0.126580159444444,
+   "nsites_charge": 3,
+   "v_mp_dft_V": null,
+   "v_mp_dft_from": ""
+  },
+  {
+   "id": "L03",
+   "notes": [
+    "no Materials Project electrode with exactly these two structures"
+   ],
+   "mp_discharge": "mp-22584",
+   "sg_found_discharge": "Fd-3m",
+   "ehull_discharge": 0.044978433571428056,
+   "nsites_discharge": 42,
+   "mp_charge": "mp-25275",
+   "sg_found_charge": "Fd-3m",
+   "ehull_charge": 0.07605056388888798,
+   "nsites_charge": 12,
+   "v_mp_dft_V": null,
+   "v_mp_dft_from": ""
+  },
+  {
+   "id": "L04",
+   "notes": [
+    "Li2Mn2O4: space group I4_1/amd",
+    "no Materials Project electrode with exactly these two structures"
+   ],
+   "mp_discharge": "mp-556415",
+   "sg_found_discharge": "I4_1/amd",
+   "ehull_discharge": 0.0019460206250005996,
+   "nsites_discharge": 16,
+   "mp_charge": "mp-22584",
+   "sg_found_charge": "Fd-3m",
+   "ehull_charge": 0.044978433571428056,
+   "nsites_charge": 42,
+   "v_mp_dft_V": null,
+   "v_mp_dft_from": ""
+  },
+  {
+   "id": "L05",
+   "notes": [],
+   "mp_discharge": "mp-19017",
+   "sg_found_discharge": "Pnma",
+   "ehull_discharge": 0.0,
+   "nsites_discharge": 28,
+   "mp_charge": "mp-20361",
+   "sg_found_charge": "Pnma",
+   "ehull_charge": 0.04156897000000015,
+   "nsites_charge": 24,
+   "v_mp_dft_V": 3.499170160833334,
+   "v_mp_dft_from": "electrode"
+  },
+  {
+   "id": "L06",
+   "notes": [
+    "no Materials Project electrode with exactly these two structures"
+   ],
+   "mp_discharge": "mp-18997",
+   "sg_found_discharge": "Pnma",
+   "ehull_discharge": 0.0,
+   "nsites_discharge": 28,
+   "mp_charge": "mp-777460",
+   "sg_found_charge": "Pnma",
+   "ehull_charge": 0.0016826133333331939,
+   "nsites_charge": 24,
+   "v_mp_dft_V": null,
+   "v_mp_dft_from": ""
+  },
+  {
+   "id": "L07",
+   "notes": [
+    "no Materials Project electrode with exactly these two structures"
+   ],
+   "mp_discharge": "mp-776295",
+   "sg_found_discharge": "Pnma",
+   "ehull_discharge": 0.04647946678570847,
+   "nsites_discharge": 28,
+   "mp_charge": "mp-504098",
+   "sg_found_charge": "Pnma",
+   "ehull_charge": 0.1164269954166679,
+   "nsites_charge": 24,
+   "v_mp_dft_V": null,
+   "v_mp_dft_from": ""
+  },
+  {
+   "id": "L08",
+   "notes": [],
+   "mp_discharge": "mp-9615",
+   "sg_found_discharge": "P-3m1",
+   "ehull_discharge": 0.0,
+   "nsites_discharge": 4,
+   "mp_charge": "mp-2156",
+   "sg_found_charge": "P-3m1",
+   "ehull_charge": 0.0,
+   "nsites_charge": 9,
+   "v_mp_dft_V": 1.885966963333332,
+   "v_mp_dft_from": "electrode"
+  },
+  {
+   "id": "L09",
+   "notes": [],
+   "mp_discharge": "mp-771112",
+   "sg_found_discharge": "P4_332",
+   "ehull_discharge": 0.0,
+   "nsites_discharge": 56,
+   "mp_charge": "mp-775810",
+   "sg_found_charge": "P4_332",
+   "ehull_charge": 0.09600796090277974,
+   "nsites_charge": 48,
+   "v_mp_dft_V": 4.714856519583333,
+   "v_mp_dft_from": "electrode"
+  },
+  {
+   "id": "L10",
+   "notes": [
+    "LiV2(PO4)3: no R-3 entry (the Materials Project has C2/c, Cc, P-1, P1, P2/c, P2_1/c, Pbcm, R-3c)"
+   ],
+   "mp_discharge": "mp-831152",
+   "sg_found_discharge": "R-3",
+   "ehull_discharge": 0.035619689250006026,
+   "nsites_discharge": 40,
+   "mp_charge": null,
+   "sg_found_charge": null,
+   "ehull_charge": null,
+   "nsites_charge": null,
+   "v_mp_dft_V": null,
+   "v_mp_dft_from": ""
+  },
+  {
+   "id": "L11",
+   "notes": [
+    "no Materials Project electrode with exactly these two structures"
+   ],
+   "mp_discharge": "mp-25423",
+   "sg_found_discharge": "P-1",
+   "ehull_discharge": 0.0,
+   "nsites_discharge": 32,
+   "mp_charge": "mp-25440",
+   "sg_found_charge": "P-1",
+   "ehull_charge": 0.0035261064285725396,
+   "nsites_charge": 14,
+   "v_mp_dft_V": null,
+   "v_mp_dft_from": ""
+  },
+  {
+   "id": "L12",
+   "notes": [
+    "no Materials Project electrode with exactly these two structures"
+   ],
+   "mp_discharge": "mp-943492",
+   "sg_found_discharge": "P-1",
+   "ehull_discharge": 0.006646499218749824,
+   "nsites_discharge": 32,
+   "mp_charge": "mp-1104492",
+   "sg_found_charge": "P-1",
+   "ehull_charge": 0.010336693174603617,
+   "nsites_charge": 14,
+   "v_mp_dft_V": null,
+   "v_mp_dft_from": ""
+  },
+  {
+   "id": "L13",
+   "notes": [
+    "Li7Ti5O12: no Fd-3m entry (the Materials Project has C2/m)",
+    "Li4Ti5O12: no Fd-3m entry (the Materials Project has C2/c, P-1)"
+   ],
+   "mp_discharge": null,
+   "sg_found_discharge": null,
+   "ehull_discharge": null,
+   "nsites_discharge": null,
+   "mp_charge": null,
+   "sg_found_charge": null,
+   "ehull_charge": null,
+   "nsites_charge": null,
+   "v_mp_dft_V": null,
+   "v_mp_dft_from": ""
+  },
+  {
+   "id": "N01",
+   "notes": [
+    "olivine chosen by structure match with LiFePO4 (L05); 2 other Pnma entries (maricite) left out"
+   ],
+   "mp_discharge": "mp-746030",
+   "sg_found_discharge": "Pnma",
+   "ehull_discharge": 0.004873887142850641,
+   "nsites_discharge": 28,
+   "mp_charge": "mp-20361",
+   "sg_found_charge": "Pnma",
+   "ehull_charge": 0.04156897000000015,
+   "nsites_charge": 24,
+   "v_mp_dft_V": 3.003711521551725,
+   "v_mp_dft_from": "electrode"
+  },
+  {
+   "id": "N02",
+   "notes": [
+    "Na3V2(PO4)3: no R-3c entry (the Materials Project has C2/c, P2_1/c)",
+    "NaV2(PO4)3: no R-3c entry (the Materials Project has P2_1/c)"
+   ],
+   "mp_discharge": null,
+   "sg_found_discharge": null,
+   "ehull_discharge": null,
+   "nsites_discharge": null,
+   "mp_charge": null,
+   "sg_found_charge": null,
+   "ehull_charge": null,
+   "nsites_charge": null,
+   "v_mp_dft_V": null,
+   "v_mp_dft_from": ""
+  },
+  {
+   "id": "N03",
+   "notes": [
+    "Na3V2(PO4)2F3: no P4_2/mnm entry; used the space group the Materials Project has (per the list's note)",
+    "NaV2(PO4)2F3: composition not in the Materials Project"
+   ],
+   "mp_discharge": "mp-694937",
+   "sg_found_discharge": "Pnnm",
+   "ehull_discharge": 0.0,
+   "nsites_discharge": 72,
+   "mp_charge": null,
+   "sg_found_charge": null,
+   "ehull_charge": null,
+   "nsites_charge": null,
+   "v_mp_dft_V": null,
+   "v_mp_dft_from": ""
+  },
+  {
+   "id": "N04",
+   "notes": [
+    "Na2FeP2O7: composition not in the Materials Project",
+    "NaFeP2O7: no P-1 entry; used the space group the Materials Project has (per the list's note)"
+   ],
+   "mp_discharge": null,
+   "sg_found_discharge": null,
+   "ehull_discharge": null,
+   "nsites_discharge": null,
+   "mp_charge": "mp-752506",
+   "sg_found_charge": "P2_1",
+   "ehull_charge": 0.0,
+   "nsites_charge": 22,
+   "v_mp_dft_V": null,
+   "v_mp_dft_from": ""
+  },
+  {
+   "id": "N05",
+   "notes": [
+    "NaFePO4F: composition not in the Materials Project"
+   ],
+   "mp_discharge": "mp-1194940",
+   "sg_found_discharge": "Pbcn",
+   "ehull_discharge": 0.0,
+   "nsites_discharge": 72,
+   "mp_charge": null,
+   "sg_found_charge": null,
+   "ehull_charge": null,
+   "nsites_charge": null,
+   "v_mp_dft_V": null,
+   "v_mp_dft_from": ""
+  },
+  {
+   "id": "N06",
+   "notes": [
+    "Na0.5FeO2: no space group in the list; lowest energy above hull of the composition",
+    "no Materials Project electrode with exactly these two structures"
+   ],
+   "mp_discharge": "mp-19359",
+   "sg_found_discharge": "R-3m",
+   "ehull_discharge": 0.0,
+   "nsites_discharge": 4,
+   "mp_charge": "mp-759691",
+   "sg_found_charge": "Pnma",
+   "ehull_charge": 0.03037127499999759,
+   "nsites_charge": 28,
+   "v_mp_dft_V": null,
+   "v_mp_dft_from": ""
+  },
+  {
+   "id": "N07",
+   "notes": [
+    "Na0.5CrO2: no space group in the list; lowest energy above hull of the composition",
+    "no Materials Project electrode with exactly these two structures"
+   ],
+   "mp_discharge": "mp-578604",
+   "sg_found_discharge": "R-3m",
+   "ehull_discharge": 0.0,
+   "nsites_discharge": 4,
+   "mp_charge": "mp-759090",
+   "sg_found_charge": "Pnma",
+   "ehull_charge": 0.0370300847619065,
+   "nsites_charge": 28,
+   "v_mp_dft_V": null,
+   "v_mp_dft_from": ""
+  },
+  {
+   "id": "N08",
+   "notes": [
+    "no Materials Project electrode with exactly these two structures"
+   ],
+   "mp_discharge": "mp-18921",
+   "sg_found_discharge": "R-3m",
+   "ehull_discharge": 0.0,
+   "nsites_discharge": 4,
+   "mp_charge": "mp-32686",
+   "sg_found_charge": "P-3m1",
+   "ehull_charge": 0.10748609833333234,
+   "nsites_charge": 6,
+   "v_mp_dft_V": null,
+   "v_mp_dft_from": ""
+  }
+ ],
+ "thermo_energy_per_atom_eV": {
+  "mp-2156": -6.997609726666667,
+  "mp-9615": -6.1969297525,
+  "mp-18921": -6.1502685525,
+  "mp-18997": -7.81603669107143,
+  "mp-19017": -7.5636476749999995,
+  "mp-19359": -6.7247904325,
+  "mp-20361": -7.922906782916666,
+  "mp-22526": -6.48022517,
+  "mp-22584": -7.740956119285714,
+  "mp-25275": -8.1255452575,
+  "mp-25411": -5.881647685,
+  "mp-25423": -7.602008082187501,
+  "mp-25440": -7.871379439285714,
+  "mp-32686": -6.740544221666667,
+  "mp-35925": -5.912911680000001,
+  "mp-504098": -7.394387527916667,
+  "mp-556415": -7.399640200625001,
+  "mp-578604": -7.4784840443750005,
+  "mp-694937": -7.175605827222223,
+  "mp-746030": -7.409096787499999,
+  "mp-752506": -7.528462905454545,
+  "mp-759090": -7.9577386203571425,
+  "mp-759691": -7.0457477724999995,
+  "mp-771112": -7.426918791785714,
+  "mp-775810": -7.560775359375,
+  "mp-776295": -7.250418643214286,
+  "mp-777460": -8.170257730000001,
+  "mp-831152": -7.667813615750001,
+  "mp-943492": -6.7148126221875,
+  "mp-1104492": -6.877543216428571,
+  "mp-1194940": -6.78996951875,
+  "Li-metal": -1.9089228666666667,
+  "Li-metal-id": "mp-1018134",
+  "Na-metal": -1.3225252934482759,
+  "Na-metal-id": "mp-1186081"
+ },
+ "versions": {
+  "python": "3.12.16",
+  "mp-api": "0.47.2",
+  "pymatgen": "2026.10.24",
+  "emmet-core": "0.88.3",
+  "pandas": "3.1.1",
+  "numpy": "2.5.5"
+ },
+ "seconds": 30.98418402671814
+}

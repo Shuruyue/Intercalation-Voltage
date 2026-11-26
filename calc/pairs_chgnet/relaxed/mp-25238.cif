@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Cr(SiO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.43968030
+_cell_length_b   6.43968070
+_cell_length_c   5.34941061
+_cell_angle_alpha   75.23257236
+_cell_angle_beta   75.23256430
+_cell_angle_gamma   83.61935612
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cr(SiO3)2
+_chemical_formula_sum   'Cr2 Si4 O12'
+_cell_volume   207.17115015
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cr  Cr0  1  0.39863999  0.60135963  0.74999995  1
+  Cr  Cr1  1  0.60135991  0.39864050  0.24999984  1
+  Si  Si2  1  0.28836616  0.11661180  0.74733358  1
+  Si  Si3  1  0.71163355  0.88338781  0.25266678  1
+  Si  Si4  1  0.88338786  0.71163350  0.75266715  1
+  Si  Si5  1  0.11661221  0.28836642  0.24733326  1
+  O  O6  1  0.86291305  0.85221335  0.46139878  1
+  O  O7  1  0.41166856  0.87852775  0.77737250  1
+  O  O8  1  0.68619803  0.53866158  0.86401800  1
+  O  O9  1  0.13708634  0.14778665  0.53860131  1
+  O  O10  1  0.58833178  0.12147267  0.22262662  1
+  O  O11  1  0.31380169  0.46133821  0.13598241  1
+  O  O12  1  0.12147291  0.58833292  0.72262580  1
+  O  O13  1  0.46133786  0.31380179  0.63598237  1
+  O  O14  1  0.85221382  0.86291324  0.96139902  1
+  O  O15  1  0.14778691  0.13708610  0.03860082  1
+  O  O16  1  0.53866187  0.68619806  0.36401756  1
+  O  O17  1  0.87852752  0.41166797  0.27737420  1

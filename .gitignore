@@ -17,3 +17,10 @@ data/features.npz
 calc/dft/output/gpaw_*.txt
 calc/dft/output/log_*.out
 calc/timing/timing_*.txt
+# extension runs: GPAW text output, stdout logs and trajectories stay local (host name, local paths, size);
+# the JSON results, BFGS logs and relaxed structures are committed
+calc/closed_loop/dft/gpaw_*.txt
+calc/closed_loop/dft/log_*.out
+calc/closed_loop/dft/*.traj
+# fit checkpoints of the model comparison (results/model_comparison/*.csv hold every prediction)
+results/model_comparison/checkpoints/

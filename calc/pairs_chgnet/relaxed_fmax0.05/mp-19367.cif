@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_NaCr(SiO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.57084448
+_cell_length_b   6.57084446
+_cell_length_c   5.36145517
+_cell_angle_alpha   77.00246195
+_cell_angle_beta   77.00246859
+_cell_angle_gamma   84.51604289
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaCr(SiO3)2
+_chemical_formula_sum   'Na2 Cr2 Si4 O12'
+_cell_volume   219.52983069
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.29987383  0.70012606  0.24999998  1
+  Na  Na1  1  0.70012616  0.29987377  0.74999986  1
+  Cr  Cr2  1  0.90575608  0.09424387  0.24999990  1
+  Cr  Cr3  1  0.09424375  0.90575619  0.74999984  1
+  Si  Si4  1  0.38202704  0.20118572  0.26722573  1
+  Si  Si5  1  0.20118622  0.38202640  0.76722582  1
+  Si  Si6  1  0.79881413  0.61797341  0.23277418  1
+  Si  Si7  1  0.61797302  0.79881438  0.73277428  1
+  O  O8  1  0.36242246  0.33934255  0.49444115  1
+  O  O9  1  0.66065641  0.63757807  0.00555918  1
+  O  O10  1  0.63757808  0.66065739  0.50555878  1
+  O  O11  1  0.33934364  0.36242220  0.99444118  1
+  O  O12  1  0.61641333  0.10452212  0.19285822  1
+  O  O13  1  0.89547680  0.38358671  0.30714228  1
+  O  O14  1  0.38358600  0.89547684  0.80714218  1
+  O  O15  1  0.10452381  0.61641361  0.69285768  1
+  O  O16  1  0.03491735  0.19215560  0.86337322  1
+  O  O17  1  0.80784405  0.96508262  0.63662717  1
+  O  O18  1  0.96508287  0.80784463  0.13662657  1
+  O  O19  1  0.19215499  0.03491786  0.36337277  1

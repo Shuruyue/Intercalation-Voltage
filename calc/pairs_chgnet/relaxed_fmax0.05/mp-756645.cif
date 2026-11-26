@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Li5Ti3O8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.94274306
+_cell_length_b   5.94274305
+_cell_length_c   5.94274315
+_cell_angle_alpha   59.60222848
+_cell_angle_beta   59.60222799
+_cell_angle_gamma   59.60222450
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li5Ti3O8
+_chemical_formula_sum   'Li5 Ti3 O8'
+_cell_volume   147.06239835
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  -0.00000001  0.49999994  0.50000020  1
+  Li  Li1  1  0.49999995  0.50000009  0.49999993  1
+  Li  Li2  1  0.50000004  0.00000000  0.50000007  1
+  Li  Li3  1  0.50000000  0.49999996  -0.00000004  1
+  Li  Li4  1  -0.00000009  0.00000008  -0.00000004  1
+  Ti  Ti5  1  0.00000012  -0.00000001  0.49999997  1
+  Ti  Ti6  1  0.00000005  0.49999988  -0.00000011  1
+  Ti  Ti7  1  0.49999998  0.00000000  0.00000012  1
+  O  O8  1  0.75439485  0.75439486  0.75439489  1
+  O  O9  1  0.22416040  0.74953924  0.74953919  1
+  O  O10  1  0.74953925  0.74953927  0.22416007  1
+  O  O11  1  0.25046083  0.77583971  0.25046073  1
+  O  O12  1  0.25046067  0.25046082  0.77583980  1
+  O  O13  1  0.74953918  0.22416037  0.74953933  1
+  O  O14  1  0.77583964  0.25046072  0.25046074  1
+  O  O15  1  0.24560515  0.24560506  0.24560513  1

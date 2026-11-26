@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_LiNiCSO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.45870818
+_cell_length_b   5.17083877
+_cell_length_c   8.62316503
+_cell_angle_alpha   86.12175773
+_cell_angle_beta   90.00006577
+_cell_angle_gamma   90.00002211
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiNiCSO7
+_chemical_formula_sum   'Li2 Ni2 C2 S2 O14'
+_cell_volume   287.32783304
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.45920382  0.77521337  0.78947422  1
+  Li  Li1  1  0.95920498  0.22478492  0.21052696  1
+  Ni  Ni2  1  0.25648695  0.21330220  0.64637354  1
+  Ni  Ni3  1  0.75648688  0.78669821  0.35362675  1
+  C  C4  1  0.24580985  0.26618557  0.92817824  1
+  C  C5  1  0.74580976  0.73381595  0.07182052  1
+  S  S6  1  0.76213620  0.27175483  0.57694391  1
+  S  S7  1  0.26213490  0.72824552  0.42305627  1
+  O  O8  1  0.69278993  0.70709526  0.93375332  1
+  O  O9  1  0.26425516  0.04184415  0.87146458  1
+  O  O10  1  0.27836934  0.46310153  0.82993358  1
+  O  O11  1  0.94415887  0.20057167  0.67391218  1
+  O  O12  1  0.57700279  0.17196726  0.66408349  1
+  O  O13  1  0.27484751  0.84057663  0.57787805  1
+  O  O14  1  0.74709484  0.56020248  0.55052554  1
+  O  O15  1  0.24708981  0.43979837  0.44947521  1
+  O  O16  1  0.77484523  0.15942485  0.42212151  1
+  O  O17  1  0.07700260  0.82803666  0.33591627  1
+  O  O18  1  0.44415808  0.79942496  0.32608776  1
+  O  O19  1  0.77837083  0.53689961  0.17006537  1
+  O  O20  1  0.76425536  0.95815531  0.12853668  1
+  O  O21  1  0.19278851  0.29290058  0.06624602  1

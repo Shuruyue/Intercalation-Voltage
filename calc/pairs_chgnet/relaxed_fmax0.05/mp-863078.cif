@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_NaNiCSO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.54304903
+_cell_length_b   5.19425965
+_cell_length_c   9.05700971
+_cell_angle_alpha   87.89504034
+_cell_angle_beta   89.99999496
+_cell_angle_gamma   90.00000308
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaNiCSO7
+_chemical_formula_sum   'Na2 Ni2 C2 S2 O14'
+_cell_volume   307.60650099
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.52703736  0.76115671  0.76117299  1
+  Na  Na1  1  0.02703720  0.23884328  0.23882699  1
+  Ni  Ni2  1  0.23601395  0.21554477  0.64278255  1
+  Ni  Ni3  1  0.73601372  0.78445538  0.35721753  1
+  C  C4  1  0.25569838  0.27739266  0.91055873  1
+  C  C5  1  0.75569839  0.72260794  0.08944172  1
+  S  S6  1  0.74518525  0.28152836  0.57451780  1
+  S  S7  1  0.24518462  0.71847181  0.42548199  1
+  O  O8  1  0.75155410  0.69212562  0.95266717  1
+  O  O9  1  0.25519670  0.05254837  0.85384332  1
+  O  O10  1  0.25947824  0.46837111  0.81465003  1
+  O  O11  1  0.92503420  0.21596447  0.66689725  1
+  O  O12  1  0.56110687  0.19506385  0.65936963  1
+  O  O13  1  0.25496772  0.84293445  0.57046649  1
+  O  O14  1  0.73088034  0.56881925  0.54746150  1
+  O  O15  1  0.23087860  0.43118126  0.45253891  1
+  O  O16  1  0.75496704  0.15706614  0.42953316  1
+  O  O17  1  0.06110628  0.80493683  0.34063034  1
+  O  O18  1  0.42503375  0.78403410  0.33310233  1
+  O  O19  1  0.75947828  0.53162842  0.18534985  1
+  O  O20  1  0.75519676  0.94745158  0.14615693  1
+  O  O21  1  0.25155426  0.30787365  0.04733285  1

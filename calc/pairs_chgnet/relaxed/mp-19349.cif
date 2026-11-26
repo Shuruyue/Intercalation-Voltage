@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_NaMn(SiO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.43140856
+_cell_length_b   6.51803829
+_cell_length_c   6.51803675
+_cell_angle_alpha   84.30171574
+_cell_angle_beta   78.70043710
+_cell_angle_gamma   78.70040050
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaMn(SiO3)2
+_chemical_formula_sum   'Na2 Mn2 Si4 O12'
+_cell_volume   221.44790492
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.25000014  0.70260798  0.29739192  1
+  Na  Na1  1  0.74999934  0.29739243  0.70260815  1
+  Mn  Mn2  1  0.25000054  0.09569486  0.90430479  1
+  Mn  Mn3  1  0.74999868  0.90430535  0.09569518  1
+  Si  Si4  1  0.25610150  0.20522757  0.38025015  1
+  Si  Si5  1  0.75610148  0.38025065  0.20522691  1
+  Si  Si6  1  0.24389821  0.61974876  0.79477256  1
+  Si  Si7  1  0.74389812  0.79477277  0.61974967  1
+  O  O8  1  0.48279584  0.34708716  0.36219644  1
+  O  O9  1  0.01720462  0.63780348  0.65291237  1
+  O  O10  1  0.51720449  0.65291301  0.63780285  1
+  O  O11  1  0.98279494  0.36219669  0.34708759  1
+  O  O12  1  0.19682982  0.10332575  0.61755335  1
+  O  O13  1  0.30316984  0.38244603  0.89667447  1
+  O  O14  1  0.80316979  0.89667532  0.38244678  1
+  O  O15  1  0.69682999  0.61755362  0.10332465  1
+  O  O16  1  0.84073493  0.19334249  0.04078851  1
+  O  O17  1  0.65926410  0.95921220  0.80665731  1
+  O  O18  1  0.15926463  0.80665705  0.95921177  1
+  O  O19  1  0.34073498  0.04078785  0.19334360  1

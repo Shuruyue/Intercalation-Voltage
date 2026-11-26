@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Na3FeSiCO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.61412764
+_cell_length_b   5.25485939
+_cell_length_c   9.01351825
+_cell_angle_alpha   89.32085731
+_cell_angle_beta   90.00000099
+_cell_angle_gamma   89.99999897
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na3FeSiCO7
+_chemical_formula_sum   'Na6 Fe2 Si2 C2 O14'
+_cell_volume   313.25463347
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.75000000  0.23714334  0.91305089  1
+  Na  Na1  1  0.99114923  0.74212123  0.73316006  1
+  Na  Na2  1  0.50885064  0.74212125  0.73316014  1
+  Na  Na3  1  0.49114920  0.25787874  0.26683993  1
+  Na  Na4  1  0.00885079  0.25787879  0.26683992  1
+  Na  Na5  1  0.25000007  0.76285640  0.08694904  1
+  Fe  Fe6  1  0.25000007  0.21032432  0.64595489  1
+  Fe  Fe7  1  0.74999997  0.78967543  0.35404528  1
+  Si  Si8  1  0.74999987  0.29194065  0.57882606  1
+  Si  Si9  1  0.25000006  0.70805942  0.42117393  1
+  C  C10  1  0.25000000  0.26653523  0.93802965  1
+  C  C11  1  0.75000000  0.73346488  0.06197042  1
+  O  O12  1  0.75000002  0.70697426  0.91966265  1
+  O  O13  1  0.25000001  0.04113675  0.87892330  1
+  O  O14  1  0.25000001  0.46462394  0.84907058  1
+  O  O15  1  0.94840572  0.22489076  0.68283103  1
+  O  O16  1  0.55159409  0.22489079  0.68283112  1
+  O  O17  1  0.74999999  0.60189267  0.54122840  1
+  O  O18  1  0.24999991  0.86103232  0.57842801  1
+  O  O19  1  0.75000020  0.13896745  0.42157189  1
+  O  O20  1  0.25000008  0.39810749  0.45877183  1
+  O  O21  1  0.44840586  0.77510924  0.31716875  1
+  O  O22  1  0.05159420  0.77510932  0.31716875  1
+  O  O23  1  0.75000002  0.53537616  0.15092947  1
+  O  O24  1  0.74999996  0.95886330  0.12107659  1
+  O  O25  1  0.25000002  0.29302584  0.08033738  1

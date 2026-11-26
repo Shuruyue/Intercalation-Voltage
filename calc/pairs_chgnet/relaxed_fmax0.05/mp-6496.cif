@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Ba2Na(CuO2)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.30410000
+_cell_length_b   8.45939845
+_cell_length_c   7.15090865
+_cell_angle_alpha   72.62418939
+_cell_angle_beta   60.19491745
+_cell_angle_gamma   47.18089337
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2Na(CuO2)3
+_chemical_formula_sum   'Ba4 Na2 Cu6 O12'
+_cell_volume   357.54617289
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.25000005  0.24999999  0.25000000  1
+  Ba  Ba1  1  0.75000007  0.75000001  0.74999996  1
+  Ba  Ba2  1  0.76977640  0.23022356  0.76977643  1
+  Ba  Ba3  1  0.23022360  0.76977641  0.23022363  1
+  Na  Na4  1  0.33099045  0.33099049  0.66900953  1
+  Na  Na5  1  0.66900953  0.66900950  0.33099050  1
+  Cu  Cu6  1  0.29647688  0.99539413  0.70352307  1
+  Cu  Cu7  1  0.00460587  0.70352303  0.99539429  1
+  Cu  Cu8  1  0.99539422  0.29647681  0.00460587  1
+  Cu  Cu9  1  0.70352314  0.00460582  0.29647688  1
+  Cu  Cu10  1  0.69357626  0.30642378  0.30642367  1
+  Cu  Cu11  1  0.30642372  0.69357630  0.69357622  1
+  O  O12  1  0.68496084  0.50513470  0.08803946  1
+  O  O13  1  0.72186490  0.08803956  0.50513482  1
+  O  O14  1  0.08803943  0.72186501  0.68496081  1
+  O  O15  1  0.50513472  0.68496084  0.72186488  1
+  O  O16  1  0.31503926  0.49486517  0.91196047  1
+  O  O17  1  0.27813511  0.91196047  0.49486513  1
+  O  O18  1  0.30371014  0.07249321  0.92750695  1
+  O  O19  1  0.49486517  0.31503936  0.27813505  1
+  O  O20  1  0.07249309  0.30371032  0.69628983  1
+  O  O21  1  0.92750681  0.69628970  0.30371025  1
+  O  O22  1  0.69628982  0.92750678  0.07249314  1
+  O  O23  1  0.91196052  0.27813505  0.31503913  1

@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_NaTi(SiO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.65408967
+_cell_length_b   6.65408961
+_cell_length_c   5.32103185
+_cell_angle_alpha   78.00099311
+_cell_angle_beta   78.00099156
+_cell_angle_gamma   83.39009143
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaTi(SiO3)2
+_chemical_formula_sum   'Na2 Ti2 Si4 O12'
+_cell_volume   224.77902044
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.69705799  0.30294198  0.74999999  1
+  Na  Na1  1  0.30294195  0.69705803  0.25000000  1
+  Ti  Ti2  1  0.90809408  0.09190598  0.24999998  1
+  Ti  Ti3  1  0.09190575  0.90809432  0.75000002  1
+  Si  Si4  1  0.80013838  0.61740708  0.23823558  1
+  Si  Si5  1  0.61740714  0.80013824  0.73823548  1
+  Si  Si6  1  0.19986179  0.38259289  0.76176443  1
+  Si  Si7  1  0.38259279  0.19986161  0.26176449  1
+  O  O8  1  0.10624835  0.61790533  0.69642956  1
+  O  O9  1  0.89375190  0.38209475  0.30357036  1
+  O  O10  1  0.03627075  0.20236752  0.85168839  1
+  O  O11  1  0.96372918  0.79763276  0.14831154  1
+  O  O12  1  0.34226705  0.35991937  0.98859098  1
+  O  O13  1  0.65773303  0.64008048  0.01140907  1
+  O  O14  1  0.35991947  0.34226691  0.48859093  1
+  O  O15  1  0.64008064  0.65773297  0.51140909  1
+  O  O16  1  0.38209469  0.89375173  0.80357043  1
+  O  O17  1  0.61790525  0.10624809  0.19642959  1
+  O  O18  1  0.79763253  0.96372914  0.64831167  1
+  O  O19  1  0.20236732  0.03627083  0.35168842  1

@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_MnCSO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.54447427
+_cell_length_b   5.16660503
+_cell_length_c   8.78865373
+_cell_angle_alpha   86.20008365
+_cell_angle_beta   90.00001041
+_cell_angle_gamma   89.99999390
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MnCSO7
+_chemical_formula_sum   'Mn2 C2 S2 O14'
+_cell_volume   296.51492690
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mn  Mn0  1  0.24999996  0.21366568  0.65853939  1
+  Mn  Mn1  1  0.74999983  0.78633049  0.34145678  1
+  C  C2  1  0.24999983  0.30135356  0.91837481  1
+  C  C3  1  0.75000061  0.69864329  0.08162764  1
+  S  S4  1  0.74999951  0.26768412  0.57650788  1
+  S  S5  1  0.24999974  0.73231738  0.42349276  1
+  O  O6  1  0.74999961  0.65262920  0.94558795  1
+  O  O7  1  0.24999976  0.06658967  0.86932288  1
+  O  O8  1  0.24999951  0.48172212  0.80550372  1
+  O  O9  1  0.93015470  0.20323437  0.67154602  1
+  O  O10  1  0.56984449  0.20323539  0.67154524  1
+  O  O11  1  0.24999964  0.87189191  0.56643632  1
+  O  O12  1  0.75000079  0.55349858  0.52986136  1
+  O  O13  1  0.25000123  0.44650166  0.47013886  1
+  O  O14  1  0.74999947  0.12810919  0.43356328  1
+  O  O15  1  0.43015712  0.79676410  0.32845588  1
+  O  O16  1  0.06984288  0.79676482  0.32845599  1
+  O  O17  1  0.75000093  0.51827366  0.19449667  1
+  O  O18  1  0.75000018  0.93341134  0.13067081  1
+  O  O19  1  0.25000016  0.34737962  0.05441564  1

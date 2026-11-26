@@ -1,0 +1,49 @@
+# generated using pymatgen
+data_Cu5(Si2O7)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.71906897
+_cell_length_b   7.64755957
+_cell_length_c   7.72802217
+_cell_angle_alpha   114.42508236
+_cell_angle_beta   88.18493242
+_cell_angle_gamma   109.73434617
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cu5(Si2O7)2
+_chemical_formula_sum   'Cu5 Si4 O14'
+_cell_volume   287.36804998
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu  Cu0  1  0.91523546  0.60625883  0.18409861  1
+  Cu  Cu1  1  0.31392034  0.42394524  0.27978079  1
+  Cu  Cu2  1  0.68607969  0.57605477  0.72021920  1
+  Cu  Cu3  1  0.08476448  0.39374120  0.81590137  1
+  Cu  Cu4  1  0.00000003  0.00000003  0.00000003  1
+  Si  Si5  1  0.48797070  0.23771503  0.85537692  1
+  Si  Si6  1  0.80053760  0.21321883  0.41217375  1
+  Si  Si7  1  0.19946235  0.78678112  0.58782626  1
+  Si  Si8  1  0.51202928  0.76228495  0.14462304  1
+  O  O9  1  0.30882757  0.22442277  0.02618847  1
+  O  O10  1  0.43764597  0.00095240  0.70776138  1
+  O  O11  1  0.59212213  0.63161864  0.24435233  1
+  O  O12  1  0.99682071  0.78645344  0.75031650  1
+  O  O13  1  0.08835592  0.81066292  0.41191866  1
+  O  O14  1  0.91164413  0.18933712  0.58808132  1
+  O  O15  1  0.78453357  0.36386321  0.94718365  1
+  O  O16  1  0.56235404  0.99904760  0.29223864  1
+  O  O17  1  0.28765729  0.59042473  0.52930253  1
+  O  O18  1  0.00317924  0.21354655  0.24968353  1
+  O  O19  1  0.71234272  0.40957524  0.47069742  1
+  O  O20  1  0.40787781  0.36838131  0.75564768  1
+  O  O21  1  0.69117250  0.77557727  0.97381157  1
+  O  O22  1  0.21546647  0.63613680  0.05281636  1

@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_NaCrCSO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.41155266
+_cell_length_b   5.21996194
+_cell_length_c   9.53902145
+_cell_angle_alpha   87.94395248
+_cell_angle_beta   90.00003384
+_cell_angle_gamma   89.99994843
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaCrCSO7
+_chemical_formula_sum   'Na2 Cr2 C2 S2 O14'
+_cell_volume   319.04701914
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.51610279  0.80224063  0.84992650  1
+  Na  Na1  1  0.01610322  0.19775820  0.15007310  1
+  Cr  Cr2  1  0.24197689  0.23049697  0.65108040  1
+  Cr  Cr3  1  0.74197670  0.76950337  0.34892034  1
+  C  C4  1  0.25752774  0.33622523  0.89421878  1
+  C  C5  1  0.75752894  0.66377232  0.10577470  1
+  S  S6  1  0.74386639  0.27096299  0.57118693  1
+  S  S7  1  0.24386682  0.72903678  0.42881477  1
+  O  O8  1  0.76655738  0.60591207  0.98107394  1
+  O  O9  1  0.24512307  0.09743425  0.84950111  1
+  O  O10  1  0.26121475  0.50647134  0.78676816  1
+  O  O11  1  0.92826819  0.21931867  0.66126793  1
+  O  O12  1  0.56065604  0.20115131  0.66149015  1
+  O  O13  1  0.24674530  0.88219869  0.55602735  1
+  O  O14  1  0.73411210  0.54954550  0.53045944  1
+  O  O15  1  0.23411115  0.45045536  0.46953969  1
+  O  O16  1  0.74674181  0.11780050  0.44397207  1
+  O  O17  1  0.06065541  0.79885237  0.33851018  1
+  O  O18  1  0.42826886  0.78067823  0.33873129  1
+  O  O19  1  0.76121683  0.49352854  0.21323243  1
+  O  O20  1  0.74512242  0.90256651  0.15049904  1
+  O  O21  1  0.26655723  0.39408998  0.01893174  1

@@ -1,0 +1,86 @@
+{
+ "what": "closed loop: closed loop on 12 Na candidates chosen before any calculation",
+ "selection_saved_utc": "2026-11-26T02:16:07+00:00",
+ "first_energy_utc": "2026-11-26T02:22:22+00:00",
+ "rule": "first 4 per stratum by predicted voltage; electrode found, both structures, discharged cell <= 50 atoms",
+ "interval_method": "gp_std",
+ "by_stratum_chgnet": {
+  "green_narrow": {
+   "n": 4,
+   "mae_model_V": 0.33590921561019416,
+   "bias_model_V": -0.16426491207151095,
+   "interval_coverage": 1.0,
+   "mean_ref_V": 3.877554178237915
+  },
+  "green_wide": {
+   "n": 4,
+   "mae_model_V": 0.26696784723341094,
+   "bias_model_V": 0.26696784723341094,
+   "interval_coverage": 1.0,
+   "mean_ref_V": 2.9305479526519775
+  },
+  "red": {
+   "n": 4,
+   "mae_model_V": 0.39711908530648565,
+   "bias_model_V": -0.2460731954574833,
+   "interval_coverage": 1.0,
+   "mean_ref_V": 5.020322402318318
+  }
+ },
+ "dft_reference": "v_dft_start_V (single point at the CHGNet structure)",
+ "by_stratum_dft": {
+  "green_narrow": {
+   "n": 3,
+   "mae_model_V": 0.4450483859583973,
+   "bias_model_V": -0.4450483859583973,
+   "interval_coverage": 1.0,
+   "mean_ref_V": 3.9844483524475716
+  },
+  "green_wide": null,
+  "red": {
+   "n": 2,
+   "mae_model_V": 0.6257242850088884,
+   "bias_model_V": -0.6257242850088884,
+   "interval_coverage": 1.0,
+   "mean_ref_V": 5.2405832997089465
+  }
+ },
+ "by_stratum_dft_relaxed_or_single": {
+  "green_narrow": {
+   "n": 3,
+   "mae_model_V": 0.47026874443607475,
+   "bias_model_V": -0.47026874443607475,
+   "interval_coverage": 1.0,
+   "mean_ref_V": 4.009668710925249
+  },
+  "green_wide": null,
+  "red": {
+   "n": 2,
+   "mae_model_V": 0.6284567540547927,
+   "bias_model_V": -0.6284567540547927,
+   "interval_coverage": 1.0,
+   "mean_ref_V": 5.243315768754851
+  }
+ },
+ "chgnet_vs_dft": {
+  "n": 5,
+  "mae_V": 0.27380466904574413,
+  "bias_V": -0.08109345340717518
+ },
+ "case_study_note": "12 candidates: a case study, not a statistical result",
+ "versions": {
+  "python": "3.12.16",
+  "numpy": "2.5.3",
+  "scikit-learn": "1.9.1",
+  "pymatgen": "2026.10.24",
+  "chgnet": "0.4.2",
+  "torch": "2.11.0+cu128",
+  "gpaw": "26.7.0",
+  "chgnet_model": "0.3.0"
+ },
+ "commit": {
+  "head": "b5d487c2fc27ca7c907cf373d24a6357698c7c78",
+  "uncommitted_changes": true
+ },
+ "finished_utc": "2026-11-26T15:05:41+00:00"
+}

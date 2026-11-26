@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_CoO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   2.83796629
+_cell_length_b   2.83796614
+_cell_length_c   13.89842806
+_cell_angle_alpha   90.00002871
+_cell_angle_beta   89.99999381
+_cell_angle_gamma   59.99998861
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CoO2
+_chemical_formula_sum   'Co2 O4'
+_cell_volume   96.94171713
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Co  Co0  1  -0.00000007  0.00000010  -0.00001395  1
+  Co  Co1  1  -0.00000020  0.00000060  0.50001493  1
+  O  O2  1  0.33333350  0.33333303  0.43264127  1
+  O  O3  1  0.33333301  0.33333340  0.93264397  1
+  O  O4  1  0.66666628  0.66666627  0.06735879  1
+  O  O5  1  0.66666734  0.66666639  0.56735492  1

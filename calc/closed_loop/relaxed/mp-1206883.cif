@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_K2CoF6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.82032177
+_cell_length_b   5.82032207
+_cell_length_c   5.85597585
+_cell_angle_alpha   59.79715340
+_cell_angle_beta   59.79715467
+_cell_angle_gamma   60.40569271
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2CoF6
+_chemical_formula_sum   'K2 Co1 F6'
+_cell_volume   140.26376680
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.25000021  0.25000007  0.24999941  1
+  K  K1  1  0.74999991  0.74999987  0.74999967  1
+  Co  Co2  1  0.00000165  -0.00000476  -0.00002253  1
+  F  F3  1  0.77967527  0.22032586  0.22033029  1
+  F  F4  1  0.22033472  0.77966642  0.77967126  1
+  F  F5  1  0.22032510  0.77967604  0.22033173  1
+  F  F6  1  0.77966583  0.22033526  0.77967260  1
+  F  F7  1  0.22117822  0.22118015  0.77882922  1
+  F  F8  1  0.77881909  0.77882108  0.22118833  1

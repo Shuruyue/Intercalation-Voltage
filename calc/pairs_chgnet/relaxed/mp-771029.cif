@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Li3FeBAsO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.59244899
+_cell_length_b   5.17532738
+_cell_length_c   8.45308619
+_cell_angle_alpha   84.50896653
+_cell_angle_beta   90.00007468
+_cell_angle_gamma   89.99994897
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li3FeBAsO7
+_chemical_formula_sum   'Li6 Fe2 B2 As2 O14'
+_cell_volume   287.07965753
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.74999853  0.22854923  0.91005829  1
+  Li  Li1  1  0.00022776  0.73667761  0.75990377  1
+  Li  Li2  1  0.49976419  0.73667654  0.75990969  1
+  Li  Li3  1  0.50022785  0.26332456  0.24009629  1
+  Li  Li4  1  0.99976326  0.26332123  0.24008908  1
+  Li  Li5  1  0.24999870  0.77145048  0.08994091  1
+  Fe  Fe6  1  0.25000060  0.21459647  0.69214210  1
+  Fe  Fe7  1  0.75000066  0.78539945  0.30785798  1
+  B  B8  1  0.24999897  0.31132761  0.96990532  1
+  B  B9  1  0.75000105  0.68867603  0.03010214  1
+  As  As10  1  0.75000120  0.26740944  0.57874520  1
+  As  As11  1  0.25000124  0.73259230  0.42125312  1
+  O  O12  1  0.74999814  0.61805547  0.87964060  1
+  O  O13  1  0.25000314  0.05901356  0.92603267  1
+  O  O14  1  0.24999657  0.49895030  0.83608643  1
+  O  O15  1  0.94568193  0.16421687  0.70435632  1
+  O  O16  1  0.55432023  0.16422594  0.70435788  1
+  O  O17  1  0.75000706  0.59925862  0.53328251  1
+  O  O18  1  0.25000416  0.86395544  0.59876771  1
+  O  O19  1  0.74999721  0.13604515  0.40123265  1
+  O  O20  1  0.25000332  0.40074331  0.46672078  1
+  O  O21  1  0.44568063  0.83577710  0.29564251  1
+  O  O22  1  0.05432082  0.83577945  0.29564428  1
+  O  O23  1  0.75000077  0.50105765  0.16391266  1
+  O  O24  1  0.75000408  0.94097582  0.07396565  1
+  O  O25  1  0.24999772  0.38194472  0.12035334  1

@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_K2MoCl6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.07773903
+_cell_length_b   7.07773877
+_cell_length_c   7.07773870
+_cell_angle_alpha   60.00000219
+_cell_angle_beta   60.00000057
+_cell_angle_gamma   59.99999382
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2MoCl6
+_chemical_formula_sum   'K2 Mo1 Cl6'
+_cell_volume   250.70822988
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.74999996  0.75000009  0.74999997  1
+  K  K1  1  0.25000001  0.24999995  0.25000000  1
+  Mo  Mo2  1  0.00000002  0.00000002  0.00000004  1
+  Cl  Cl3  1  0.23942476  0.76057528  0.76057529  1
+  Cl  Cl4  1  0.23942479  0.76057520  0.23942475  1
+  Cl  Cl5  1  0.76057518  0.23942482  0.76057521  1
+  Cl  Cl6  1  0.76057527  0.23942470  0.23942473  1
+  Cl  Cl7  1  0.76057531  0.76057529  0.23942470  1
+  Cl  Cl8  1  0.23942470  0.23942466  0.76057533  1

@@ -1,0 +1,29 @@
+# generated using pymatgen
+data_CrS2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.07388947
+_cell_length_b   3.07404557
+_cell_length_c   6.35302854
+_cell_angle_alpha   90.00334139
+_cell_angle_beta   90.00031035
+_cell_angle_gamma   119.99858043
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CrS2
+_chemical_formula_sum   'Cr1 S2'
+_cell_volume   51.98956667
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cr  Cr0  1  0.00035557  0.00075697  -0.00000769  1
+  S  S1  1  0.33314105  0.66626220  0.23188421  1
+  S  S2  1  0.66650335  0.33298081  0.76812248  1

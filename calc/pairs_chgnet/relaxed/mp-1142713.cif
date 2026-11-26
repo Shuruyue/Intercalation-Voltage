@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Mn(SiO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.41119344
+_cell_length_b   6.41119445
+_cell_length_c   5.34404355
+_cell_angle_alpha   75.07528425
+_cell_angle_beta   75.07528421
+_cell_angle_gamma   83.83668460
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mn(SiO3)2
+_chemical_formula_sum   'Mn2 Si4 O12'
+_cell_volume   204.88992692
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mn  Mn0  1  0.90586707  0.09413322  0.74999966  1
+  Mn  Mn1  1  0.09413276  0.90586661  0.25000006  1
+  Si  Si2  1  0.78915683  0.61052594  0.74465537  1
+  Si  Si3  1  0.38947382  0.21084345  0.75534516  1
+  Si  Si4  1  0.61052631  0.78915621  0.24465553  1
+  Si  Si5  1  0.21084302  0.38947376  0.25534507  1
+  O  O6  1  0.63952725  0.64771222  0.53331002  1
+  O  O7  1  0.35228757  0.36047313  0.96669132  1
+  O  O8  1  0.36047079  0.35228783  0.46669237  1
+  O  O9  1  0.64771308  0.63952604  0.03330997  1
+  O  O10  1  0.91335111  0.37441356  0.78212399  1
+  O  O11  1  0.62558754  0.08665206  0.71787127  1
+  O  O12  1  0.08665026  0.62558672  0.21787316  1
+  O  O13  1  0.37441306  0.91334896  0.28212718  1
+  O  O14  1  0.81071864  0.96623447  0.13435545  1
+  O  O15  1  0.03376520  0.18928098  0.36564424  1
+  O  O16  1  0.96623478  0.81071980  0.63435461  1
+  O  O17  1  0.18928086  0.03376504  0.86564558  1
