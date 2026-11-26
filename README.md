@@ -12,7 +12,7 @@
 
 ## Electrode Voltage from Physics and from Data
 
-The voltage of an insertion electrode is set by how strongly the solid holds the working ion: averaged over a reaction step, it is a difference of total energies, which density-functional theory (DFT) computes and which a model can learn from a database of such calculations. This project does both for the same quantity and asks where each can be trusted. It computes the voltage of LiCoO<sub>2</sub> with DFT (GPAW) and with the machine-learned potential CHGNet, uses CHGNet molecular dynamics for lithium diffusion in α-Li<sub>3</sub>N, and trains gradient boosting on the lithium electrodes of the Materials Project, then tests it on lithium host systems it has not seen and on sodium, a working ion it has never seen. Finally it asks what this is worth for finding a material: how well a ranking by the model picks out high-voltage electrodes, and how the model fares on a transition metal it has never seen.
+The voltage of an insertion electrode is set by how strongly the solid holds the working ion: averaged over a reaction step, it is a difference of total energies, which density-functional theory (DFT) computes and which a model can learn from a database of such calculations. This project does both for the same quantity and asks where each can be trusted. It computes the voltage of LiCoO<sub>2</sub> with DFT (GPAW) and with the machine-learned potential CHGNet, uses CHGNet molecular dynamics for lithium diffusion in α-Li<sub>3</sub>N, and trains gradient boosting on the lithium electrodes of the Materials Project, then tests it on lithium host systems it has not seen and on sodium, a working ion it has never seen. Then it asks what this is worth for finding a material: how well a ranking by the model picks out high-voltage electrodes, and how the model fares on a transition metal it has never seen. A second part tests how far these answers carry: error ranges for the headline numbers, four more models and four kinds of prediction interval, CHGNet on the lithium–sodium pairs, a comparison with measured voltages, a closed loop on sodium candidates chosen in advance, and how much sodium data the model needs.
 
 Every number below is computed by `intercalation_voltage/summary.py` from `results/*.json` and the outputs in `calc/`, and `scripts/validate.py` checks that this README still quotes what the results give. Voltages are average voltages against the metal of the working ion over a whole reaction step.
 
@@ -25,6 +25,7 @@ Every number below is computed by `intercalation_voltage/summary.py` from `resul
 - **Data** — the Materials Project insertion-electrode snapshot of 2019-12-03, cleaned to 3,430 reaction steps of 10 working ions; 266 Magpie composition features per reaction.
 - **Machine learning** — gradient boosting tested on held-out host systems against a random split, from lithium to sodium, from all other ions to sodium, on 127 matched hosts, with a learning curve that has a training-set-size control, with one transition metal held out at a time, and as the first filter of a screen for high-voltage electrodes.
 - **Warning light** — the distance of a reaction to its nearest training reactions, with a threshold set on unseen lithium hosts; the model, the features and the light run unchanged in the browser.
+- **How far it carries** — bootstrap intervals; ridge, random forest, Gaussian process and a neural network against the boosted trees, with four 90 % intervals; CHGNet on 127 matched lithium–sodium hosts and a control with sodium training data; 21 electrodes with measured voltages; a closed loop of 12 sodium candidates computed with CHGNet and GPAW; the error against the amount of sodium data. Six notebooks recompute the main steps (`notebooks/`).
 - **Validation** — automated checks (see [VALIDATION.md](VALIDATION.md)), unit tests, and the page's JavaScript checked against Python case by case, run in CI on every push.
 
 ## Quick Start
@@ -79,8 +80,17 @@ Run from the repository root. Times are for one desktop (Intel Core i5-13400, NV
 | Diffusion coefficients and Arrhenius fit | `python scripts/analyze_md.py` | ~1 min |
 | Cost of one energy evaluation | `python calc/timing/timing.py dft` (Linux), `python calc/timing/timing.py chgnet` | ~14 min |
 | Figures, validation table | `python scripts/make_figures.py`, `python scripts/validate.py --markdown` | seconds |
+| Headline numbers recomputed before new work | `python scripts/check_baseline.py` | ~3 min |
+| Error ranges of the headline numbers | `python scripts/run_uncertainty.py` | seconds |
+| Five models, four prediction intervals | `python scripts/run_model_comparison.py` | ~15 min, 16 threads (resumable) |
+| Sodium-fraction curve and the sodium-data control | `python scripts/run_na_fraction.py` | ~7 min, 6 cores |
+| Materials Project structures (needs `MP_API_KEY`) | `uv run --no-project --with mp-api --with pandas python calc/<step>/fetch_structures.py` for `pairs_chgnet`, `benchmark`, `closed_loop`; `calc/benchmark/fetch_supplement.py` | minutes |
+| CHGNet on the matched pairs | `python calc/pairs_chgnet/pairs_chgnet.py trial`, then `relax`, then `table` (each also with `--fmax 0.05`) | ~80 min on the GPU |
+| Experimental benchmark | `python calc/benchmark/benchmark.py relax [--fmax 0.05]`, then `table` | ~5 min on the GPU |
+| Closed loop | `python calc/closed_loop/closed_loop.py pool`, `select`, `relax [--fmax 0.05]`, `table`; GPAW (Linux or WSL): `bash calc/closed_loop/run_dft.sh [-m single] <keys>` | ~5 min on the GPU; GPAW minutes per single point, hours per relaxation |
+| Notebooks, with their output | `python scripts/build_notebooks.py --execute` | ~5 min |
 
-The MD trajectories (9 MB each) are not in the repository; `calc/md/runs/*/analysis.json` holds what `scripts/analyze_md.py` takes from them.
+The MD trajectories (9 MB each) are not in the repository; `calc/md/runs/*/analysis.json` holds what `scripts/analyze_md.py` takes from them. The CHGNet and GPAW energies of the extensions are stored (`calc/*/energies*.json`, `calc/closed_loop/dft/`), so their tables can be rebuilt without a GPU; CI rebuilds them and `scripts/check_results.py` compares them with the committed ones. CHGNet on a GPU is not reproducible to the last bit: a rerun of the pair relaxations matches the stored pair shifts to within a millivolt for nearly every host, but a relaxation can end in another local minimum.
 
 ## Project Structure
 
@@ -96,6 +106,12 @@ Intercalation-Voltage/
 │   ├── structures.py      # starting structures (pymatgen)
 │   ├── voltage.py         # voltage from total energies; DFT and CHGNet results
 │   ├── diffusion.py       # MSD, D and Arrhenius fits from MD trajectories
+│   ├── uncertainty.py     # bootstrap intervals and per-fold errors of the headline numbers
+│   ├── model_comparison.py  # five models, three tests, four 90 % intervals
+│   ├── na_fraction.py     # error against the amount of sodium data; the sodium-data control
+│   ├── chgnet_relax.py    # CHGNet relaxations and voltages shared by calc/pairs_chgnet, benchmark, closed_loop
+│   ├── mp_electrodes.py   # Materials Project lookups of the fetch scripts
+│   ├── provenance.py      # versions, commit and date written into every extension result
 │   ├── summary.py         # every number quoted in this README (compute)
 │   ├── validation.py      # checks behind VALIDATION.md (run_all)
 │   └── plotting.py        # figures (14 cm wide, 300 dpi)
@@ -103,8 +119,12 @@ Intercalation-Voltage/
 │   ├── dft/               # GPAW script; output/ (this work) and first_run/ (an earlier run, see Validation)
 │   ├── chgnet/            # CHGNet voltages
 │   ├── md/                # CHGNet molecular dynamics; runs/<T>K_<run>/ with run.json and analysis.json
-│   └── timing/            # cost of one energy evaluation
-├── data/                  # the snapshot and the cleaned table
+│   ├── timing/            # cost of one energy evaluation
+│   ├── pairs_chgnet/      # CHGNet on the matched Li/Na hosts: structures, energies, relaxed cells
+│   ├── benchmark/         # structures and CHGNet energies for the measured voltages
+│   └── closed_loop/       # Na candidates: pool, selection, CHGNet and GPAW energies
+├── data/                  # the snapshot, the cleaned table, the list of measured voltages
+├── notebooks/             # six notebooks that recompute the main steps (Colab or local)
 ├── scripts/               # command-line entry points (see Reproducing the results)
 ├── tests/                 # pytest, and the Node test of the page
 ├── results/               # output of the scripts
@@ -148,6 +168,10 @@ A random split puts reactions of the same host system on both sides; the group s
 
 A stricter split holds out every reaction that contains one transition metal, so the test reactions bring an element the model has never seen. A screen ranks the candidates by their predicted voltage and keeps the best: its precision is the share of the kept candidates that reach the target voltage, its recall the share of all candidates reaching it that are kept, and its enrichment the precision divided by the share in the whole pool.
 
+### Error ranges and prediction intervals
+
+An error range here is a bootstrap interval: the test reactions are drawn again with replacement 2,000 times and the 2.5th and 97.5th percentiles of the recomputed mean are reported (Efron 1979); for the group split whole host systems are drawn, because reactions on one host are not independent. A 90 % prediction interval should contain the true value for 90 % of new reactions; its coverage is the share that it does. Split conformal prediction takes the interval half-width from held-out residuals, the $\lceil 0.9(n+1) \rceil$-th smallest of $n$ (Lei et al. 2018); the other intervals come from the spread of the random forest's trees, from boosted trees fitted to the 5th and 95th percentiles, and from the predictive standard deviation of a Gaussian process.
+
 ### Diffusion from molecular dynamics
 
 The mean-squared displacement of the lithium atoms, averaged over atoms and time origins, grows linearly in the diffusive regime:
@@ -175,6 +199,10 @@ Positions are unwrapped across the periodic boundaries; D is the slope of a stra
 | Cleaning | 0 < V ≤ 6 V; both end members at most 0.2 eV/atom above the convex hull; polymorphs with the same compositions merged by their median voltage | this study |
 | Model | scikit-learn GradientBoostingRegressor: 400 trees, depth 4, learning rate 0.05, subsample 0.8, squared error, seed 0 | [6, 7] |
 | Warning light | k = 5, 238 standardized features (28 are constant over the lithium data), threshold 11.8 | this study |
+| Other models | ridge (13 penalties, standardized), random forest (500 trees, leaf 2), Gaussian process (constant × RBF + white noise), neural network (128-64, early stopping); same features and folds, seed 0 | [7] |
+| CHGNet relaxations of the extensions | cell and atoms (FIRE, Fréchet cell filter) to 0.02 eV/Å, at most 1,000 steps; all repeated at 0.05 eV/Å; Materials Project structures | [14] |
+| GPAW for the closed loop | PBE+U with the Materials Project U values (only with O or F), 520 eV with GPAW's Pulay-stress correction, k points 3.5 per Å⁻¹ (metal 4.74), spin-polarized from ferromagnetic moments; cell and atoms to 0.05 eV/Å, or one SCF at the CHGNet structure | [2, 8] |
+| Bootstrap | 2,000 resamples, seed 0, percentiles 2.5 and 97.5 | [22] |
 
 ## Key Results
 
@@ -187,17 +215,17 @@ Positions are unwrapped across the periodic boundaries; D is the slope of a stra
 | PBE+U with O3 instead of O1 CoO<sub>2</sub> | 3.823 |
 | PBE / PBE+U at 650 eV with denser k meshes | 3.367 / 3.866 |
 | GGA, GGA+U, HSE06 (Seo et al. 2015) | 3.38, 3.85, 4.51 |
-| CHGNet, fixed experimental lattices | 3.50 |
-| CHGNet, free cells | 3.45 |
+| CHGNet, fixed experimental lattices (O1 CoO<sub>2</sub>, as the DFT; O3) | 3.52; 3.50 |
+| CHGNet, free cells (O1 CoO<sub>2</sub>, then the lower stacking) | 3.45 |
 | Experiment | about 4.1 |
 
 **The functional matters far more than the numerics.** Raising the cutoff to 650 eV and refining the k meshes changes the voltage by at most 14 mV, whereas adding U moves it by half a volt, and PBE+U still falls short of experiment. Both of our values agree with the published ones within 0.03 V. The relaxed structure has its O planes 1.04 Å from the Co plane and 1.30 Å from the Li plane (experiment: 1.02 and 1.32 Å).
 
 ![LiCoO2 average voltage by method](docs/figures/licoo2_voltage.png)
 
-*Average voltage of Li<sub>x</sub>CoO<sub>2</sub> over 0 ≤ x ≤ 1 by method: literature (grey; Seo et al. 2015), our GPAW calculations (orange) and CHGNet (green). Dashed: experiment.*
+*Average voltage of Li<sub>x</sub>CoO<sub>2</sub> over 0 ≤ x ≤ 1 by method: literature (grey; Seo et al. 2015), our GPAW calculations (orange) and CHGNet with O1 CoO<sub>2</sub> as in the DFT (green). Dashed: experiment.*
 
-**A machine-learned potential inherits more than the energies of its training data.** Trained on PBE(+U) without van der Waals binding, CHGNet lets layered CoO<sub>2</sub> swell along c when its cell is free (O1: 64 % in volume), which moves the lithium voltage from 3.50 V with fixed lattices to 3.45 V. NaCoO<sub>2</sub> has two minima in CHGNet: from the experimental structure it relaxes to Co–O = 1.97 Å, while a start with Na and Co exchanged ends at Co–O = 2.04 Å, 78 meV per formula unit lower, and moves the sodium voltage from 2.71 V to 2.79 V (2.74 V with fixed lattices). The experimental low-spin Co<sup>3+</sup> structure has the short bonds.
+**A machine-learned potential inherits more than the energies of its training data.** Trained on PBE(+U) without van der Waals binding, CHGNet lets layered CoO<sub>2</sub> swell along c when its cell is free (O1: 64 % in volume), which lowers the lithium voltage with O1 CoO<sub>2</sub> by 72 mV, from 3.52 V at the fixed lattices of the DFT to 3.45 V; the swollen O1 also becomes CHGNet's lower stacking, while with fixed lattices O3 is (3.50 V). NaCoO<sub>2</sub> has two minima in CHGNet: from the experimental structure it relaxes to Co–O = 1.97 Å, while a start with Na and Co exchanged ends at Co–O = 2.04 Å, 78 meV per formula unit lower, and moves the sodium voltage from 2.71 V to 2.79 V (2.76 V with fixed lattices). The experimental low-spin Co<sup>3+</sup> structure has the short bonds.
 
 ### Learning the voltage from the database
 
@@ -238,6 +266,71 @@ A search for a new electrode is a funnel: many candidate compositions, a fast fi
 
 **A host system the model has not seen is not yet a chemistry it has not seen.** The group split holds out a chemical system such as Co–O, while related systems such as Co–Ni–O stay in training. Holding out every reaction that contains one transition metal, for each of the 11 metals that appear in at least 30 lithium reactions in turn, raises the error on those reactions from 0.39 V to 0.47 V (2,753 reaction–metal pairs; a reaction with two of the metals counts once for each). The largest errors are for Ti 0.61 V, Nb 0.58 V, Mo 0.56 V.
 
+### How sure the headline numbers are
+
+Drawn again 2,000 times, the lithium error on unseen hosts is 0.44 V (0.41–0.47; whole host systems drawn, 489 of them; standard deviation over the five folds 0.023 V), 0.40 V with the random split (0.38–0.42; folds 0.027 V) and 0.58 V on sodium (0.53–0.63; 0.52–0.64 with sodium hosts drawn). For the 127 matched hosts the shift is −0.21 V in the database (−0.27 to −0.15) and −0.53 V with the model's sodium predictions (−0.62 to −0.44); drawn by host, the intervals widen to −0.28 to −0.14 and −0.65 to −0.41 V. The model's overshoot, −0.32 V (−0.41 to −0.23), is not sampling noise.
+
+### Not the trees
+
+| Model | Li, unseen hosts | Na, trained on Li | mean error on Na | Na − Li shift, matched hosts |
+|---|---|---|---|---|
+| Ridge regression | 0.57 | 2.95 | −2.88 | −3.32 |
+| Random forest | 0.47 | 0.58 | −0.16 | −0.52 |
+| Gradient boosting (the page's model) | 0.44 | 0.58 | −0.16 | −0.53 |
+| Gaussian process | 0.48 | 0.92 | −0.02 | −0.43 |
+| Neural network | 0.51 | 1.01 | +0.68 | +0.40 |
+
+*Mean absolute errors (V) of five models on the same 266 features and folds; the database shift is −0.21 V.*
+
+Every model does worse on sodium than on unseen lithium hosts, so the drop is not a property of trees; the forest and the boosted trees are best on both. The linear model extrapolates worst, and the Gaussian process falls back to its mean far from the data, which keeps its mean error small and its absolute error large. Of four 90 % prediction intervals on unseen lithium hosts, the forest's spread covers 0.89, split conformal 0.91, the Gaussian process 0.90 and quantile boosting 0.82. On sodium the conformal interval falls to 0.83 and quantile boosting to 0.75; the forest's spread keeps 0.90 at a mean width of 2.3 V, and the Gaussian process covers 1.00 only by widening to 6.5 V, which says no more than that it does not know.
+
+### Structure, or sodium data?
+
+CHGNet sees the structure. On the 121 of the 127 matched hosts whose four Materials Project structures all relaxed, its sodium-minus-lithium shift averages −0.24 V, against −0.22 V in the database and −0.52 V with the composition model: CHGNet minus database −0.02 V (−0.07 to +0.02), model minus database −0.30 V (−0.40 to −0.21). Host by host its shift is off by 0.15 V on average (the model's by 0.47 V), with a rank correlation of 0.71 (0.87 on the 64 hosts whose structures all come from the electrode records of the labels); its voltages themselves are off by 0.19 V for lithium and 0.18 V for sodium. Relaxed to 0.05 eV/Å instead (127 hosts), CHGNet gives −0.23 V.
+
+**The model lacks sodium data more than it lacks structure.** CHGNet was trained on the relaxations of the Materials Project, sodium compounds and most of these structures included, so its agreement shows that a model which has seen sodium can express the shift; it cannot say whether the structure or the sodium makes the difference. The control is the composition model with sodium in its training data: trained on lithium and the sodium reactions of the other sodium hosts (5 folds by host) and scored on the hosts it was not trained on, it puts the shift at −0.31 V instead of −0.53 V (−0.31 V on the 121 hosts above), and its sodium error falls from 0.58 V to 0.42 V. That removes 71 % of the overshoot of 0.32 V. What remains, −0.09 V (−0.16 to −0.03), is what composition and sodium data leave and CHGNet does not show.
+
+### Against measured voltages
+
+21 electrodes with measured average voltages (13 lithium, 8 sodium; `data/benchmark_list.csv` with sources) are compared with DFT, CHGNet and the model. Each end member is the Materials Project entry of the listed space group with the lowest energy above the hull; when none exists, nothing is substituted. On the 12 rows where all three have a value:
+
+| Method | MAE against experiment (V) | mean error (V) |
+|---|---|---|
+| Materials Project GGA/GGA+U energies of the same structures | 0.22 | −0.15 |
+| CHGNet | 0.30 | −0.25 |
+| The model | 0.36 | −0.18 |
+
+The labels the model learns are those of the 2019 snapshot, not today's Materials Project: for the same reaction (quality ok) the two differ by up to 0.35 V (LiFePO<sub>4</sub>: 3.25 V in the snapshot, 3.50 V now). Where the snapshot holds the listed reaction (7 rows), the labels miss experiment by 0.27 V on average (mean error −0.26 V), today's energies by 0.23 V, CHGNet by 0.27 V and the model by 0.27 V. **Against experiment the model cannot be better than its labels, and here it is not worse.** The model's 0.44 V is an error against the labels, so their own error against experiment is not part of it but comes on top. These rows test no unseen material: 6 of the lithium rows are in the training data as the same reaction. The Materials Project electrode records match the listed structure pair in only 4 rows (0.10 V). Over all 16 rows of quality ok the model misses by 0.50 V, but 4 of them have no DFT or CHGNet value to compare with.
+
+Two lithium–sodium pairs have measured voltages on one framework. For FePO<sub>4</sub> the measured sodium-minus-lithium shift is −0.55 V (database energies −0.50, CHGNet −0.35, model −0.36 V), for V<sub>2</sub>(PO<sub>4</sub>)<sub>3</sub> −0.40 V (CHGNet −0.43, model −0.68 V). The second needs structures matched by framework instead of space group: the Materials Project has no rhombohedral NASICON entry for three of the four end members, and its one NaV<sub>2</sub>(PO<sub>4</sub>)<sub>3</sub> has another framework, so that charged state was made from Na<sub>3</sub>V<sub>2</sub>(PO<sub>4</sub>)<sub>3</sub> by removing the sodium of the eightfold M2 sites (`calc/benchmark/fetch_supplement.py`). Both rows stay out of every average; CHGNet puts them at 3.33 and 2.90 V against 3.8 and 3.4 V measured.
+
+### A closed loop on sodium candidates
+
+Each lithium reaction of the snapshot written with sodium gives 1,915 candidates that the sodium data do not hold, 90 of them green. Twelve were chosen by rule before any energy was computed (the selection file is time-stamped before the first CHGNet energy): in each of three strata, green with a narrow interval, green with a wide one, and red, the four with the highest predicted voltage among those with Materials Project structures. CHGNet computed all twelve, GPAW (PBE+U) the 5 smallest, up to 29 atoms, as single points at the CHGNet structures.
+
+| Stratum | model against CHGNet, MAE (V) | model against DFT, MAE (V) |
+|---|---|---|
+| Green, narrow interval | 0.34 | 0.45 (3 candidates) |
+| Green, wide interval | 0.27 | – |
+| Red | 0.40 | 0.63 (2 candidates) |
+
+The model predicted all five DFT cases too low (mean errors −0.45 and −0.63 V). The red ones err more, but with two to four per stratum the difference is within chance (one-sided permutation p = 0.30 against DFT, 0.30 against CHGNet): **a case study, not evidence that the light ranks the errors.** Each stratum takes the candidates ranked highest, from 1,825 red but 30 green-narrow ones, and the Gaussian-process interval, which covers every reference, is ±3.6 V wide for the red ones. CHGNet against DFT on the same five: 0.27 V (mean −0.08 V).
+
+### How much sodium data
+
+| Share of the other sodium hosts added | at random (5 seeds) | farthest from the lithium data first |
+|---|---|---|
+| none | 0.58 | 0.58 |
+| 5 % | 0.56 (12 reactions) | 0.59 (6) |
+| 10 % | 0.54 (26) | 0.61 (12) |
+| 25 % | 0.50 (67) | 0.58 (36) |
+| 50 % | 0.46 (127) | 0.51 (109) |
+| all | 0.42 (262) | |
+
+*Mean absolute error (V) on sodium hosts left out (5 folds by host), with lithium and the added sodium hosts in training; in brackets the sodium reactions added, per fold.*
+
+Sodium hosts added at random help from the first 5 %. The hosts farthest from the lithium data, added first, make the error worse at first and stay behind random at equal numbers of reactions: on a random set of sodium hosts, **the most unusual chemistry is not the most useful to add first.** The matched-host shift follows: −0.31 V with half the hosts at random, −0.31 V with all.
+
 ### Lithium diffusion in α-Li<sub>3</sub>N
 
 ![Mean-squared displacement and Arrhenius plot](docs/figures/li3n_diffusion.png)
@@ -266,6 +359,7 @@ On one thread of the same desktop, one GPAW energy of LiCoO<sub>2</sub> takes 18
 | CHGNet | 1 (+ 2 observations) | LiCoO<sub>2</sub> reaches the same structure from either start; free against fixed cells and the two NaCoO<sub>2</sub> minima reported |
 | MD | 3 (+ 1 observations) | thermostat holds every run within 5 K; the re-analysis reproduces the first set's D values; D rises with T |
 | ML | 8 | group split beats the mean; random split is the optimistic one; 5 % of unseen Li hosts are red by construction; one Li partner per matched Na reaction; the Na–Li shift has the sign stated; the ranked screen beats the pool; a metal left out is no easier than a host left out; the page's check cases recomputed |
+| Extensions | 13 (+ 2 observations) | the error ranges reproduce the stored numbers and contain them; the comparison's boosted trees are the page's model; conformal coverage near 90 %; the CHGNet trial and metals agree with the first CHGNet run; at least 110 pairs complete; the benchmark averages follow from its quality-ok rows and the supplement stays out; the closed-loop selection precedes every energy; the sodium-fraction curve starts at the Li-only model; red against green and the sodium-data control reported |
 | README | 1 | every number of `summary.compute` appears verbatim in this README |
 
 Unit tests (`pytest`) check the pieces separately: the starting structures (Co–O and Li–O bond lengths of LiCoO<sub>2</sub>), the voltage formula, the ion terms and host keys of the features against hand-computed values and the stored feature matrix, the MSD analysis on trajectories with known answers, the screening statistics on rankings with known answers, and the page's data and inlined scripts against the results and their sources. A Node test runs the script of the published page on 313 reactions and compares voltages and distances with Python.
@@ -278,6 +372,9 @@ Unit tests (`pytest`) check the pieces separately: the starting structures (Co�
 - The DFT lattices are experimental and fixed; only the atomic positions are relaxed. The O3 CoO<sub>2</sub> is the LiCoO<sub>2</sub> lattice with lithium removed, so its 0.06 eV advantage over O1 mixes stacking with lattice strain.
 - The MD cell has 106 atoms and two vacancies, and each run lasts 25 ps; the Berendsen thermostat does not sample the canonical ensemble exactly. D at 300 K, 7.2 × 10⁻⁷ cm² s⁻¹ from the Arrhenius fit, is an extrapolation over 200 K.
 - Timings are wall-clock times on one desktop with one thread each; they compare the methods with each other, not with optimized production codes.
+- CHGNet was trained on the Materials Project relaxations, which contain most of the structures of the pairs and the benchmark; its numbers there are not those of unseen materials. Its relaxations stop at 0.02 eV/Å because the CHGNet voltage of LiCoO<sub>2</sub> above was computed so; that value contains the swelling of O1 CoO<sub>2</sub>, so matching it is a check of reproduction, not of accuracy. Every relaxation was repeated at 0.05 eV/Å.
+- The measured voltages are literature averages compiled from the cited papers; the benchmark's labels are the 2019 snapshot's and its DFT column today's Materials Project energies, which differ.
+- The closed loop allowed discharged cells of up to 50 atoms instead of the 20 first planned, because too few green candidates have smaller Materials Project cells; the rule was set before any energy. Its DFT comparison uses single points at the CHGNet structures: two candidates had only those, and one relaxation (NaFePHO<sub>5</sub>) raised the energy, which marks its relaxed value as unreliable.
 
 ## References
 
@@ -302,7 +399,9 @@ Unit tests (`pytest`) check the pieces separately: the starting structures (Co�
 19. L. Wang, T. Maxisch, G. Ceder, *Phys. Rev. B* **73**, 195107 (2006). [doi:10.1103/PhysRevB.73.195107](https://doi.org/10.1103/PhysRevB.73.195107) — U fitted to oxidation energies.
 20. Y. Takahashi, Y. Gotoh, J. Akimoto, *J. Solid State Chem.* **172**, 22 (2003). [doi:10.1016/S0022-4596(02)00042-7](https://doi.org/10.1016/S0022-4596(02)00042-7) — NaCoO<sub>2</sub> structure (starting lattice of the CHGNet runs).
 21. B. Deng et al., *npj Comput. Mater.* **11**, 9 (2025). [doi:10.1038/s41524-024-01500-6](https://doi.org/10.1038/s41524-024-01500-6) — systematic softening of universal machine-learned potentials.
+22. B. Efron, *Ann. Stat.* **7**, 1 (1979). [doi:10.1214/aos/1176344552](https://doi.org/10.1214/aos/1176344552) — the bootstrap.
+23. J. Lei, M. G'Sell, A. Rinaldo, R. J. Tibshirani, L. Wasserman, *J. Am. Stat. Assoc.* **113**, 1094 (2018). [doi:10.1080/01621459.2017.1307116](https://doi.org/10.1080/01621459.2017.1307116) — split conformal prediction.
 
 ## License
 
-MIT License. The Materials Project data are distributed under CC BY 4.0.
+MIT License. The Materials Project data, including the structures under `calc/*/structures/`, are distributed under CC BY 4.0.

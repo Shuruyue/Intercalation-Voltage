@@ -12,10 +12,12 @@ Settings: CHGNet 0.4.2 with its default weights (0.3.0), StructOptimizer (FIRE w
 relaxed together, at most 1000 steps, on the GPU when there is one. Li and Na metal: bcc, relaxed the same way. A
 structure counts as converged when the optimizer stopped before the step limit.
 
-fmax: the main run uses 0.02 eV/A, the setting of calc/chgnet/chgnet_voltage.json (3.45 V for LiCoO2). The work
-order asked for 0.05, but at 0.05 the O1 CoO2 of the trial stops at +7 % volume instead of swelling +64 % along c
-(CHGNet has no van der Waals binding, so that direction is almost flat), and LiCoO2 comes out at 3.50 V, outside the
-3.45 +- 0.01 V check. Both are run; fmax 0.05 writes to files with the suffix _fmax0.05.
+fmax: the main run uses 0.02 eV/A, the setting of calc/chgnet/chgnet_voltage.json (3.45 V for LiCoO2). The plan
+was 0.05, but at 0.05 the O1 CoO2 of the trial stops at +7 % volume instead of swelling +64 % along c (CHGNet has no
+van der Waals binding, so that direction is almost flat), and LiCoO2 comes out at 3.50 V, outside the 3.45 +- 0.01 V
+check against the main result. The 3.45 V itself contains that swelling, so passing the check means reproducing the
+main result, not a better voltage. Both are run; fmax 0.05 writes to files with the suffix _fmax0.05, and the Na - Li
+shifts of the two agree within 0.02 V.
 
 Each side of a pair uses its own charged structure, the one that came with its electrode (so the voltage is the one
 the DFT label describes). When both sides name the same material the charged state is relaxed once. When the
@@ -35,12 +37,14 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 sys.path.insert(0, str(ROOT))
 
+import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 from pymatgen.core import Composition, Structure  # noqa: E402
 
 from intercalation_voltage import chgnet_relax as cr  # noqa: E402
 from intercalation_voltage import provenance  # noqa: E402
 from intercalation_voltage import structures as S  # noqa: E402
+from intercalation_voltage import uncertainty as un  # noqa: E402
 
 MANIFEST = HERE / "manifest.json"
 STRUCT_DIR = HERE / "structures"
@@ -255,6 +259,10 @@ def cmd_table():
     done = T[T.converged & T.gap_chgnet_V.notna()]
     big = done[["dvol_li_pct", "dvol_na_pct", "dvol_ch_pct", "dvol_ch_li_pct"]].abs().max(axis=1) > DVOL_FLAG
 
+    def boot_ci(x):
+        lo, hi = un.ci(un.boot_rows(np.asarray(x, float), np.mean, np.random.default_rng(un.SEED)))
+        return [lo, hi]
+
     def stats(df):
         if not len(df):
             return None
@@ -275,6 +283,11 @@ def cmd_table():
             "frac_na_lower_dft": float((df.gap_dft_V < 0).mean()),
             "frac_na_lower_chgnet": float((df.gap_chgnet_V < 0).mean()),
             "spearman_gap_chgnet_dft": float(df.gap_chgnet_V.corr(df.gap_dft_V, method="spearman")),
+            "gap_chgnet_minus_dft_mean_V": float((df.gap_chgnet_V - df.gap_dft_V).mean()),
+            "gap_chgnet_minus_dft_ci95_V": boot_ci(df.gap_chgnet_V - df.gap_dft_V),
+            "gap_model_minus_dft_mean_V": float((df.gap_model_V - df.gap_dft_V).mean()),
+            "gap_model_minus_dft_ci95_V": boot_ci(df.gap_model_V - df.gap_dft_V),
+            "ci_note": "paired bootstrap over the pairs, 2,000 resamples, seed 0, percentiles 2.5 and 97.5",
         }
 
     summary = {

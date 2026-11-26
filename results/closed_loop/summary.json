@@ -79,8 +79,24 @@
   "chgnet_model": "0.3.0"
  },
  "commit": {
-  "head": "b5d487c2fc27ca7c907cf373d24a6357698c7c78",
+  "head": "3e9607d61b4d470fd60d889c397cdecf3ea67e78",
   "uncommitted_changes": true
  },
- "finished_utc": "2026-11-26T15:05:41+00:00"
+ "finished_utc": "2026-11-26T18:53:27+00:00",
+ "red_vs_green_permutation": {
+  "v_chgnet_V": {
+   "n_red": 4,
+   "n_green": 8,
+   "diff_mae_V": 0.0956805538846831,
+   "p_one_sided": 0.301010101010101,
+   "n_splits": 495
+  },
+  "v_dft_start_V": {
+   "n_red": 2,
+   "n_green": 3,
+   "diff_mae_V": 0.18067589905049114,
+   "p_one_sided": 0.3,
+   "n_splits": 10
+  }
+ }
 }

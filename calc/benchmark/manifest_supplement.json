@@ -1,0 +1,334 @@
+{
+ "source": "Materials Project (materials.summary, materials.insertion_electrodes, materials.thermo), CC BY 4.0",
+ "retrieved_utc": "2026-11-26T18:47:22Z",
+ "reference_framework": "mp-831152",
+ "matcher": {
+  "ltol": 0.3,
+  "stol": 0.5,
+  "angle_tol": 10,
+  "scale": true,
+  "attempt_supercell": true
+ },
+ "rows": [
+  {
+   "id": "L10",
+   "notes": [
+    "LiV2(PO4)3: no R-3 entry; R-3c mp-26712 has the NASICON framework of the reference"
+   ],
+   "examined_discharge": [
+    {
+     "material_id": "mp-6396",
+     "spacegroup": "P2_1/c",
+     "energy_above_hull": 0.0,
+     "nsites": 80,
+     "same_framework": false
+    },
+    {
+     "material_id": "mp-757321",
+     "spacegroup": "P2_1/c",
+     "energy_above_hull": 0.0030450123750069835,
+     "nsites": 80,
+     "same_framework": false
+    },
+    {
+     "material_id": "mp-759065",
+     "spacegroup": "P2_12_12",
+     "energy_above_hull": 0.004271954500006281,
+     "nsites": 80,
+     "same_framework": false
+    },
+    {
+     "material_id": "mp-643154",
+     "spacegroup": "P2_1/c",
+     "energy_above_hull": 0.007098522500006865,
+     "nsites": 80,
+     "same_framework": false
+    },
+    {
+     "material_id": "mp-1202865",
+     "spacegroup": "P2_1/c",
+     "energy_above_hull": 0.024901213500006847,
+     "nsites": 80,
+     "same_framework": false
+    },
+    {
+     "material_id": "mp-705293",
+     "spacegroup": "Cc",
+     "energy_above_hull": 0.025548431500006963,
+     "nsites": 40,
+     "same_framework": true
+    },
+    {
+     "material_id": "mp-775921",
+     "spacegroup": "Cc",
+     "energy_above_hull": 0.030075037250007597,
+     "nsites": 40,
+     "same_framework": true
+    },
+    {
+     "material_id": "mp-26711",
+     "spacegroup": "C2/c",
+     "energy_above_hull": 0.03484218900000702,
+     "nsites": 40,
+     "same_framework": true
+    },
+    {
+     "material_id": "mp-831152",
+     "spacegroup": "R-3",
+     "energy_above_hull": 0.035619689250006026,
+     "nsites": 40,
+     "same_framework": true
+    },
+    {
+     "material_id": "mp-32530",
+     "spacegroup": "P2/c",
+     "energy_above_hull": 0.03853630162500643,
+     "nsites": 80,
+     "same_framework": true
+    },
+    {
+     "material_id": "mp-26903",
+     "spacegroup": "C2/c",
+     "energy_above_hull": 0.042418175000007,
+     "nsites": 40,
+     "same_framework": false
+    },
+    {
+     "material_id": "mp-774346",
+     "spacegroup": "C2",
+     "energy_above_hull": 0.044280078000006995,
+     "nsites": 40,
+     "same_framework": true
+    },
+    {
+     "material_id": "mp-756749",
+     "spacegroup": "Ia-3d",
+     "energy_above_hull": 0.04662196137500718,
+     "nsites": 80,
+     "same_framework": false
+    },
+    {
+     "material_id": "mp-756924",
+     "spacegroup": "C2",
+     "energy_above_hull": 0.0556228692500067,
+     "nsites": 80,
+     "same_framework": false
+    },
+    {
+     "material_id": "mp-757678",
+     "spacegroup": "C2",
+     "energy_above_hull": 0.09268121187500622,
+     "nsites": 80,
+     "same_framework": false
+    },
+    {
+     "material_id": "mp-1177570",
+     "spacegroup": "C2/c",
+     "energy_above_hull": 0.09347930037500696,
+     "nsites": 80,
+     "same_framework": false
+    },
+    {
+     "material_id": "mp-694966",
+     "spacegroup": "P2",
+     "energy_above_hull": 1.0259652497500067,
+     "nsites": 80,
+     "same_framework": false
+    }
+   ],
+   "mp_discharge": "mp-831152",
+   "sg_found_discharge": "R-3",
+   "source_discharge": "materials_project",
+   "examined_charge": [
+    {
+     "material_id": "mp-1101601",
+     "spacegroup": "P2/c",
+     "energy_above_hull": 0.0,
+     "nsites": 72,
+     "same_framework": true
+    },
+    {
+     "material_id": "mp-1101493",
+     "spacegroup": "C2/c",
+     "energy_above_hull": 0.0007661947222512566,
+     "nsites": 36,
+     "same_framework": true
+    },
+    {
+     "material_id": "mp-1101492",
+     "spacegroup": "Cc",
+     "energy_above_hull": 0.0013845455555845376,
+     "nsites": 36,
+     "same_framework": true
+    },
+    {
+     "material_id": "mp-26712",
+     "spacegroup": "R-3c",
+     "energy_above_hull": 0.0016363833333628008,
+     "nsites": 36,
+     "same_framework": true
+    },
+    {
+     "material_id": "mp-26123",
+     "spacegroup": "P2_1/c",
+     "energy_above_hull": 0.008169093611139822,
+     "nsites": 72,
+     "same_framework": false
+    },
+    {
+     "material_id": "mp-26103",
+     "spacegroup": "P-1",
+     "energy_above_hull": 0.011657455833363528,
+     "nsites": 36,
+     "same_framework": true
+    },
+    {
+     "material_id": "mp-697749",
+     "spacegroup": "Cc",
+     "energy_above_hull": 0.011748238611139605,
+     "nsites": 36,
+     "same_framework": true
+    },
+    {
+     "material_id": "mp-849421",
+     "spacegroup": "P2_1/c",
+     "energy_above_hull": 0.01274410458336206,
+     "nsites": 72,
+     "same_framework": false
+    },
+    {
+     "material_id": "mp-849376",
+     "spacegroup": "P-1",
+     "energy_above_hull": 0.014351365833362273,
+     "nsites": 36,
+     "same_framework": true
+    },
+    {
+     "material_id": "mp-758869",
+     "spacegroup": "P1",
+     "energy_above_hull": 0.016202075555584727,
+     "nsites": 72,
+     "same_framework": false
+    },
+    {
+     "material_id": "mp-776244",
+     "spacegroup": "P2_1/c",
+     "energy_above_hull": 0.018778697916695286,
+     "nsites": 72,
+     "same_framework": false
+    },
+    {
+     "material_id": "mp-758644",
+     "spacegroup": "C2/c",
+     "energy_above_hull": 0.05802684000003033,
+     "nsites": 36,
+     "same_framework": false
+    },
+    {
+     "material_id": "mp-758401",
+     "spacegroup": "C2/c",
+     "energy_above_hull": 0.07073197055558467,
+     "nsites": 36,
+     "same_framework": false
+    },
+    {
+     "material_id": "mp-758344",
+     "spacegroup": "Pbcm",
+     "energy_above_hull": 0.07822568222225268,
+     "nsites": 72,
+     "same_framework": false
+    },
+    {
+     "material_id": "mp-26904",
+     "spacegroup": "C2/c",
+     "energy_above_hull": 0.08342906500003,
+     "nsites": 36,
+     "same_framework": false
+    },
+    {
+     "material_id": "mp-858880",
+     "spacegroup": "P-1",
+     "energy_above_hull": 4.979756124444474,
+     "nsites": 36,
+     "same_framework": false
+    }
+   ],
+   "mp_charge": "mp-26712",
+   "sg_found_charge": "R-3c",
+   "source_charge": "materials_project",
+   "v_mp_dft_V": null,
+   "v_mp_dft_from": ""
+  },
+  {
+   "id": "N02",
+   "notes": [
+    "Na3V2(PO4)3: no R-3c entry; C2/c mp-776557 has the NASICON framework of the reference",
+    "NaV2(PO4)3: no entry with the NASICON framework (examined: mp-764171 P2_1/c)",
+    "charged state constructed from mp-776557: the 4 Na of the eightfold M2 sites removed, the 2 of the sixfold M1 sites kept"
+   ],
+   "examined_discharge": [
+    {
+     "material_id": "mp-776557",
+     "spacegroup": "C2/c",
+     "energy_above_hull": 0.0,
+     "nsites": 40,
+     "same_framework": true
+    },
+    {
+     "material_id": "mp-761059",
+     "spacegroup": "P2_1/c",
+     "energy_above_hull": 0.035000853249999686,
+     "nsites": 80,
+     "same_framework": false
+    }
+   ],
+   "mp_discharge": "mp-776557",
+   "sg_found_discharge": "C2/c",
+   "source_discharge": "materials_project",
+   "examined_charge": [
+    {
+     "material_id": "mp-764171",
+     "spacegroup": "P2_1/c",
+     "energy_above_hull": 0.019532506944451633,
+     "nsites": 72,
+     "same_framework": false
+    }
+   ],
+   "mp_charge": "N02-charge-constructed",
+   "sg_found_charge": null,
+   "source_charge": "constructed",
+   "construction": {
+    "na_cn": [
+     6,
+     6,
+     8,
+     8,
+     8,
+     8
+    ],
+    "removed": 4,
+    "kept": 2
+   },
+   "v_mp_dft_V": null,
+   "v_mp_dft_from": ""
+  }
+ ],
+ "thermo_energy_per_atom_eV": {
+  "mp-26712": -7.969943691666667,
+  "mp-776557": -7.566139082249999,
+  "mp-831152": -7.667813615750001,
+  "Li-metal": -1.9089228666666667,
+  "Li-metal-id": "mp-1018134",
+  "Na-metal": -1.3225252934482759,
+  "Na-metal-id": "mp-1186081"
+ },
+ "versions": {
+  "python": "3.12.16",
+  "mp-api": "0.47.2",
+  "pymatgen": "2026.10.24",
+  "emmet-core": "0.88.3",
+  "pandas": "3.1.1",
+  "numpy": "2.5.5"
+ },
+ "seconds": 8.262962341308594
+}

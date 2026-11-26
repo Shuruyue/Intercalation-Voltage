@@ -393,7 +393,7 @@ def run(force=False, verbose=True):
     cov_df = pd.DataFrame(cov_rows)
     cov_df.to_csv(OUT / "coverage.csv", index=False, lineterminator="\n")
 
-    # acceptance checks of the work order
+    # acceptance checks: the boosted trees reproduce learning.json; conformal coverage on Li near 90 %
     L = json.loads(ln.LEARNING_JSON.read_text(encoding="utf-8"))
     sc = scores_df.set_index(["model", "test"])
     cov_li = cov_df[(cov_df.split == "li_cv") & (cov_df.flag_group == "all")].set_index("method").coverage

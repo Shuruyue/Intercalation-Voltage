@@ -20,7 +20,20 @@ light: distance.py with the stored threshold.
 Strata (fixed before any calculation): green with width in the narrowest third of the green candidates
 (green_narrow), green with width in the widest third (green_wide), red. In each, candidates in order of decreasing
 predicted voltage; the first 4 whose Li electrode is in the Materials Project with both structures and a discharged
-cell of at most 20 atoms are taken.
+cell of at most 50 atoms are taken (fetch_structures.py; the limit and why it is 50 are described there).
+
+Red against green: with 2 to 4 candidates per stratum no difference can be shown, so summary.json carries an exact
+one-sided permutation test of "the model errs more on red than on green" (every split of the candidates into a red and
+a green group of the observed sizes; p = the share of splits with a difference of mean absolute errors at least the
+observed one), against CHGNet and against DFT. Two things limit any comparison of the strata: each takes the
+candidates the model ranks highest (from 1,825 red but 30 green ones, so the red picks sit further out in the tail of
+the predictions), and the Gaussian-process interval is several volts wide for red candidates, so that it covers the
+reference says little.
+
+DFT mode per candidate: relaxed (every structure relaxed, final energy within 10 meV of the lowest step),
+relaxed_energy_rose (a relaxation ended more than 10 meV above its lowest step: the stress and the energy disagree or
+the SCF changed solution, so the relaxed value is not to be trusted; v_dft_start_V and v_dft_lowest_V stay valid),
+single_point.
 """
 
 import argparse
@@ -43,7 +56,6 @@ MANIFEST = HERE / "manifest.json"
 STRUCT_DIR = HERE / "structures"
 OUT = ROOT / "results" / "closed_loop"
 PER_STRATUM = 4
-MAX_ATOMS = 20
 STRATA = ("green_narrow", "green_wide", "red")
 
 
@@ -254,11 +266,17 @@ def dft_voltage(dis_key, ch_key, comps):
     r = {k: dft_record(k) for k in (dis_key, ch_key, "Na-bcc")}
     if any(v is None for v in r.values()):
         return None, None, None, None, ""
-    modes = {
-        v["mode"] if v["mode"] == "single" else ("relaxed" if v["relax_converged"] else "relax_unconverged")
-        for k, v in r.items()
-        if k != "Na-bcc"
-    }
+    lows = {k: lowest_energy(k, r[k]) for k in (dis_key, ch_key)}
+
+    def mode_of(k):
+        v = r[k]
+        if v["mode"] == "single":
+            return "single"
+        if not v["relax_converged"]:
+            return "relax_unconverged"
+        return "relaxed_energy_rose" if v["E_total_eV"] - lows[k] > JUMP_EV else "relaxed"
+
+    modes = {mode_of(k) for k in (dis_key, ch_key)}
     mode = "single_point" if modes == {"single"} else ("relaxed" if modes == {"relaxed"} else "+".join(sorted(modes)))
     e_na = r["Na-bcc"]["E_per_atom_eV"]
 
@@ -267,7 +285,6 @@ def dft_voltage(dis_key, ch_key, comps):
 
     v = volt(r[dis_key]["E_total_eV"], r[ch_key]["E_total_eV"])
     v_start = volt(r[dis_key]["E_start_eV"], r[ch_key]["E_start_eV"])
-    lows = {k: lowest_energy(k, r[k]) for k in (dis_key, ch_key)}
     v_low = volt(lows[dis_key], lows[ch_key])
     jumps = [
         f"{k}: final energy {r[k]['E_total_eV'] - lows[k]:+.3f} eV above the lowest step (another SCF solution, "
@@ -279,6 +296,29 @@ def dft_voltage(dis_key, ch_key, comps):
 
 
 JUMP_EV = 0.010
+
+
+def permutation_p(err_red, err_green):
+    """Exact one-sided permutation p of mean(err_red) - mean(err_green) >= the observed value, over every split of the
+    pooled values into groups of the observed sizes."""
+    from itertools import combinations
+
+    a, b = np.asarray(err_red, float), np.asarray(err_green, float)
+    pool, n = np.concatenate([a, b]), len(a)
+    obs = a.mean() - b.mean()
+    hits = total = 0
+    for idx in combinations(range(len(pool)), n):
+        m = np.zeros(len(pool), dtype=bool)
+        m[list(idx)] = True
+        hits += pool[m].mean() - pool[~m].mean() >= obs - 1e-12
+        total += 1
+    return {
+        "n_red": int(n),
+        "n_green": int(len(b)),
+        "diff_mae_V": float(obs),
+        "p_one_sided": hits / total,
+        "n_splits": total,
+    }
 
 
 def lowest_energy(key, rec):
@@ -398,6 +438,12 @@ def cmd_table():
         "commit": provenance.commit(),
         "finished_utc": provenance.now(),
     }
+    red_vs_green = {}
+    for ref in ("v_chgnet_V", "v_dft_start_V"):
+        d = T[T[ref].notna()]
+        e = (d.pred_V - d[ref]).abs()
+        red_vs_green[ref] = permutation_p(e[d.flag == "red"].values, e[d.flag == "green"].values)
+    summary["red_vs_green_permutation"] = red_vs_green
     both = T[T.v_dft_start_V.notna() & T.v_chgnet_V.notna()]
     if len(both):
         summary["chgnet_vs_dft"] = {

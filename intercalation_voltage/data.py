@@ -11,6 +11,7 @@ import json
 
 import numpy as np
 import pandas as pd
+from pymatgen.core import Composition
 
 from . import features as ft
 from . import paths
@@ -93,6 +94,33 @@ def build_features(clean_csv=paths.CLEAN_CSV, features_npz=paths.FEATURES):
         names=np.array(ft.feature_names()),
     )
     return X
+
+
+def reaction_key(discharged, charged, ion):
+    """(reduced discharged formula, reduced charged formula, ion): how the snapshot identifies a reaction."""
+    return Composition(discharged).reduced_formula, Composition(charged).reduced_formula, ion
+
+
+def snapshot_label(clean, discharged, charged, ion):
+    """Voltage label of this reaction in the cleaned snapshot (the DFT value the model is trained on), else None."""
+    hit = {reaction_key(d, c, i): v for d, c, i, v in zip(*_cols(clean), clean.average_voltage, strict=True)}
+    return hit.get(reaction_key(discharged, charged, ion))
+
+
+def training_overlap(clean, discharged, charged, ion, train_ion="Li"):
+    """'exact' when the training data (reactions of train_ion) hold this reaction, 'same_discharged' when they hold its
+    discharged composition with another charged state, else 'no'."""
+    keys = {reaction_key(d, c, i) for d, c, i in zip(*_cols(clean), strict=True) if i == train_ion}
+    k = reaction_key(discharged, charged, ion)
+    if ion == train_ion and k in keys:
+        return "exact"
+    if ion == train_ion and any(key[0] == k[0] for key in keys):
+        return "same_discharged"
+    return "no"
+
+
+def _cols(clean):
+    return clean.formula_discharge, clean.formula_charge, clean.working_ion
 
 
 def load():

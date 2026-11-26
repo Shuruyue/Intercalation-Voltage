@@ -127,8 +127,9 @@ def licoo2_methods():
         ("PBE, GPAW", V["PBE|O1|base"], COLORS["dft"]),
         ("PBE+U, GPAW", V["PBE+U|O1|base"], COLORS["dft"]),
         ("PBE+U, GPAW, O3 CoO$_2$", V["PBE+U|O3|base"], COLORS["dft"]),
-        ("CHGNet, fixed lattice", C["fixed_lattice"]["V_Li"], COLORS["chgnet"]),
-        ("CHGNet, free cell", C["cell_relaxed"]["V_Li"], COLORS["chgnet"]),
+        # CHGNet with the O1 CoO2 of the DFT rows, so that the bars differ only by the method and the cell
+        ("CHGNet, fixed lattice", C["fixed_lattice"]["V_Li_O1"], COLORS["chgnet"]),
+        ("CHGNet, free cell", C["cell_relaxed"]["V_Li_O1"], COLORS["chgnet"]),
     ]
     rows = [(n, v, COLORS["lit"]) for n, v in lit] + rows
     fig, ax = newfig(0.5)

@@ -7,6 +7,7 @@ import json
 import re
 
 import numpy as np
+import pandas as pd
 
 from . import paths
 from . import voltage as vt
@@ -151,8 +152,11 @@ def compute():
     N["co_o_plane"], N["li_o_plane"] = f2(co_o), f2(li_o)
     # CHGNet
     fx, fr, sw = C["fixed_lattice"], C["cell_relaxed"], C["swapped_start"]
-    N["chg_li_fixed"], N["chg_na_fixed"] = f2(fx["V_Li"]), f2(fx["V_Na"])
-    N["chg_li_free"], N["chg_na_free"] = f2(fr["V_Li"]), f2(fr["V_Na"])
+    # fixed lattices: O3 is CHGNet's lower CoO2 stacking, O1 the one of the DFT; free cells: O1 (swollen) is lower
+    N["chg_li_fixed"], N["chg_li_fixed_o1"] = f2(fx["V_Li_O3"]), f2(fx["V_Li_O1"])
+    N["chg_na_fixed_o1"] = f2(fx["V_Na_O1"])
+    N["chg_li_free"], N["chg_na_free"] = f2(fr["V_Li_O1"]), f2(fr["V_Na_O1"])
+    N["chg_swell_mV"] = f"{1000 * abs(fr['V_Li_O1'] - fx['V_Li_O1']):.0f}"
     N["chg_na_swapped"] = f2(sw["V_Na"])
     o1 = fr["energies"]["CoO2-O1"]
     N["coo2_swell"] = f"{100 * (o1['volume_per_atom'] / o1['volume_per_atom_start'] - 1):.0f} %"
@@ -191,4 +195,184 @@ def compute():
     N["timing_minutes"] = f"~{(sum(r['seconds'] for r in td) + 6 * sum(r['seconds'] for r in tc)) / 60:.0f} min"
     N["lit_gga"], N["lit_ggau"], N["lit_hse"] = (f2(LITERATURE[k]) for k in ("GGA", "GGA+U", "HSE06"))
     N["exp"] = f"{LITERATURE['experiment']:.1f}"
+    N.update(extensions())
     return N
+
+
+def interval(lo, hi):
+    """'0.41–0.47' or '−0.27 to −0.15' (a dash between two negative numbers would read as a minus)."""
+    if lo < 0 or hi < 0:
+        return f"{signed(lo)} to {signed(hi)}"
+    return f"{lo:.2f}–{hi:.2f}"
+
+
+def _csv(path):
+    return pd.read_csv(paths.RESULTS / path)
+
+
+def extensions():
+    """Numbers of the extension analyses (error ranges, model comparison, CHGNet pairs and the Na-data control,
+    experimental benchmark, closed loop, Na-fraction curve)."""
+    N = {}
+    # error ranges
+    U = _csv("uncertainty/uncertainty.csv")
+    for q, res, key in (
+        ("li_group_mae", "by_host", "ci_li_group"),
+        ("li_random_mae", "by_row", "ci_li_random"),
+        ("li_to_na_mae", "by_row", "ci_na"),
+        ("li_to_na_mae", "by_host", "ci_na_host"),
+        ("pair_gap_dft", "by_row", "ci_gap_dft"),
+        ("pair_gap_dft", "by_host", "ci_gap_dft_host"),
+        ("pair_gap_model", "by_row", "ci_gap_model"),
+        ("pair_gap_model", "by_host", "ci_gap_model_host"),
+        ("pair_gap_model_minus_dft", "by_row", "ci_gap_excess"),
+    ):
+        r = U[(U.quantity == q) & (U["resample"] == res)].iloc[0]  # U.resample is a method
+        N[key] = interval(r.ci_low_V, r.ci_high_V)
+        if q == "pair_gap_model_minus_dft":
+            N["gap_excess"] = signed(r.value_V)
+        if r.fold_sd_V == r.fold_sd_V:  # not NaN
+            N[f"{key}_fold_sd"] = f"{r.fold_sd_V:.3f}"
+    N["n_hosts_li"] = str(int(U[(U.quantity == "li_group_mae")].n_hosts.iloc[0]))
+    # model comparison
+    MS = _csv("model_comparison/model_scores.csv").set_index(["model", "test"])
+    for m in ("ridge", "rf", "gbr", "gp", "mlp"):
+        N[f"mc_{m}_li"] = f2(MS.loc[(m, "li_group_cv"), "mae_V"])
+        N[f"mc_{m}_na"] = f2(MS.loc[(m, "li_to_na"), "mae_V"])
+        N[f"mc_{m}_bias"] = signed(MS.loc[(m, "li_to_na"), "bias_V"])
+        N[f"mc_{m}_gap"] = signed(MS.loc[(m, "pairs_gap"), "gap_mean_V"])
+    CV = _csv("model_comparison/coverage.csv").set_index(["method", "split", "flag_group"])
+    for m in ("rf_spread", "quantile_gbr", "conformal", "gp_std"):
+        N[f"cov_{m}_li"] = f2(CV.loc[(m, "li_cv", "all"), "coverage"])
+        N[f"cov_{m}_na"] = f2(CV.loc[(m, "na_test", "all"), "coverage"])
+    for m in ("rf_spread", "gp_std"):
+        N[f"width_{m}_na"] = f"{CV.loc[(m, 'na_test', 'all'), 'mean_width_V']:.1f}"
+    # CHGNet on the matched pairs
+    PS = _json("pairs_chgnet/summary.json")
+    a, bid = PS["all_complete"], PS["all_four_from_battery_id"]
+    N["pc_n"], N["pc_n_all"] = str(a["n"]), str(PS["n_pairs"])
+    N["pc_gap_dft"], N["pc_gap_chg"], N["pc_gap_model"] = (
+        signed(a["gap_dft_mean_V"]),
+        signed(a["gap_chgnet_mean_V"]),
+        signed(a["gap_model_mean_V"]),
+    )
+    N["pc_chg_minus_dft"] = signed(a["gap_chgnet_minus_dft_mean_V"])
+    N["pc_chg_minus_dft_ci"] = interval(*a["gap_chgnet_minus_dft_ci95_V"])
+    N["pc_model_minus_dft"] = signed(a["gap_model_minus_dft_mean_V"])
+    N["pc_model_minus_dft_ci"] = interval(*a["gap_model_minus_dft_ci95_V"])
+    N["pc_mae_gap_chg"], N["pc_mae_gap_model"] = f2(a["mae_gap_chgnet_vs_dft_V"]), f2(a["mae_gap_model_vs_dft_V"])
+    N["pc_rho"], N["pc_rho_bid"], N["pc_n_bid"] = (
+        f2(a["spearman_gap_chgnet_dft"]),
+        f2(bid["spearman_gap_chgnet_dft"]),
+        str(bid["n"]),
+    )
+    N["pc_mae_v_li"], N["pc_mae_v_na"] = f2(a["mae_v_chgnet_li_vs_dft_V"]), f2(a["mae_v_chgnet_na_vs_dft_V"])
+    P5 = _json("pairs_chgnet/summary_fmax0.05.json")["all_complete"]
+    N["pc5_n"], N["pc5_gap_chg"] = str(P5["n"]), signed(P5["gap_chgnet_mean_V"])
+    # the Na-data control
+    NF = _json("na_fraction/summary.json")
+    C = NF["na_data_control"]
+    N["ctl_gap_li"], N["ctl_gap_na"], N["ctl_gap_dft"] = (
+        signed(C["gap_li_only_V"]),
+        signed(C["gap_li_plus_other_na_hosts_V"]),
+        signed(C["gap_dft_V"]),
+    )
+    N["ctl_excess_li"], N["ctl_excess_na"] = f2(abs(C["excess_li_only_V"])), signed(C["excess_li_plus_na_V"])
+    N["ctl_excess_na_ci"] = interval(*C["excess_li_plus_na_ci95_V"])
+    N["ctl_share"] = pct(C["share_of_excess_removed"])
+    N["ctl_mae_na"] = f2(C["na_mae_li_plus_other_na_hosts_V"])
+    # the control on the pairs CHGNet completed
+    T = _csv("pairs_chgnet/pairs_chgnet.csv")
+    done = T[T.converged & T.gap_chgnet_V.notna()]
+    oof = _csv("na_fraction/na_oof.csv").set_index("row")
+    rows = _pair_rows()
+    g_na = oof.loc[rows[done.pair.values], "pred_li_plus_other_na_hosts_V"].values - done.v_dft_li_V.values
+    N["pc_gap_ctl"] = signed(float(np.mean(g_na)))
+    # experimental benchmark
+    BS = _csv("benchmark/benchmark_summary.csv").set_index(["method", "group"])
+    for m, key in (("mp_dft_energies", "dft"), ("chgnet", "chg"), ("model", "model")):
+        N[f"bx_{key}_common"] = f2(BS.loc[(m, "common"), "mae_V"])
+        N[f"bx_{key}_common_bias"] = signed(BS.loc[(m, "common"), "bias_V"])
+    for m, key in (("mp_dft_energies", "dft"), ("chgnet", "chg"), ("model", "model"), ("label", "label")):
+        N[f"bx_{key}_with_label"] = f2(BS.loc[(m, "with_label"), "mae_V"])
+    N["bx_label_with_label_bias"] = signed(BS.loc[("label", "with_label"), "bias_V"])
+    N["bx_n_common"] = str(int(BS.loc[("model", "common"), "n"]))
+    N["bx_n_label"] = str(int(BS.loc[("label", "with_label"), "n"]))
+    N["bx_n_model_only"] = str(int(BS.loc[("model", "ok"), "n"] - BS.loc[("model", "common"), "n"]))
+    N["bx_n_model_ok"], N["bx_model_ok"] = str(int(BS.loc[("model", "ok"), "n"])), f2(BS.loc[("model", "ok"), "mae_V"])
+    N["bx_n_mp_match"], N["bx_mp_match"] = (
+        str(int(BS.loc[("mp_dft", "ok"), "n"])),
+        f2(BS.loc[("mp_dft", "ok"), "mae_V"]),
+    )
+    BC = _csv("benchmark/benchmark_calc.csv")
+    lab = BC[(BC.quality == "ok") & BC.v_label_2019_V.notna() & BC.v_mp_dft_energies_V.notna()]
+    N["bx_label_vs_now"] = f2(float((lab.v_label_2019_V - lab.v_mp_dft_energies_V).abs().max()))
+    l05 = BC.set_index("id").loc["L05"]
+    N["bx_lfp_label"], N["bx_lfp_now"] = f2(l05.v_label_2019_V), f2(l05.v_mp_dft_energies_V)
+    N["bx_exact"] = str(int((BC.in_li_training == "exact").sum()))
+    N["bx_n_rows"], N["bx_n_li"], N["bx_n_na"] = (
+        str(len(BC)),
+        str(int((BC.ion == "Li").sum())),
+        str(int((BC.ion == "Na").sum())),
+    )
+    PE = _csv("benchmark/pairs_exp.csv")
+    fe = PE[(PE.pair == "FePO4") & (PE.source == "strict")].iloc[0]
+    vp = PE[(PE.pair == "V2(PO4)3") & (PE.source == "supplement")].iloc[0]
+    for k, r in (("fe", fe), ("vp", vp)):
+        N[f"bx_{k}_exp"], N[f"bx_{k}_chg"], N[f"bx_{k}_model"] = (
+            signed(r.gap_exp_V),
+            signed(r.gap_chgnet_V),
+            signed(r.gap_model_V),
+        )
+    N["bx_fe_dft"] = signed(fe.gap_mp_dft_energies_V)
+    SU = _csv("benchmark/benchmark_supplement.csv").set_index("id")
+    N["bx_l10_chg"], N["bx_n02_chg"] = f2(SU.loc["L10", "v_chgnet_V"]), f2(SU.loc["N02", "v_chgnet_V"])
+    N["bx_l10_exp"], N["bx_n02_exp"] = f"{SU.loc['L10', 'v_exp_V']:.1f}", f"{SU.loc['N02', 'v_exp_V']:.1f}"
+    # closed loop
+    CP = json.loads((paths.CALC / "closed_loop" / "candidate_pool.json").read_text(encoding="utf-8"))
+    N["cl_n"], N["cl_green"] = f"{CP['n_candidates']:,}", str(CP["n_green"])
+    N["cl_n_red"], N["cl_n_gn_pool"] = f"{CP['n_eligible']['red']:,}", str(CP["n_eligible"]["green_narrow"])
+    CS = _json("closed_loop/summary.json")
+    for s, key in (("green_narrow", "gn"), ("green_wide", "gw"), ("red", "red")):
+        N[f"cl_chg_{key}"] = f2(CS["by_stratum_chgnet"][s]["mae_model_V"])
+        d = CS["by_stratum_dft"][s]
+        if d:
+            N[f"cl_dft_{key}"], N[f"cl_dft_{key}_n"] = f2(d["mae_model_V"]), str(d["n"])
+            N[f"cl_dft_{key}_bias"] = signed(d["bias_model_V"])
+    pr = CS["red_vs_green_permutation"]
+    N["cl_p_chg"], N["cl_p_dft"] = f2(pr["v_chgnet_V"]["p_one_sided"]), f2(pr["v_dft_start_V"]["p_one_sided"])
+    N["cl_chg_dft_mae"], N["cl_chg_dft_bias"] = f2(CS["chgnet_vs_dft"]["mae_V"]), signed(CS["chgnet_vs_dft"]["bias_V"])
+    CL = _csv("closed_loop/closed_loop.csv")
+    red = CL[CL.flag == "red"]
+    N["cl_red_halfwidth"] = f"{float(((red.hi90_V - red.lo90_V) / 2).mean()):.1f}"
+    N["cl_n_dft"] = str(int(CL.v_dft_start_V.notna().sum()))
+    N["cl_dft_max_atoms"] = str(int(CL[CL.v_dft_start_V.notna()].n_atoms.max()))
+    # Na-fraction curve
+    S = _csv("na_fraction/na_fraction_summary.csv").set_index(["strategy", "frac"])
+    for f, key in ((0.05, "05"), (0.1, "10"), (0.25, "25"), (0.5, "50")):
+        N[f"nf_rand_{key}"], N[f"nf_far_{key}"] = (
+            f2(S.loc[("random", f), "mae_mean_V"]),
+            f2(S.loc[("farthest", f), "mae_mean_V"]),
+        )
+        N[f"nf_rand_{key}_n"] = f"{S.loc[('random', f), 'n_na_train_mean']:.0f}"
+        N[f"nf_far_{key}_n"] = f"{S.loc[('farthest', f), 'n_na_train_mean']:.0f}"
+    N["nf_rand_50_gap"] = signed(S.loc[("random", 0.5), "pair_gap_mean_V"])
+    N["nf_all"], N["nf_all_gap"] = f2(S.loc[("all", 1.0), "mae_mean_V"]), signed(S.loc[("all", 1.0), "pair_gap_mean_V"])
+    N["nf_all_n"] = f"{S.loc[('all', 1.0), 'n_na_train_mean']:.0f}"
+    return N
+
+
+def _pair_rows():
+    """Feature-matrix row of the Na reaction of each matched pair, in the order of li_na_pairs.csv."""
+    from . import data as dt
+
+    clean = dt.load_clean()
+    P = pd.read_csv(paths.result("li_na_pairs.csv"))
+    row_of = {
+        (c, f): i
+        for i, (c, f, ion) in enumerate(
+            zip(clean.formula_charge, clean.formula_discharge, clean.working_ion, strict=True)
+        )
+        if ion == "Na"
+    }
+    return np.array([row_of[(c, f)] for c, f in zip(P.na_charged, P.na, strict=True)])

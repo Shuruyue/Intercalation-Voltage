@@ -4,7 +4,7 @@ Quantities: li_group_mae (5-fold GroupKFold by host), li_random_mae (random 5-fo
 reaction), pair_gap_dft and pair_gap_model (mean Na - Li over the 127 matched hosts, DFT labels and model).
 Bootstrap: 2,000 resamples, percentiles 2.5 and 97.5. The grouped Li test resamples whole host systems (resampling
 rows would ignore that reactions on one host are correlated and give too narrow an interval); the others resample
-rows, as the work order asks. The Na quantities are given resampled by host as well, as extra rows.
+rows. The Na quantities are given resampled by host as well, as extra rows.
 
 Inputs: data/features.npz, results/learning_arrays.npz, results/li_na_pairs.csv (no model is refitted).
 Output: results/uncertainty/uncertainty.csv, results/uncertainty/summary.json.

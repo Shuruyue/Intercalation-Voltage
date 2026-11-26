@@ -152,12 +152,12 @@ def chgnet_checks():
     return [
         row(
             "CHGNet",
-            "V_Li, free cell minus fixed lattice (mV)",
-            1000 * (fr["V_Li"] - fx["V_Li"]),
+            "V_Li with O1 CoO2, free cell minus fixed lattice (mV)",
+            1000 * (fr["V_Li_O1"] - fx["V_Li_O1"]),
             0,
             0,
             f"O1 CoO2 swells by {100 * (o1['volume_per_atom'] / o1['volume_per_atom_start'] - 1):.0f} % in"
-            " volume when its cell is free",
+            " volume when its cell is free and becomes the lower stacking (O3 is lower with fixed lattices)",
             info=True,
         ),
         row(
@@ -313,6 +313,177 @@ def _web_named_check():
     return round(worst, 12)  # rounding noise of another platform must not change VALIDATION.md
 
 
+def extension_checks():
+    """Checks of the extension analyses: each against an independent value or a rule fixed before the result."""
+    R = paths.RESULTS
+    L = _json(paths.result("learning.json"))
+    U = pd.read_csv(R / "uncertainty" / "uncertainty.csv")
+    ref = {
+        "li_group_mae": L["li_cv"]["group_mae"],
+        "li_random_mae": L["li_cv"]["random_mae"],
+        "li_to_na_mae": L["li_to_na"]["mae"],
+        "pair_gap_dft": L["pairs"]["data_mean_vna_minus_vli"],
+        "pair_gap_model": L["pairs"]["pred_na_minus_data_li"],
+    }
+    worst_point = max(abs(r.value_V - ref[r.quantity]) for r in U.itertuples() if r.quantity in ref)
+    inside = int(((U.ci_low_V <= U.value_V) & (U.value_V <= U.ci_high_V)).sum())
+    MS = pd.read_csv(R / "model_comparison" / "model_scores.csv").set_index(["model", "test"])
+    gbr_worst = max(
+        abs(MS.loc[("gbr", "li_group_cv"), "mae_V"] - L["li_cv"]["group_mae"]),
+        abs(MS.loc[("gbr", "li_to_na"), "mae_V"] - L["li_to_na"]["mae"]),
+        abs(MS.loc[("gbr", "pairs_gap"), "gap_mean_V"] - L["pairs"]["pred_na_minus_data_li"]),
+    )
+    CV = pd.read_csv(R / "model_comparison" / "coverage.csv").set_index(["method", "split", "flag_group"])
+    conf_li = CV.loc[("conformal", "li_cv", "all"), "coverage"]
+    PS = _json(R / "pairs_chgnet" / "summary.json")
+    E = _json(paths.CALC / "pairs_chgnet" / "energies.json")["records"]
+    C = vt.load_chgnet()["cell_relaxed"]["energies"]
+    metal = max(abs(E[f"{el}-bcc"]["E_per_atom_eV"] - C[el]["E_per_atom"]) for el in ("Li", "Na"))
+    BS = pd.read_csv(R / "benchmark" / "benchmark_summary.csv").set_index(["method", "group"])
+    BC = pd.read_csv(R / "benchmark" / "benchmark_calc.csv")
+    n_ok = int(((BC.quality == "ok") & BC.v_model_V.notna()).sum())
+    cols = {"mp_dft": "v_mp_dft_V", "chgnet": "v_chgnet_V", "model": "v_model_V", "label": "v_label_2019_V"}
+    bench_worst = 0.0
+    for meth, col in cols.items():
+        s_ = BC[(BC.quality == "ok") & BC[col].notna()]
+        bench_worst = max(bench_worst, abs(float((s_[col] - s_.v_exp_V).abs().mean()) - BS.loc[(meth, "ok"), "mae_V"]))
+    l01 = BC.set_index("id").loc["L01"]
+    CS = _json(R / "closed_loop" / "summary.json")
+    CL = pd.read_csv(R / "closed_loop" / "closed_loop.csv")
+    NF = _json(R / "na_fraction" / "summary.json")
+    NS = pd.read_csv(R / "na_fraction" / "na_fraction_summary.csv").set_index(["strategy", "frac"])
+    return [
+        row(
+            "Extensions",
+            "error ranges: point estimates equal the stored headline numbers (worst |diff|, V)",
+            worst_point,
+            0,
+            1e-12,
+            "results/uncertainty/uncertainty.csv against learning.json (no model refitted)",
+        ),
+        row(
+            "Extensions",
+            f"error ranges: 95 % intervals that contain their point estimate (of {len(U)})",
+            float(inside),
+            float(len(U)),
+            0,
+            "bootstrap, 2,000 resamples; the grouped Li test resampled by host",
+        ),
+        row(
+            "Extensions",
+            "model comparison: its boosted trees reproduce learning.json (worst |diff|, V)",
+            gbr_worst,
+            0,
+            1e-12,
+            "same folds, same model: Li group split, Li -> Na, matched-pair shift",
+        ),
+        row(
+            "Extensions",
+            "grouped split-conformal coverage of Li (nominal 0.90)",
+            conf_li,
+            0.90,
+            0.02,
+            "inner GroupKFold(4) quantile, applied to the outer folds; on Na it is "
+            f"{CV.loc[('conformal', 'na_test', 'all'), 'coverage']:.2f}",
+        ),
+        row(
+            "Extensions",
+            "CHGNet pairs: LiCoO2 trial from Materials Project structures against the main CHGNet result (V)",
+            PS["trial"]["materials_project"],
+            vt.load_chgnet()["cell_relaxed"]["V_Li"],
+            0.01,
+            "calc/pairs_chgnet (FIRE, fmax 0.02) against calc/chgnet/chgnet_voltage.json",
+        ),
+        row(
+            "Extensions",
+            "CHGNet pairs: Li and Na metal energies against calc/chgnet (worst |diff|, eV/atom)",
+            metal,
+            0,
+            1e-5,
+            "the same bcc metals relaxed by two scripts",
+        ),
+        row(
+            "Extensions",
+            f"CHGNet pairs: matched hosts with all four structures converged (of {PS['n_pairs']})",
+            float(PS["n_complete"]),
+            float(PS["n_pairs"]),
+            PS["n_pairs"] - 110,
+            "at most 1,000 FIRE steps; at least 110 required before the run",
+        ),
+        row(
+            "Extensions",
+            "benchmark: MAE of each method over the quality-ok rows recomputed from the row table (worst |diff|, V)",
+            bench_worst,
+            0,
+            1e-12,
+            f"benchmark_calc.csv against benchmark_summary.csv; the lower bound (N08) has quality lower_bound; {n_ok} "
+            f"ok rows with a model value, {int(BS.loc[('model', 'common'), 'n'])} with all three methods",
+        ),
+        row(
+            "Extensions",
+            "benchmark: CHGNet values in the strict rows L10 and N02 (the framework-matched supplement is kept apart)",
+            float(BC.set_index("id").loc[["L10", "N02"], "v_chgnet_V"].notna().sum()),
+            0,
+            0,
+            "their structures fail the space-group rule; benchmark_supplement.csv holds the framework-matched ones",
+        ),
+        row(
+            "Extensions",
+            "benchmark: L01 LiCoO2 from the model equals the page's prediction (V)",
+            float(l01.v_model_V),
+            3.50,
+            0.005,
+            "same model and features as the page",
+        ),
+        row(
+            "Extensions",
+            "closed loop: selection saved before the first CHGNet energy (1 = yes)",
+            float(CS["selection_saved_utc"] < CS["first_energy_utc"]),
+            1,
+            0,
+            f"selected.csv {CS['selection_saved_utc']}, first energy {CS['first_energy_utc']}",
+        ),
+        row(
+            "Extensions",
+            f"closed loop: candidates with a CHGNet voltage (of {len(CL)})",
+            float(CL.v_chgnet_V.notna().sum()),
+            float(len(CL)),
+            0,
+            "4 per stratum, chosen by rule before any energy",
+        ),
+        row(
+            "Extensions",
+            "closed loop: red errs more than green, one-sided permutation p against DFT",
+            CS["red_vs_green_permutation"]["v_dft_start_V"]["p_one_sided"],
+            0,
+            0,
+            f"exact over {CS['red_vs_green_permutation']['v_dft_start_V']['n_splits']} splits; against CHGNet p = "
+            f"{CS['red_vs_green_permutation']['v_chgnet_V']['p_one_sided']:.2f}: no difference can be shown",
+            info=True,
+        ),
+        row(
+            "Extensions",
+            "Na fraction: frac = 0 reproduces the Li -> Na error and the pair shift of learning.json (worst |diff|, V)",
+            max(
+                abs(NS.loc[("random", 0.0), "mae_mean_V"] - L["li_to_na"]["mae"]),
+                abs(NS.loc[("random", 0.0), "pair_gap_mean_V"] - L["pairs"]["pred_na_minus_data_li"]),
+            ),
+            0,
+            1e-12,
+            "Li-only training set, Na folds by host",
+        ),
+        row(
+            "Extensions",
+            "Na-data control: share of the model's excess Na - Li shift removed by Na training data",
+            NF["na_data_control"]["share_of_excess_removed"],
+            0,
+            0,
+            "the same composition model with every other Na host added, predicting hosts outside its training folds",
+            info=True,
+        ),
+    ]
+
+
 def readme_check():
     text = (paths.ROOT / "README.md").read_text(encoding="utf-8")
     N = sm.compute()
@@ -330,7 +501,7 @@ def readme_check():
 
 
 def run_all(readme=True):
-    rows = data_checks() + dft_checks() + chgnet_checks() + md_checks() + ml_checks()
+    rows = data_checks() + dft_checks() + chgnet_checks() + md_checks() + ml_checks() + extension_checks()
     if readme:
         rows += readme_check()
     return rows

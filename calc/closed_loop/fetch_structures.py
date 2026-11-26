@@ -4,10 +4,11 @@ with both end structures and a discharged cell of at most 50 atoms. Only the ele
 lowest-ehull fallback): the Na version is made from the Li discharged structure, so charged and discharged must share
 a framework.
 
-Atom limit: the work order said 20. With 20, only 2 green_narrow and no green_wide candidate qualify (most green
-candidates are hydrous phosphates and borates whose 2019 electrodes are no longer in the Materials Project, or have
-29-48 atoms). 50 is applied to all three strata alike and was fixed before any energy was computed; GPAW still runs on
-the smallest 4-6 of the 12 only (20 atoms or fewer). The manifest also lists what a limit of 20 selects.
+Atom limit: the plan was 20 atoms. Too few green candidates pass it: most are hydrous phosphates and borates whose
+2019 electrodes are no longer in the Materials Project, or have 29-48 atoms (among the candidates examined here a
+limit of 20 keeps one green_narrow and no green_wide candidate; manifest key with_order_limit_20). The limit of 50
+applies to all three strata alike and was set before any energy was computed. GPAW runs only on the smallest of the
+12 (the five with at most 29 atoms).
 
     uv run --no-project --python 3.12 --with mp-api --with pandas python calc/closed_loop/fetch_structures.py
 

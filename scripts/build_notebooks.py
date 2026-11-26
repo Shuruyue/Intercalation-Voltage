@@ -70,10 +70,10 @@ def nb_voltage():
         header(
             name,
             "Three energies, one number: the voltage of LiCoO2",
-            "the PBE+U average voltage of LiCoO2 from three stored GPAW energies (3.88 V), and the CHGNet version "
-            "computed here (3.45 V).",
+            "the PBE+U average voltage of LiCoO2 from three stored GPAW energies (3.88 V), and CHGNet computed "
+            "here: 3.52 V at the same fixed lattices and O1 CoO2 as the DFT, 3.45 V with free cells.",
             "the GPAW output in `calc/dft/output/` (JSON); CHGNet runs here",
-            "about 1 minute (CHGNet on a CPU)",
+            "about 2 minutes (CHGNet on a CPU)",
         ),
         new_code_cell(SETUP),
         new_markdown_cell(
@@ -93,10 +93,9 @@ def nb_voltage():
             "print(f'V (PBE+U, O1 CoO2) = {V_dft:.4f} V')"
         ),
         new_markdown_cell(
-            "## CHGNet (computed here)\n\nThe same three structures, relaxed with CHGNet 0.4.2 (cell and atoms, "
-            "fmax 0.02 eV/A, as `calc/chgnet/chgnet_voltage.py`). CoO2 is the lower-energy of the O1 and O3 "
-            "stackings. CHGNet has no van der Waals binding, so the free O1 cell swells along c; that swelling is "
-            "part of the 3.45 V."
+            "## CHGNet (computed here)\n\nFirst the comparison with the DFT above: the same experimental lattices, "
+            "kept fixed, the same O1 CoO2, atoms relaxed with CHGNet 0.4.2 to fmax 0.02 eV/A "
+            "(`calc/chgnet/chgnet_voltage.py`)."
         ),
         new_code_cell(
             "import sys\n\nsys.path.insert(0, 'calc/chgnet')\n"
@@ -104,9 +103,16 @@ def nb_voltage():
             "from chgnet.model import CHGNet, StructOptimizer\n\n"
             "from intercalation_voltage import structures as S\n\n"
             "opt = StructOptimizer(model=CHGNet.load(verbose=False), use_device='cpu')\n"
-            "Ec = {n: cv.relax(opt, S.BUILDERS[n](), True) for n in cv.NAMES}\n"
-            "Vc = cv.voltages(Ec)\n"
-            "print(f\"CoO2 ground stacking: {Vc['CoO2_ground']}; V_Li (CHGNet) = {Vc['V_Li']:.4f} V\")"
+            "Vf = cv.voltages({n: cv.relax(opt, S.BUILDERS[n](), False) for n in cv.NAMES})\n"
+            "print(f\"fixed lattices, O1 CoO2: V_Li (CHGNet) = {Vf['V_Li_O1']:.4f} V\")"
+        ),
+        new_markdown_cell(
+            "Then with the cells free as well. CHGNet has no van der Waals binding, so the O1 cell swells along c, "
+            "becomes the lower of the two stackings and lowers the voltage; that swelling is part of the 3.45 V."
+        ),
+        new_code_cell(
+            "Vc = cv.voltages({n: cv.relax(opt, S.BUILDERS[n](), True) for n in cv.NAMES})\n"
+            "print(f\"free cells: lower CoO2 stacking {Vc['CoO2_ground']}; V_Li (CHGNet) = {Vc['V_Li']:.4f} V\")"
         ),
         new_markdown_cell(
             "## Optional: the Materials Project structure\n\nWith a Materials Project API key in Colab Secrets "
@@ -139,6 +145,7 @@ def nb_voltage():
         new_code_cell(
             "# checks against the published values\n"
             "assert abs(V_dft - 3.88) <= 0.01, V_dft\n"
+            "assert abs(Vf['V_Li_O1'] - 3.52) <= 0.01, Vf['V_Li_O1']\n"
             "assert abs(Vc['V_Li'] - 3.45) <= 0.01, Vc['V_Li']\n"
             "print('all checks pass')"
         ),
@@ -308,7 +315,7 @@ def nb_li_to_na():
     return name, [
         header(
             name,
-            "Lithium to sodium: 0.575 V, and the wrong lesson",
+            "Lithium to sodium: 0.575 V, and a sodium shift the model gets wrong",
             "the error of the Li-trained model on every Na reaction (MAE 0.575 V, bias -0.155 V) and, on the 127 "
             "hosts with both a Li and a Na reaction, the Na - Li shift in the DFT data (-0.213 V) against the one "
             "the model gives (-0.531 V).",
@@ -408,6 +415,8 @@ def main():
         head = cells[0].source
         title = head.splitlines()[0].lstrip("# ").strip()
         entries.append((name, title))
+        for k, c in enumerate(cells):
+            c.id = f"{name}-{k}"  # fixed ids: a rebuild changes a notebook only where its content changes
         nb = new_notebook(
             cells=cells,
             metadata={

@@ -441,6 +441,48 @@
    "volume_end_A3": 63.29904004515744,
    "dvol_pct": 0.1263683014475445,
    "seconds": 0.5363752841949463
+  },
+  "N02-charge-constructed": {
+   "material_id": "N02-charge-constructed",
+   "formula": "NaV2(PO4)3",
+   "n_atoms": 36,
+   "E_total_eV": -285.1449890136719,
+   "E_per_atom_eV": -7.920694139268663,
+   "steps": 53,
+   "converged": true,
+   "fmax_final_eV_per_A": 0.03129782900214195,
+   "volume_start_A3": 497.3969666387528,
+   "volume_end_A3": 462.5408220397925,
+   "dvol_pct": -7.007711533608022,
+   "seconds": 4.904706001281738
+  },
+  "mp-26712": {
+   "material_id": "mp-26712",
+   "formula": "LiV2(PO4)3",
+   "n_atoms": 36,
+   "E_total_eV": -286.305908203125,
+   "E_per_atom_eV": -7.95294189453125,
+   "steps": 11,
+   "converged": true,
+   "fmax_final_eV_per_A": 0.033494576811790466,
+   "volume_start_A3": 443.0996428312161,
+   "volume_end_A3": 443.2788580724612,
+   "dvol_pct": 0.040445810359947265,
+   "seconds": 0.9230568408966064
+  },
+  "mp-776557": {
+   "material_id": "mp-776557",
+   "formula": "Na3V2(PO4)3",
+   "n_atoms": 40,
+   "E_total_eV": -301.901123046875,
+   "E_per_atom_eV": -7.547528076171875,
+   "steps": 11,
+   "converged": true,
+   "fmax_final_eV_per_A": 0.04265211895108223,
+   "volume_start_A3": 497.3969666387528,
+   "volume_end_A3": 497.2912837560877,
+   "dvol_pct": -0.02124719082613066,
+   "seconds": 0.866450309753418
   }
  },
  "chgnet_model": "0.3.0",

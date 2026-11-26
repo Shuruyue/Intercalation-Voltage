@@ -1,4 +1,4 @@
-"""Model comparison: five models, three tests, four 90 % intervals (about 1 h on 16 threads; resumable from the
+"""Model comparison: five models, three tests, four 90 % intervals (about 15 min on 16 threads; resumable from the
 checkpoints in results/model_comparison/checkpoints/).
 
 Usage: python scripts/run_model_comparison.py [--force]   -> results/model_comparison/*.csv and summary.json

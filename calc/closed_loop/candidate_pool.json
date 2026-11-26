@@ -16,7 +16,7 @@
   "red": 1825
  },
  "interval_method": "gp_std",
- "li_coverage_ext2": {
+ "li_coverage_model_comparison": {
   "rf_spread": 0.8908467939304944,
   "quantile_gbr": 0.8213411649534997,
   "conformal": 0.911404796867352,
@@ -24,7 +24,7 @@
  },
  "distance_threshold": 11.794792752689837,
  "gp_kernel": "2.16**2 * RBF(length_scale=12.6) + WhiteKernel(noise_level=0.228)",
- "seconds": 85.6669487953186,
+ "seconds": 63.207093477249146,
  "versions": {
   "python": "3.12.16",
   "numpy": "2.5.3",

@@ -11,7 +11,7 @@ PACKAGES = ("numpy", "scikit-learn", "pymatgen", "chgnet", "torch", "gpaw")
 
 
 def versions(chgnet_model=None, gpaw=None):
-    """Installed versions of the packages the work order lists; None when a package is not installed here.
+    """Installed versions of the packages behind the results; None when a package is not installed here.
 
     chgnet_model: version of the CHGNet weights, when a model was loaded. gpaw: the version used in WSL, when GPAW ran
     there (the Windows environment has no GPAW).

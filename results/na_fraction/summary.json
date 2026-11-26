@@ -22,7 +22,24 @@
   116,
   116
  ],
- "mae_sd_note": "standard deviation over the 5 random seeds (ddof 1); 0 for farthest, a single run",
+ "mae_sd_note": "standard deviation over the 5 random seeds (ddof 1); 0 for farthest and all, single runs",
+ "na_data_control": {
+  "question": "does the composition model overshoot the Na - Li shift for lack of structure or of Na data?",
+  "n_pairs": 127,
+  "gap_dft_V": -0.212802513532371,
+  "gap_li_only_V": -0.5308023700201292,
+  "gap_li_plus_other_na_hosts_V": -0.30642175407208533,
+  "excess_li_only_V": -0.31799985648775847,
+  "excess_li_plus_na_V": -0.09361924053971431,
+  "excess_li_plus_na_ci95_V": [
+   -0.1633896600181613,
+   -0.02666787548049455
+  ],
+  "share_of_excess_removed": 0.7055997396548567,
+  "na_mae_li_only_V": 0.5754972782162817,
+  "na_mae_li_plus_other_na_hosts_V": 0.42044867252894635,
+  "note": "predictions for Na hosts outside the training folds (GroupKFold(5) by Na host); the Li partner of each pair is in the training data of both models"
+ },
  "checks": {
   "frac0_equals_li_to_na_mae": {
    "now": [
@@ -31,7 +48,12 @@
    "stored": 0.5754972782162817,
    "ok": true
   },
-  "no_missing_values": true
+  "no_missing_values": true,
+  "frac0_pair_gap_equals_learning": {
+   "now": -0.5308023700201292,
+   "stored": -0.5308023700201292,
+   "ok": true
+  }
  },
  "versions": {
   "python": "3.12.16",
@@ -44,9 +66,9 @@
   "chgnet_model": null
  },
  "commit": {
-  "head": "b5d487c2fc27ca7c907cf373d24a6357698c7c78",
+  "head": "3e9607d61b4d470fd60d889c397cdecf3ea67e78",
   "uncommitted_changes": true
  },
- "finished_utc": "2026-11-26T08:55:53+00:00",
- "seconds": 504.4794681072235
+ "finished_utc": "2026-11-26T18:59:35+00:00",
+ "seconds": 397.72724413871765
 }

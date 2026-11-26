@@ -40,7 +40,18 @@
   "bias_v_chgnet_na_V": -0.03227443625192409,
   "frac_na_lower_dft": 0.7086614173228346,
   "frac_na_lower_chgnet": 0.7952755905511811,
-  "spearman_gap_chgnet_dft": 0.7240872234720659
+  "spearman_gap_chgnet_dft": 0.7240872234720659,
+  "gap_chgnet_minus_dft_mean_V": -0.016837892936872278,
+  "gap_chgnet_minus_dft_ci95_V": [
+   -0.05635956637969021,
+   0.025053262712415796
+  ],
+  "gap_model_minus_dft_mean_V": -0.31799985648775847,
+  "gap_model_minus_dft_ci95_V": [
+   -0.40976536453013856,
+   -0.2251737878738721
+  ],
+  "ci_note": "paired bootstrap over the pairs, 2,000 resamples, seed 0, percentiles 2.5 and 97.5"
  },
  "complete_without_volume_flag": {
   "n": 124,
@@ -56,7 +67,18 @@
   "bias_v_chgnet_na_V": -0.03532688968169357,
   "frac_na_lower_dft": 0.7096774193548387,
   "frac_na_lower_chgnet": 0.7903225806451613,
-  "spearman_gap_chgnet_dft": 0.7214476789929188
+  "spearman_gap_chgnet_dft": 0.7214476789929188,
+  "gap_chgnet_minus_dft_mean_V": -0.013395924696576458,
+  "gap_chgnet_minus_dft_ci95_V": [
+   -0.05376753836721798,
+   0.03143774498459886
+  ],
+  "gap_model_minus_dft_mean_V": -0.31358087213530106,
+  "gap_model_minus_dft_ci95_V": [
+   -0.4052764805917084,
+   -0.21651652442719585
+  ],
+  "ci_note": "paired bootstrap over the pairs, 2,000 resamples, seed 0, percentiles 2.5 and 97.5"
  },
  "all_four_from_battery_id": {
   "n": 67,
@@ -72,7 +94,18 @@
   "bias_v_chgnet_na_V": -0.04399657970453165,
   "frac_na_lower_dft": 0.6268656716417911,
   "frac_na_lower_chgnet": 0.6865671641791045,
-  "spearman_gap_chgnet_dft": 0.8537792321813394
+  "spearman_gap_chgnet_dft": 0.8537792321813394,
+  "gap_chgnet_minus_dft_mean_V": -0.014991694062252295,
+  "gap_chgnet_minus_dft_ci95_V": [
+   -0.05037948648896207,
+   0.021329916499785002
+  ],
+  "gap_model_minus_dft_mean_V": -0.30748694058862247,
+  "gap_model_minus_dft_ci95_V": [
+   -0.4380444615147557,
+   -0.1738952097435642
+  ],
+  "ci_note": "paired bootstrap over the pairs, 2,000 resamples, seed 0, percentiles 2.5 and 97.5"
  },
  "device": "cuda",
  "structures_retrieved_utc": "2026-11-26T02:02:37Z",
@@ -87,9 +120,9 @@
   "chgnet_model": "0.3.0"
  },
  "commit": {
-  "head": "b5d487c2fc27ca7c907cf373d24a6357698c7c78",
+  "head": "3e9607d61b4d470fd60d889c397cdecf3ea67e78",
   "uncommitted_changes": true
  },
- "finished_utc": "2026-11-26T08:41:37+00:00",
+ "finished_utc": "2026-11-26T18:54:38+00:00",
  "relax_seconds_total": 914.9686660766602
 }

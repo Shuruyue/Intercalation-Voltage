@@ -1,5 +1,5 @@
 {
- "what": "experimental benchmark: Materials Project DFT, CHGNet and the model against measured voltages (21 materials)",
+ "what": "experimental benchmark: Materials Project DFT, the 2019 labels, CHGNet and the model against measured voltages (21 materials; a supplement of 2 NASICON rows matched by framework, outside every average)",
  "chgnet_settings": {
   "fmax_eV_per_A": 0.02,
   "max_steps": 1000,
@@ -15,6 +15,11 @@
   "Na-metal-id": "mp-1186081"
  },
  "distance_threshold": 11.794792752689837,
+ "in_li_training_counts": {
+  "no": 11,
+  "exact": 6,
+  "same_discharged": 4
+ },
  "checks": {
   "L01_model_equals_demo_3.50": {
    "now": 3.5037893144431003,
@@ -34,8 +39,8 @@
    "no Materials Project electrode with exactly these two structures; mp-32686: CHGNet volume +66 % (possibly another phase)"
   ]
  },
- "demo_check_file": true,
  "structures_retrieved_utc": "2026-11-26T08:12:57Z",
+ "supplement_retrieved_utc": "2026-11-26T18:47:22Z",
  "versions": {
   "python": "3.12.16",
   "numpy": "2.5.3",
@@ -47,8 +52,8 @@
   "chgnet_model": "0.3.0"
  },
  "commit": {
-  "head": "b5d487c2fc27ca7c907cf373d24a6357698c7c78",
+  "head": "3e9607d61b4d470fd60d889c397cdecf3ea67e78",
   "uncommitted_changes": true
  },
- "finished_utc": "2026-11-26T08:42:02+00:00"
+ "finished_utc": "2026-11-26T18:51:26+00:00"
 }

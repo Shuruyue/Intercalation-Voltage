@@ -40,7 +40,18 @@
   "bias_v_chgnet_na_V": -0.04658463291237424,
   "frac_na_lower_dft": 0.7272727272727273,
   "frac_na_lower_chgnet": 0.8099173553719008,
-  "spearman_gap_chgnet_dft": 0.7144289391681342
+  "spearman_gap_chgnet_dft": 0.7144289391681342,
+  "gap_chgnet_minus_dft_mean_V": -0.021234799822571645,
+  "gap_chgnet_minus_dft_ci95_V": [
+   -0.06703278956021667,
+   0.02345982156915524
+  ],
+  "gap_model_minus_dft_mean_V": -0.30188977399878975,
+  "gap_model_minus_dft_ci95_V": [
+   -0.39523706119183144,
+   -0.20708837562203505
+  ],
+  "ci_note": "paired bootstrap over the pairs, 2,000 resamples, seed 0, percentiles 2.5 and 97.5"
  },
  "complete_without_volume_flag": {
   "n": 116,
@@ -56,7 +67,18 @@
   "bias_v_chgnet_na_V": -0.04885317923840599,
   "frac_na_lower_dft": 0.7241379310344828,
   "frac_na_lower_chgnet": 0.8017241379310345,
-  "spearman_gap_chgnet_dft": 0.7094222119709377
+  "spearman_gap_chgnet_dft": 0.7094222119709377,
+  "gap_chgnet_minus_dft_mean_V": -0.016753888357314946,
+  "gap_chgnet_minus_dft_ci95_V": [
+   -0.05909123639249494,
+   0.031217332189416372
+  ],
+  "gap_model_minus_dft_mean_V": -0.2944545050368335,
+  "gap_model_minus_dft_ci95_V": [
+   -0.3869304130218097,
+   -0.20305724828206295
+  ],
+  "ci_note": "paired bootstrap over the pairs, 2,000 resamples, seed 0, percentiles 2.5 and 97.5"
  },
  "all_four_from_battery_id": {
   "n": 64,
@@ -72,7 +94,18 @@
   "bias_v_chgnet_na_V": -0.06082822250651529,
   "frac_na_lower_dft": 0.640625,
   "frac_na_lower_chgnet": 0.6875,
-  "spearman_gap_chgnet_dft": 0.8711080586080586
+  "spearman_gap_chgnet_dft": 0.8711080586080586,
+  "gap_chgnet_minus_dft_mean_V": -0.022537837926729302,
+  "gap_chgnet_minus_dft_ci95_V": [
+   -0.05765238128632104,
+   0.01714200524646472
+  ],
+  "gap_model_minus_dft_mean_V": -0.28491853104351494,
+  "gap_model_minus_dft_ci95_V": [
+   -0.41224379749286466,
+   -0.1518301960874952
+  ],
+  "ci_note": "paired bootstrap over the pairs, 2,000 resamples, seed 0, percentiles 2.5 and 97.5"
  },
  "device": "cuda",
  "structures_retrieved_utc": "2026-11-26T02:02:37Z",
@@ -87,9 +120,9 @@
   "chgnet_model": "0.3.0"
  },
  "commit": {
-  "head": "b5d487c2fc27ca7c907cf373d24a6357698c7c78",
+  "head": "3e9607d61b4d470fd60d889c397cdecf3ea67e78",
   "uncommitted_changes": true
  },
- "finished_utc": "2026-11-26T08:41:32+00:00",
+ "finished_utc": "2026-11-26T18:54:33+00:00",
  "relax_seconds_total": 4645.5695650577545
 }

@@ -37,6 +37,16 @@ jobs:
       - name: Cleaning output is reproduced
         if: runner.os == 'Linux'
         run: git diff --exit-code data/clean.csv results/data_log.json
+      - name: Extension tables are reproduced from the stored CHGNet and GPAW energies (error ranges, pairs, benchmark, closed loop)
+        env:
+          PYTHONIOENCODING: utf-8
+        run: |
+          python scripts/run_uncertainty.py
+          python calc/pairs_chgnet/pairs_chgnet.py table
+          python calc/pairs_chgnet/pairs_chgnet.py table --fmax 0.05
+          python calc/benchmark/benchmark.py table
+          python calc/closed_loop/closed_loop.py table
+          python scripts/check_results.py
       - name: Unit tests and the page's data against the results (pytest)
         run: pytest -q
       - name: The page's JavaScript against Python, case by case (Node)

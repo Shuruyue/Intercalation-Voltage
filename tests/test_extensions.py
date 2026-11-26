@@ -62,3 +62,55 @@ def test_match_electrode_finds_top_level_and_adjacent_pairs():
     assert me.match_electrode(doc, "LiCo2O4", "Li2Co2O4") == ("mp-3", "mp-2")  # reduced formulas compared
     assert me.match_electrode(doc, "NiO2", "LiNiO2") is None
     assert me.match_electrode(None, "CoO2", "LiCoO2") is None
+
+
+def test_snapshot_label_and_training_overlap_use_reduced_formulas():
+    import pandas as pd
+
+    from intercalation_voltage import data as dt
+
+    clean = pd.DataFrame(
+        {
+            "formula_discharge": ["Li2Co2O4", "LiCoO2", "NaFePO4"],
+            "formula_charge": ["Li(CoO2)2", "CoO2", "FePO4"],
+            "working_ion": ["Li", "Li", "Na"],
+            "average_voltage": [3.9, 4.0, 2.9],
+        }
+    )
+    assert dt.snapshot_label(clean, "LiCoO2", "CoO2", "Li") == 4.0
+    assert dt.snapshot_label(clean, "LiNiO2", "NiO2", "Li") is None
+    assert dt.training_overlap(clean, "Li2Co2O4", "Co2O4", "Li") == "exact"  # reduces to LiCoO2 -> CoO2
+    assert dt.training_overlap(clean, "LiCoO2", "Li(CoO2)3", "Li") == "same_discharged"
+    assert dt.training_overlap(clean, "NaFePO4", "FePO4", "Na") == "no"  # the Li model never sees Na
+
+
+def test_permutation_p_counts_every_split():
+    import sys
+
+    from intercalation_voltage import paths
+
+    sys.path.insert(0, str(paths.CALC / "closed_loop"))
+    import closed_loop as cl
+
+    # red {3} against green {1, 2}: of the three splits only the observed one reaches a difference of 1.5
+    r = cl.permutation_p([3.0], [1.0, 2.0])
+    assert r["n_splits"] == 3 and r["p_one_sided"] == pytest.approx(1 / 3)
+    assert r["diff_mae_V"] == pytest.approx(1.5)
+    # identical values: every split ties, p = 1
+    assert cl.permutation_p([1.0, 1.0], [1.0, 1.0])["p_one_sided"] == 1.0
+
+
+def test_na_fraction_plan_adds_every_pool_host_once_per_fold():
+    from intercalation_voltage import na_fraction as nf
+
+    group = np.array(["a", "a", "b", "c", "c", "d"])
+    d_na = np.arange(6, dtype=float)
+    folds = [(np.array([0, 1, 2, 3]), np.array([4, 5])), (np.array([2, 3, 4, 5]), np.array([0, 1]))]
+    jobs = nf.plan(group, d_na, folds)
+    alls = [j for j in jobs if j[0] == "all"]
+    assert len(alls) == len(folds)
+    for _, frac, seed, k, add in alls:
+        assert frac == 1.0 and seed == -1 and list(add) == list(folds[k][0])
+    # farthest first: host c (mean distance 3) before b (2) before a (0.5) in fold 0
+    far_10 = [j for j in jobs if j[0] == "farthest" and j[3] == 0 and j[1] == 0.5][0][4]
+    assert set(group[far_10]) == {"c", "b"}  # round(0.5 * 3) = 2 hosts
