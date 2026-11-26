@@ -66,9 +66,9 @@
   "chgnet_model": null
  },
  "commit": {
-  "head": "3e9607d61b4d470fd60d889c397cdecf3ea67e78",
-  "uncommitted_changes": true
+  "head": "a70142b2399111714362792923a9a9b9f56d8ce1",
+  "uncommitted_code_changes": []
  },
- "finished_utc": "2026-11-26T18:59:35+00:00",
- "seconds": 397.72724413871765
+ "finished_utc": "2026-11-26T19:24:34+00:00",
+ "seconds": 374.0650656223297
 }
