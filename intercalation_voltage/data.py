@@ -119,6 +119,15 @@ def training_overlap(clean, discharged, charged, ion, train_ion="Li"):
     return "no"
 
 
+def pair_na_rows(clean, pairs):
+    """Row of data/clean.csv (= of the feature matrix) of the Na reaction of each matched pair, in the order of
+    results/li_na_pairs.csv (columns na_charged, na). The Na reactions of the snapshot are unique by (charged,
+    discharged) formula, so the lookup is exact."""
+    cols = zip(clean.formula_charge, clean.formula_discharge, clean.working_ion, strict=True)
+    row_of = {(c, f): i for i, (c, f, ion) in enumerate(cols) if ion == "Na"}
+    return np.array([row_of[(c, f)] for c, f in zip(pairs.na_charged, pairs.na, strict=True)])
+
+
 def _cols(clean):
     return clean.formula_discharge, clean.formula_charge, clean.working_ion
 

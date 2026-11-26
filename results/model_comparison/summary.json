@@ -83,9 +83,23 @@
   "chgnet_model": null
  },
  "commit": {
-  "head": "a70142b2399111714362792923a9a9b9f56d8ce1",
-  "uncommitted_code_changes": []
+  "head": "fe7a3baec03cb4f8787208bbb37f697b52904cfb",
+  "uncommitted_code_changes": [
+   ".github/workflows/ci.yml",
+   "calc/benchmark/benchmark.py",
+   "intercalation_voltage/chgnet_relax.py",
+   "intercalation_voltage/data.py",
+   "intercalation_voltage/figure_data.py",
+   "intercalation_voltage/model_comparison.py",
+   "intercalation_voltage/na_fraction.py",
+   "intercalation_voltage/plotting.py",
+   "intercalation_voltage/summary.py",
+   "intercalation_voltage/validation.py",
+   "scripts/check_results.py",
+   "scripts/export_figure_data.py",
+   "tests/test_extensions.py"
+  ]
  },
- "finished_utc": "2026-11-26T19:17:48+00:00",
- "seconds_this_run": 0.2195422649383545
+ "finished_utc": "2026-11-26T21:00:46+00:00",
+ "seconds_this_run": 0.24106359481811523
 }

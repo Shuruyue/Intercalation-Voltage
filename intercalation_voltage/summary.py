@@ -285,7 +285,9 @@ def extensions():
     T = _csv("pairs_chgnet/pairs_chgnet.csv")
     done = T[T.converged & T.gap_chgnet_V.notna()]
     oof = _csv("na_fraction/na_oof.csv").set_index("row")
-    rows = _pair_rows()
+    from . import data as dt
+
+    rows = dt.pair_na_rows(dt.load_clean(), pd.read_csv(paths.result("li_na_pairs.csv")))
     g_na = oof.loc[rows[done.pair.values], "pred_li_plus_other_na_hosts_V"].values - done.v_dft_li_V.values
     N["pc_gap_ctl"] = signed(float(np.mean(g_na)))
     # experimental benchmark
@@ -357,22 +359,19 @@ def extensions():
         N[f"nf_rand_{key}_n"] = f"{S.loc[('random', f), 'n_na_train_mean']:.0f}"
         N[f"nf_far_{key}_n"] = f"{S.loc[('farthest', f), 'n_na_train_mean']:.0f}"
     N["nf_rand_50_gap"] = signed(S.loc[("random", 0.5), "pair_gap_mean_V"])
+    # CHGNet run to run (calc/chgnet_repeats)
+    RP = _json("chgnet_repeats/summary.json")
+    st, ps = RP["structures"], RP["pair_shift_spread"]
+    by_run = RP["pairs_by_run"]
+    N["rp_n_repeats"] = str(len(RP["runs"]) - 1)
+    N["rp_n_struct"] = str(sum(v["n_structures"] for v in st.values()))
+    spread = pd.read_csv(paths.RESULTS / "chgnet_repeats" / "structures.csv").spread_meV
+    N["rp_spread_median"] = f"{spread.median():.2f}"  # all relaxations of the extensions
+    N["rp_stored_max"] = f"{max(v['max_stored_above_lowest_meV'] for v in st.values()):.0f}"
+    N["rp_pair_n1"], N["rp_pair_max"] = str(ps["n_above_1_mV"]), f"{ps['max_mV']:.0f}"
+    N["rp_mean_range"] = f"{RP['mean_shift_range_over_runs_mV']:.1f}"
+    N["rp_lowest_diff"] = f"{1000 * abs(by_run['lowest']['mean_shift_V'] - by_run['stored']['mean_shift_V']):.2f}"
+    N["rp_bench"], N["rp_closed"] = f"{RP['benchmark_max_spread_mV']:.1f}", f"{RP['closed_loop_max_spread_mV']:.1f}"
     N["nf_all"], N["nf_all_gap"] = f2(S.loc[("all", 1.0), "mae_mean_V"]), signed(S.loc[("all", 1.0), "pair_gap_mean_V"])
     N["nf_all_n"] = f"{S.loc[('all', 1.0), 'n_na_train_mean']:.0f}"
     return N
-
-
-def _pair_rows():
-    """Feature-matrix row of the Na reaction of each matched pair, in the order of li_na_pairs.csv."""
-    from . import data as dt
-
-    clean = dt.load_clean()
-    P = pd.read_csv(paths.result("li_na_pairs.csv"))
-    row_of = {
-        (c, f): i
-        for i, (c, f, ion) in enumerate(
-            zip(clean.formula_charge, clean.formula_discharge, clean.working_ion, strict=True)
-        )
-        if ion == "Na"
-    }
-    return np.array([row_of[(c, f)] for c, f in zip(P.na_charged, P.na, strict=True)])

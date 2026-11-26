@@ -1,0 +1,9 @@
+method,kind,voltage_V
+GGA [lit.],literature,3.38
+GGA+U [lit.],literature,3.85
+HSE06 [lit.],literature,4.51
+"PBE, GPAW",gpaw,3.379268588449623
+"PBE+U, GPAW",gpaw,3.879256848832849
+"PBE+U, GPAW, O3 CoO$_2$",gpaw,3.8225191250479504
+"CHGNet, fixed lattice",chgnet,3.5199949741363525
+"CHGNet, free cell",chgnet,3.4477436542510986

@@ -60,10 +60,8 @@ def plan(group_na, d_na, folds):
 
 def pair_positions(clean, pairs, na):
     """Position, among the Na reactions, of the Na reaction of each matched pair (order of li_na_pairs.csv)."""
-    cols = zip(clean.formula_charge, clean.formula_discharge, clean.working_ion, strict=True)
-    row_of = {(c, f): i for i, (c, f, ion) in enumerate(cols) if ion == "Na"}
     pos = {r: k for k, r in enumerate(np.where(na)[0])}
-    return np.array([pos[row_of[(c, f)]] for c, f in zip(pairs.na_charged, pairs.na, strict=True)])
+    return np.array([pos[r] for r in dt.pair_na_rows(clean, pairs)])
 
 
 def fit_one(Xl, yl, Xn, yn, add, test):

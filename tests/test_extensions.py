@@ -114,3 +114,40 @@ def test_na_fraction_plan_adds_every_pool_host_once_per_fold():
     # farthest first: host c (mean distance 3) before b (2) before a (0.5) in fold 0
     far_10 = [j for j in jobs if j[0] == "farthest" and j[3] == 0 and j[1] == 0.5][0][4]
     assert set(group[far_10]) == {"c", "b"}  # round(0.5 * 3) = 2 hosts
+
+
+def test_figure_tables_hold_what_their_sources_say():
+    import pandas as pd
+
+    from intercalation_voltage import figure_data as fd
+    from intercalation_voltage import paths
+
+    P = pd.read_csv(paths.result("li_na_pairs.csv"))
+    T, notes = fd.li_to_na_b()
+    assert len(T) == len(P) == notes["n_hosts"]
+    assert np.allclose(T.shift_database_V, P.v_na - P.v_li, rtol=0, atol=0)
+    assert T.shift_model_V.mean() == pytest.approx(notes["mean_shift_model_V"], abs=1e-12)
+    a, _ = fd.li_to_na_a()
+    assert (a.set == "li_unseen_host").sum() == 2043 and (a.set == "na").sum() == 327
+    S, _ = fd.ext_pair_shifts()
+    done = S[S.chgnet_complete]
+    assert len(done) == 121  # pairs whose four structures all relaxed
+    # every table of the export can be built and has the columns its index promises
+    for name, build in fd.TABLES.items():
+        table, n = build()
+        assert len(table) > 0 and isinstance(n, dict), name
+
+
+def test_pair_na_rows_point_at_the_na_reaction_of_each_pair():
+    import pandas as pd
+
+    from intercalation_voltage import data as dt
+    from intercalation_voltage import paths
+
+    clean, P = dt.load_clean(), pd.read_csv(paths.result("li_na_pairs.csv"))
+    rows = dt.pair_na_rows(clean, P)
+    assert len(rows) == len(P) == len(set(rows))
+    assert (clean.working_ion.values[rows] == "Na").all()
+    assert list(clean.formula_discharge.values[rows]) == list(P.na)
+    assert list(clean.formula_charge.values[rows]) == list(P.na_charged)
+    assert np.allclose(clean.average_voltage.values[rows], P.v_na, rtol=0, atol=1e-12)

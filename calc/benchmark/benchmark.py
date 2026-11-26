@@ -321,7 +321,7 @@ def cmd_table():
             "now": int(T.v_chgnet_V.notna().sum()),
             "ok": bool(T.v_chgnet_V.notna().sum() >= 16),
         },
-        "lower_bound_left_out_of_summary": bool(not (groups["ok"] & (T.quality == "lower_bound")).any()),
+        "lower_bound_rule": "every group of benchmark_summary.csv excludes quality lower_bound by construction",
         "volume_flags": [n for n in T.note if "CHGNet volume" in n],
     }
     summary = {

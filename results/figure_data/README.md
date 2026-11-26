@@ -1,0 +1,29 @@
+# Figure data
+
+The data behind every figure of the README and the tables of the extension analyses, one CSV per panel,
+full precision, units in the column names (V volts, A2 square angstroms, cm2_s cm² s⁻¹). `notes.json` holds
+the scalars a figure also shows (means, thresholds, fitted parameters, histogram bins). Written by
+`python scripts/export_figure_data.py` from `results/` and `calc/` with the same tables
+`intercalation_voltage/plotting.py` draws, so a figure can be redrawn in any style without recomputing.
+
+| File | Figure | Content | Rows | Columns |
+|---|---|---|---|---|
+| [li_to_na_a.csv](li_to_na_a.csv) | docs/figures/li_to_na.png, panel (a) | Predicted against database voltage: Li of unseen hosts (out-of-fold, group split) and every Na reaction. | 2370 | `set`, `v_database_V`, `v_predicted_V` |
+| [li_to_na_b.csv](li_to_na_b.csv) | docs/figures/li_to_na.png, panel (b) | The Na - Li shift of each matched host, in the database and with the Li-trained model's Na prediction. | 127 | `na_discharged`, `na_charged`, `li_discharged`, `v_na_database_V`, `v_li_database_V`, `v_na_model_V`, `shift_database_V`, `shift_model_V` |
+| [licoo2_voltage.csv](licoo2_voltage.csv) | docs/figures/licoo2_voltage.png | Average voltage of LixCoO2, 0 <= x <= 1, by method (CHGNet with the O1 CoO2 of the DFT rows). | 8 | `method`, `kind`, `voltage_V` |
+| [learning_curve.csv](learning_curve.csv) | docs/figures/learning_curve.png | MAE on held-out Na hosts against the number of Na reactions added to the Li data, and three reference lines. | 5 | `k_na_reactions_added`, `mae_mean_V`, `mae_sd_V` |
+| [distance_a.csv](distance_a.csv) | docs/figures/distance.png, panel (a) | Distance of each reaction to its 5 nearest Li training reactions (Li to its own training folds). | 2370 | `set`, `distance` |
+| [distance_b.csv](distance_b.csv) | docs/figures/distance.png, panel (b) | Mean absolute error in six distance bins of equal count, Li and Na pooled and Li alone. | 6 | `bin`, `distance_low`, `distance_high`, `n`, `share_na`, `mae_pooled_V`, `mae_li_V` |
+| [screening_a.csv](screening_a.csv) | docs/figures/screening.png, panel (a) | Share of the reactions at or above the target voltage found against the share of candidates checked. | 2372 | `set`, `share_checked`, `share_found` |
+| [screening_b.csv](screening_b.csv) | docs/figures/screening.png, panel (b) | MAE on the Li reactions with each transition metal: host held out against metal held out. | 11 | `element`, `n_reactions`, `mae_host_held_out_V`, `mae_metal_held_out_V` |
+| [li3n_diffusion_a.csv](li3n_diffusion_a.csv) | docs/figures/li3n_diffusion.png, panel (a) | Mean-squared displacement of Li at each temperature, mean of the runs. | 452 | `T_K`, `t_ps`, `msd_mean_A2` |
+| [li3n_diffusion_b.csv](li3n_diffusion_b.csv) | docs/figures/li3n_diffusion.png, panel (b) | D of each run and the mean and standard deviation at each temperature; the Arrhenius fit of the means. | 16 | `T_K`, `run`, `D_cm2_s`, `kind`, `D_sd_cm2_s` |
+| [ext_error_ranges.csv](ext_error_ranges.csv) | extension result (README tables) | Bootstrap 95 % intervals and per-fold MAE of the headline numbers. | 9 | `quantity`, `resample`, `value_V`, `ci_low_V`, `ci_high_V`, `fold_mean_V`, `fold_sd_V`, `n`, `n_hosts` |
+| [ext_model_scores.csv](ext_model_scores.csv) | extension result (README tables) | Five models: MAE on unseen Li hosts and on Na, mean error on Na, Na - Li shift of the matched hosts. | 5 | `model`, `mae_li_unseen_hosts_V`, `mae_na_V`, `bias_na_V`, `pair_shift_V` |
+| [ext_interval_coverage.csv](ext_interval_coverage.csv) | extension result (README tables) | Coverage and mean width of four 90 % prediction intervals, Li (unseen hosts) and Na, by warning light. | 24 | `method`, `split`, `flag_group`, `n`, `nominal`, `coverage`, `mean_width_V` |
+| [ext_pair_shifts.csv](ext_pair_shifts.csv) | extension result (README tables) | Na - Li shift of each matched host: database, CHGNet, Li-trained model, model with other Na hosts' data. | 127 | `pair`, `host_charged`, `li_discharged`, `na_discharged`, `chgnet_complete`, `shift_database_V`, `shift_chgnet_V`, `shift_model_li_only_V`, `shift_model_with_na_data_V`, `source` |
+| [ext_benchmark.csv](ext_benchmark.csv) | extension result (README tables) | Measured voltages against the 2019 labels, Materials Project energies, CHGNet and the model. | 23 | `id`, `material`, `ion`, `quality`, `v_exp_V`, `v_exp_low_V`, `v_exp_high_V`, `v_label_2019_V`, `v_mp_dft_energies_V`, `v_chgnet_V`, `v_model_V`, `flag`, `in_li_training`, `table` |
+| [ext_benchmark_pairs.csv](ext_benchmark_pairs.csv) | extension result (README tables) | Measured and computed Na - Li shifts of the two Li/Na pairs on one framework. | 3 | `pair`, `source`, `li`, `na`, `v_exp_li_V`, `v_exp_na_V`, `gap_exp_V`, `gap_mp_dft_V`, `gap_chgnet_V`, `gap_model_V`, `gap_mp_dft_energies_V` |
+| [ext_closed_loop.csv](ext_closed_loop.csv) | extension result (README tables) | The 12 Na candidates: prediction and GP interval before, CHGNet and DFT after. | 12 | `id`, `stratum`, `flag`, `na_discharge`, `formula_charge`, `n_atoms`, `pred_V`, `pred_gp_V`, `lo90_V`, `hi90_V`, `v_chgnet_V`, `v_dft_start_V`, `v_dft_V`, `dft_mode` |
+| [ext_na_fraction.csv](ext_na_fraction.csv) | extension result (README tables) | MAE on held-out Na hosts and the matched-host shift against the share of Na hosts added to the Li data. | 11 | `strategy`, `frac`, `n_runs`, `mae_mean_V`, `mae_sd_V`, `n_na_train_mean`, `pair_gap_mean_V`, `pair_gap_sd_V` |
+| [ext_chgnet_repeats.csv](ext_chgnet_repeats.csv) | extension result (README tables) | Na - Li shift of each matched host in the stored CHGNet run, in each repeat and with the lowest energies. | 127 | `pair`, `li_discharged`, `shift_database_V`, `shift_stored_V`, `shift_rep1_V`, `shift_rep2_V`, `shift_rep3_V`, `shift_lowest_V`, `spread_mV` |

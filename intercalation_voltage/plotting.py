@@ -1,23 +1,21 @@
-"""Figures of the README, drawn from results/*.json and calc/ outputs.
+"""Figures of the README, drawn from the tables of figure_data.py (which scripts/export_figure_data.py also writes to
+results/figure_data/ as CSV, so the same data can be redrawn elsewhere).
 
 Journal style of the author's other repositories: 14 cm wide, 300 dpi, white background, serif text (Liberation
 Serif, or the metrically identical Times New Roman) with STIX math, ticks inward on all four sides, framed legends;
 tick and legend text 9.5 pt, axis titles 10.5 pt. One colour per kind of tool in every figure and in the page.
 """
 
-import json
-
 import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
-import pandas as pd  # noqa: E402
 from matplotlib import font_manager  # noqa: E402
 from matplotlib.ticker import FixedLocator, FuncFormatter, NullLocator  # noqa: E402
 
+from . import figure_data as fd  # noqa: E402
 from . import paths  # noqa: E402
-from . import voltage as vt  # noqa: E402
 
 W_CM = 14.0
 FS, FS_LAB = 9.5, 10.5
@@ -83,62 +81,48 @@ def save(fig, name):
     plt.close(fig)
 
 
-def _json(name):
-    return json.loads(paths.result(name).read_text(encoding="utf-8"))
-
-
 def panel(ax, letter, title):
     ax.set_title(f"({letter}) {title}", loc="left")
 
 
 def li_to_na():
     """(a) Out-of-sample predictions against the database voltage; (b) the Na - Li shift of matched hosts."""
-    L, A = _json("learning.json"), np.load(paths.result("learning_arrays.npz"))
-    P = pd.read_csv(paths.result("li_na_pairs.csv"))
+    Ta, na_ = fd.li_to_na_a()
+    Tb, nb = fd.li_to_na_b()
+    li, na = Ta[Ta.set == "li_unseen_host"], Ta[Ta.set == "na"]
     fig, (a, b) = newfig(0.47, ncols=2)
     lim = (0, 6.2)
-    a.scatter(A["yl"], A["cv_pred_group"], s=4, lw=0, alpha=0.45, color=COLORS["li"], label="Li, unseen hosts")
-    a.scatter(A["y_na"], A["p_na"], s=7, lw=0, alpha=0.8, color=COLORS["na"], label="Na")
+    a.scatter(li.v_database_V, li.v_predicted_V, s=4, lw=0, alpha=0.45, color=COLORS["li"], label="Li, unseen hosts")
+    a.scatter(na.v_database_V, na.v_predicted_V, s=7, lw=0, alpha=0.8, color=COLORS["na"], label="Na")
     a.plot(lim, lim, color=INK, lw=0.8)
     a.set(xlim=lim, ylim=lim, aspect="equal", xlabel="database voltage (V)", ylabel="predicted voltage (V)")
     a.legend(loc="upper left", markerscale=2.5, handletextpad=0.2, borderpad=0.3)
-    a.text(
-        6.0, 0.2, f"MAE\nLi {L['li_cv']['group_mae']:.2f} V\nNa {L['li_to_na']['mae']:.2f} V", ha="right", va="bottom"
-    )
+    a.text(6.0, 0.2, f"MAE\nLi {na_['mae_li_V']:.2f} V\nNa {na_['mae_na_V']:.2f} V", ha="right", va="bottom")
     panel(a, "a", "Model trained on Li only")
-    bins = np.linspace(-2.0, 1.5, 36)
-    b.hist(P.v_na - P.v_li, bins=bins, color=INK, alpha=0.55, label="database")
-    b.hist(P.pred_na - P.v_li, bins=bins, histtype="step", lw=1.4, color=COLORS["na"], label="Li-trained model")
-    b.axvline(L["pairs"]["data_mean_vna_minus_vli"], color=INK, ls="--", lw=1)
-    b.axvline(L["pairs"]["pred_na_minus_data_li"], color=COLORS["na"], ls="--", lw=1)
+    bins = np.array(nb["histogram_bins_V"])
+    b.hist(Tb.shift_database_V, bins=bins, color=INK, alpha=0.55, label="database")
+    b.hist(Tb.shift_model_V, bins=bins, histtype="step", lw=1.4, color=COLORS["na"], label="Li-trained model")
+    b.axvline(nb["mean_shift_database_V"], color=INK, ls="--", lw=1)
+    b.axvline(nb["mean_shift_model_V"], color=COLORS["na"], ls="--", lw=1)
     b.set(xlabel=r"$V_\mathrm{Na} - V_\mathrm{Li}$, same host (V)", ylabel="hosts")
     b.set_ylim(0, b.get_ylim()[1] * 1.45)
     b.legend(loc="upper left")
-    panel(b, "b", f"{L['pairs']['n']} matched hosts")
+    panel(b, "b", f"{nb['n_hosts']} matched hosts")
     save(fig, "li_to_na.png")
 
 
 def licoo2_methods():
     """LiCoO2 average voltage (0 <= x <= 1) by method."""
-    V = vt.dft_voltages(vt.load_dft())
-    C = vt.load_chgnet()
-    lit = [("GGA [lit.]", 3.38), ("GGA+U [lit.]", 3.85), ("HSE06 [lit.]", 4.51)]
-    rows = [
-        ("PBE, GPAW", V["PBE|O1|base"], COLORS["dft"]),
-        ("PBE+U, GPAW", V["PBE+U|O1|base"], COLORS["dft"]),
-        ("PBE+U, GPAW, O3 CoO$_2$", V["PBE+U|O3|base"], COLORS["dft"]),
-        # CHGNet with the O1 CoO2 of the DFT rows, so that the bars differ only by the method and the cell
-        ("CHGNet, fixed lattice", C["fixed_lattice"]["V_Li_O1"], COLORS["chgnet"]),
-        ("CHGNet, free cell", C["cell_relaxed"]["V_Li_O1"], COLORS["chgnet"]),
-    ]
-    rows = [(n, v, COLORS["lit"]) for n, v in lit] + rows
+    T, notes = fd.licoo2_voltage()  # CHGNet with the O1 CoO2 of the DFT rows: the bars differ by method and cell only
+    kind_color = {"literature": COLORS["lit"], "gpaw": COLORS["dft"], "chgnet": COLORS["chgnet"]}
+    rows = [(r.method, r.voltage_V, kind_color[r.kind]) for r in T.itertuples()]
     fig, ax = newfig(0.5)
     y = np.arange(len(rows))[::-1]
     for yi, (_name, v, c) in zip(y, rows, strict=True):
         ax.barh(yi, v, color=c, height=0.62)
         ax.text(v + 0.03, yi, f"{v:.2f}", va="center")
-    ax.axvline(4.1, color=COLORS["exp"], ls="--", lw=1)
-    ax.text(4.12, y[0] + 0.45, "experiment", va="top")
+    ax.axvline(notes["experiment_V"], color=COLORS["exp"], ls="--", lw=1)
+    ax.text(notes["experiment_V"] + 0.02, y[0] + 0.45, "experiment", va="top")
     ax.set_yticks(y, [r[0] for r in rows])
     ax.tick_params(axis="y", which="both", left=False, right=False)
     ax.set(xlim=(3.0, 4.85), xlabel=r"average voltage of Li$_x$CoO$_2$, $0 \leq x \leq 1$ (V)")
@@ -146,13 +130,12 @@ def licoo2_methods():
 
 
 def learning_curve():
-    LC = _json("learning.json")["learning_curve"]
-    Lcv = _json("learning.json")["li_cv"]["group_mae"]
+    T, n = fd.learning_curve()
     fig, ax = newfig(0.5)
     ax.errorbar(
-        LC["k"],
-        LC["mae_mean"],
-        yerr=LC["mae_std"],
+        T.k_na_reactions_added,
+        T.mae_mean_V,
+        yerr=T.mae_sd_V,
         fmt="o-",
         color=COLORS["na"],
         capsize=3,
@@ -160,20 +143,20 @@ def learning_curve():
         label="Li + $k$ Na reactions",
     )
     ax.axhline(
-        LC["others_mae_mean"],
+        n["others_mae_V"],
         color=COLORS["others"],
         ls="--",
         lw=1.2,
-        label=f"all other ions, Na never the ion ({_json('learning.json')['others_to_na']['n_train']:,} reactions)",
+        label=f"all other ions, Na never the ion ({n['others_n_train']:,} reactions)",
     )
     ax.axhline(
-        LC["others_size_matched_mae_mean"],
+        n["others_size_matched_mae_V"],
         color=COLORS["others"],
         ls=":",
         lw=1.4,
-        label=f"other ions, subsampled to {LC['size_matched_n_train']:,} reactions",
+        label=f"other ions, subsampled to {n['size_matched_n_train']:,} reactions",
     )
-    ax.axhline(Lcv, color=COLORS["li"], ls="-.", lw=1, label="Li model on unseen Li hosts")
+    ax.axhline(n["li_unseen_hosts_mae_V"], color=COLORS["li"], ls="-.", lw=1, label="Li model on unseen Li hosts")
     ax.set(xlabel="Na reactions added to the 2,043 Li reactions, $k$", ylabel="MAE on held-out Na hosts (V)")
     ax.set_ylim(0.40, 0.75)
     ax.legend(loc="upper right")
@@ -181,23 +164,24 @@ def learning_curve():
 
 
 def distance():
-    D, A = _json("distance.json"), np.load(paths.result("distance_arrays.npz"))
+    Ta, na_ = fd.distance_a()
+    Tb, _ = fd.distance_b()
     fig, (a, b) = newfig(0.45, ncols=2)
-    bins = np.logspace(0, 2, 41)
-    a.hist(A["cv_dist"], bins=bins, color=COLORS["li"], alpha=0.65, label="Li, unseen hosts")
-    a.hist(A["d_na"], bins=bins, color=COLORS["na"], alpha=0.55, label="Na")
-    a.axvline(D["threshold"], color=INK, ls="--", lw=1)
+    bins = np.array(na_["histogram_bins"])
+    a.hist(Ta.distance[Ta.set == "li_unseen_host"], bins=bins, color=COLORS["li"], alpha=0.65, label="Li, unseen hosts")
+    a.hist(Ta.distance[Ta.set == "na"], bins=bins, color=COLORS["na"], alpha=0.55, label="Na")
+    a.axvline(na_["threshold"], color=INK, ls="--", lw=1)
     a.set(xscale="log", xlabel="distance to the 5 nearest Li reactions", ylabel="reactions")
     a.xaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:g}"))
     a.legend(loc="upper right")
     panel(a, "a", "Distance to the training data")
-    x = np.arange(len(D["bins"]))
-    b.plot(x, [q["mae"] for q in D["bins"]], "o-", color=INK, ms=4, label="Li and Na pooled")
-    b.plot(x, [q["mae_li"] for q in D["bins"]], "s--", color=COLORS["li"], ms=3.5, label="Li only")
+    x = np.arange(len(Tb))
+    b.plot(x, Tb.mae_pooled_V, "o-", color=INK, ms=4, label="Li and Na pooled")
+    b.plot(x, Tb.mae_li_V, "s--", color=COLORS["li"], ms=3.5, label="Li only")
     b.set_ylim(0.22, 0.74)
-    for xi, q in zip(x, D["bins"], strict=True):
-        b.text(xi, 0.245, f"{100 * q['frac_na']:.0f} %", ha="center", va="bottom", color=COLORS["na"])
-    b.set_xticks(x, [f"{q['d_lo']:.1f}–{q['d_hi']:.1f}" for q in D["bins"]], rotation=35, ha="right")
+    for xi, q in zip(x, Tb.itertuples(), strict=True):
+        b.text(xi, 0.245, f"{100 * q.share_na:.0f} %", ha="center", va="bottom", color=COLORS["na"])
+    b.set_xticks(x, [f"{q.distance_low:.1f}–{q.distance_high:.1f}" for q in Tb.itertuples()], rotation=35, ha="right")
     b.set(xlabel="distance bin (equal counts)", ylabel="mean absolute error (V)", xlim=(-0.7, len(x) - 0.4))
     b.legend(loc="upper left")
     panel(b, "b", "Error against distance")
@@ -206,11 +190,15 @@ def distance():
 
 def screening():
     """(a) Gain curve of a screen ranked by the model; (b) error with one transition metal left out of training."""
-    S, A = _json("screening.json"), np.load(paths.result("screening_arrays.npz"))
+    Ta, S = fd.screening_a()
+    Tb, _ = fd.screening_b()
     fig, (a, b) = newfig(0.45, ncols=2)
-    for key, arr, label in (("li", "gain_li", "Li, unseen hosts"), ("na", "gain_na", "Na, Li-trained model")):
-        g = A[arr]
-        a.plot(np.arange(len(g)) / (len(g) - 1), g, color=COLORS[key], label=label)
+    for key, set_, label in (
+        ("li", "li_unseen_host", "Li, unseen hosts"),
+        ("na", "na_li_model", "Na, Li-trained model"),
+    ):
+        g = Ta[Ta.set == set_]
+        a.plot(g.share_checked, g.share_found, color=COLORS[key], label=label)
     a.plot([0, 1], [0, 1], color=GRAY, lw=0.8, ls=":", label="random order")
     top = S["top_share"]
     a.axvline(top, color=INK, ls="--", lw=0.8)
@@ -223,12 +211,12 @@ def screening():
     )
     a.legend(loc="lower right")
     panel(a, "a", "Screening by predicted voltage")
-    rows = S["leave_element_out"]["elements"]
+    rows = list(Tb.itertuples())
     y = np.arange(len(rows))[::-1]
     for yi, r in zip(y, rows, strict=True):
-        b.plot([r["mae_group_split"], r["mae_left_out"]], [yi, yi], color=LIGHT, lw=2, zorder=1)
+        b.plot([r.mae_host_held_out_V, r.mae_metal_held_out_V], [yi, yi], color=LIGHT, lw=2, zorder=1)
     b.scatter(
-        [r["mae_group_split"] for r in rows],
+        [r.mae_host_held_out_V for r in rows],
         y,
         s=18,
         facecolor="white",
@@ -236,8 +224,8 @@ def screening():
         zorder=2,
         label="host held out",
     )
-    b.scatter([r["mae_left_out"] for r in rows], y, s=18, color=COLORS["li"], zorder=3, label="metal held out")
-    b.set_yticks(y, [f"{r['element']} ({r['n']})" for r in rows])
+    b.scatter([r.mae_metal_held_out_V for r in rows], y, s=18, color=COLORS["li"], zorder=3, label="metal held out")
+    b.set_yticks(y, [f"{r.element} ({r.n_reactions})" for r in rows])
     b.tick_params(axis="y", which="both", left=False, right=False)
     # an empty band below the metals holds the legend
     b.set(xlabel="mean absolute error (V)", xlim=(0.2, 0.75), ylim=(-2.5, len(rows) - 0.4))
@@ -247,35 +235,35 @@ def screening():
 
 
 def diffusion():
-    R = _json("diffusion.json")
-    pooled = R["all_runs"]
-    temps = pooled["temperatures"]
+    Ta, _ = fd.diffusion_a()
+    Tb, arr = fd.diffusion_b()
     shades = {500: "#f2b48a", 600: "#eb8a4f", 700: "#d0581f", 800: "#8c3510"}
     fig, (a, b) = newfig(0.45, ncols=2)
-    for t in temps:
-        curves = [json.loads((paths.CALC / "md" / "runs" / n / "analysis.json").read_text()) for n in t["runs"]]
-        m = np.mean([c["msd_A2"] for c in curves], axis=0)
-        a.plot(curves[0]["t_ps"], m, color=shades[int(t["T"])], label=f"{int(t['T'])} K")
+    for T in sorted(Ta.T_K.unique()):
+        m = Ta[Ta.T_K == T]
+        a.plot(m.t_ps, m.msd_mean_A2, color=shades[T], label=f"{T} K")
     a.set(xlabel="time lag (ps)", ylabel=r"Li mean-squared displacement (Å$^2$)", xlim=(0, None), ylim=(0, None))
     a.legend(loc="upper left")
     panel(a, "a", "MSD, mean of the runs")
-    arr = pooled["arrhenius"]
-    for t in temps:
-        x = 1000 / t["T"]
-        b.plot([x] * t["n_runs"], np.array(t["D_each_cm2_s"]) * 1e5, "o", ms=3, mfc="none", color=shades[int(t["T"])])
+    for T in sorted(Tb.T_K.unique()):
+        x = 1000 / T
+        runs, mean = Tb[(Tb.T_K == T) & (Tb.kind == "run")], Tb[(Tb.T_K == T) & (Tb.kind == "mean")].iloc[0]
+        b.plot([x] * len(runs), runs.D_cm2_s.values * 1e5, "o", ms=3, mfc="none", color=shades[T])
         b.errorbar(
             x,
-            t["D_cm2_s"] * 1e5,
-            yerr=(t["D_sd_cm2_s"] or 0) * 1e5,
+            mean.D_cm2_s * 1e5,
+            yerr=(mean.D_sd_cm2_s if mean.D_sd_cm2_s == mean.D_sd_cm2_s else 0) * 1e5,
             fmt="s",
             ms=5,
             capsize=3,
-            color=shades[int(t["T"])],
+            color=shades[T],
             mec=INK,
             mew=0.6,
         )
     xx = np.linspace(1000 / 820, 1000 / 480, 50)
-    b.plot(xx, np.exp(arr["lnD0"] - arr["Ea_eV"] / (8.617333262e-5 * 1000 / xx)) * 1e5, color=INK, lw=1, ls="--")
+    b.plot(
+        xx, np.exp(arr["lnD0_cm2_s"] - arr["Ea_eV"] / (arr["k_B_eV_per_K"] * 1000 / xx)) * 1e5, color=INK, lw=1, ls="--"
+    )
     b.set(yscale="log", xlabel="1000 / T (K$^{-1}$)", ylabel=r"$D$ (10$^{-5}$ cm$^2$ s$^{-1}$)", ylim=(0.45, 3.4))
     b.yaxis.set_major_locator(FixedLocator([0.5, 1, 2, 3]))
     b.yaxis.set_minor_locator(NullLocator())

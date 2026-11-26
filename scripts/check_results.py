@@ -29,6 +29,9 @@ FILES = [
     "results/benchmark/benchmark_supplement.csv",
     "results/benchmark/pairs_exp.csv",
     "results/closed_loop/closed_loop.csv",
+    "results/chgnet_repeats/structures.csv",
+    "results/chgnet_repeats/pairs.csv",
+    *sorted(f"results/figure_data/{p.name}" for p in (paths.RESULTS / "figure_data").glob("*.csv")),
 ]
 
 

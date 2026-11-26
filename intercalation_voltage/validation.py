@@ -348,15 +348,18 @@ def extension_checks():
         s_ = BC[(BC.quality == "ok") & BC[col].notna()]
         bench_worst = max(bench_worst, abs(float((s_[col] - s_.v_exp_V).abs().mean()) - BS.loc[(meth, "ok"), "mae_V"]))
     l01 = BC.set_index("id").loc["L01"]
+    web = _json(paths.result("web_check.json"))
+    web_licoo2 = next(c["pred"] for c in web if (c["discharged"], c["charged"], c["ion"]) == ("LiCoO2", "CoO2", "Li"))
     CS = _json(R / "closed_loop" / "summary.json")
     CL = pd.read_csv(R / "closed_loop" / "closed_loop.csv")
     NF = _json(R / "na_fraction" / "summary.json")
+    RP = _json(R / "chgnet_repeats" / "summary.json")
     NS = pd.read_csv(R / "na_fraction" / "na_fraction_summary.csv").set_index(["strategy", "frac"])
     return [
         row(
             "Extensions",
             "error ranges: point estimates equal the stored headline numbers (worst |diff|, V)",
-            worst_point,
+            round(worst_point, 12),  # rounding noise of another platform must not change VALIDATION.md
             0,
             1e-12,
             "results/uncertainty/uncertainty.csv against learning.json (no model refitted)",
@@ -372,7 +375,7 @@ def extension_checks():
         row(
             "Extensions",
             "model comparison: its boosted trees reproduce learning.json (worst |diff|, V)",
-            gbr_worst,
+            round(gbr_worst, 12),
             0,
             1e-12,
             "same folds, same model: Li group split, Li -> Na, matched-pair shift",
@@ -413,7 +416,7 @@ def extension_checks():
         row(
             "Extensions",
             "benchmark: MAE of each method over the quality-ok rows recomputed from the row table (worst |diff|, V)",
-            bench_worst,
+            round(bench_worst, 12),
             0,
             1e-12,
             f"benchmark_calc.csv against benchmark_summary.csv; the lower bound (N08) has quality lower_bound; {n_ok} "
@@ -429,11 +432,11 @@ def extension_checks():
         ),
         row(
             "Extensions",
-            "benchmark: L01 LiCoO2 from the model equals the page's prediction (V)",
-            float(l01.v_model_V),
-            3.50,
-            0.005,
-            "same model and features as the page",
+            "benchmark: L01 LiCoO2 from the model against the page's check case LiCoO2 -> CoO2 (|diff|, V)",
+            round(abs(float(l01.v_model_V) - web_licoo2), 12),
+            0,
+            1e-9,
+            f"results/web_check.json, {web_licoo2:.2f} V; benchmark.py fits the model again",
         ),
         row(
             "Extensions",
@@ -464,13 +467,26 @@ def extension_checks():
         row(
             "Extensions",
             "Na fraction: frac = 0 reproduces the Li -> Na error and the pair shift of learning.json (worst |diff|, V)",
-            max(
-                abs(NS.loc[("random", 0.0), "mae_mean_V"] - L["li_to_na"]["mae"]),
-                abs(NS.loc[("random", 0.0), "pair_gap_mean_V"] - L["pairs"]["pred_na_minus_data_li"]),
+            round(
+                max(
+                    abs(NS.loc[("random", 0.0), "mae_mean_V"] - L["li_to_na"]["mae"]),
+                    abs(NS.loc[("random", 0.0), "pair_gap_mean_V"] - L["pairs"]["pred_na_minus_data_li"]),
+                ),
+                12,
             ),
             0,
             1e-12,
             "Li-only training set, Na folds by host",
+        ),
+        row(
+            "Extensions",
+            "CHGNet repeats: range of the mean Na - Li shift over the stored run and the repeats (mV)",
+            RP["mean_shift_range_over_runs_mV"],
+            0,
+            0,
+            f"calc/chgnet_repeats, {len(RP['runs']) - 1} repeats on the GPU; largest change of one host "
+            f"{RP['pair_shift_spread']['max_mV']:.0f} mV ({RP['pair_shift_spread']['max_pair']}, two minima)",
+            info=True,
         ),
         row(
             "Extensions",

@@ -105,7 +105,16 @@ def load_records(path, s):
     return {"settings": s, "settings_key": settings_key(s), "records": {}}
 
 
-def save_records(path, d):
+def save_records(path, d, tries=20):
+    """Write through a temporary file and rename it over the old one. On Windows the rename fails while another
+    process has the file open (a reader, an antivirus scan): retry for a few seconds instead of losing the run."""
     tmp = path.with_suffix(".tmp")
     tmp.write_text(json.dumps(d, indent=1), encoding="utf-8", newline="\n")
-    tmp.replace(path)
+    for k in range(tries):
+        try:
+            tmp.replace(path)
+            return
+        except PermissionError:
+            if k == tries - 1:
+                raise
+            time.sleep(0.25)

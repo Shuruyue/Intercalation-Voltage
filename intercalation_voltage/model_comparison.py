@@ -222,12 +222,8 @@ def scores(y, p):
 
 def pair_rows(S):
     """Feature-matrix rows of the Na reaction of each of the 127 matched pairs, in the order of li_na_pairs.csv."""
-    clean = dt.load_clean()
     P = pd.read_csv(ln.LI_NA_PAIRS_CSV)
-    na_rows = clean.index[clean.working_ion == "Na"]
-    key = {(clean.formula_charge[i], clean.formula_discharge[i]): i for i in na_rows}
-    rows = np.array([key[(c, d)] for c, d in zip(P.na_charged, P.na, strict=True)])
-    return P, rows
+    return P, dt.pair_na_rows(dt.load_clean(), P)
 
 
 def run(force=False, verbose=True):

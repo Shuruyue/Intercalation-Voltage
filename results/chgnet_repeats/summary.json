@@ -1,0 +1,147 @@
+{
+ "what": "CHGNet run to run: stored relaxations against repeats with the same code, settings and structures",
+ "runs": [
+  "stored",
+  "rep1",
+  "rep2",
+  "rep3"
+ ],
+ "settings": {
+  "fmax_eV_per_A": 0.02,
+  "max_steps": 1000,
+  "relax_cell": true,
+  "optimizer": "FIRE",
+  "ase_filter": "FrechetCellFilter"
+ },
+ "structures": {
+  "benchmark": {
+   "n_structures": 34,
+   "spread_median_meV": 0.011444091796875,
+   "n_spread_above_1_meV": 1,
+   "n_spread_above_10_meV": 0,
+   "n_stored_above_lowest_by_1_meV": 1,
+   "max_stored_above_lowest_meV": 1.220703125
+  },
+  "closed_loop": {
+   "n_structures": 24,
+   "spread_median_meV": 0.030517578125,
+   "n_spread_above_1_meV": 3,
+   "n_spread_above_10_meV": 0,
+   "n_stored_above_lowest_by_1_meV": 2,
+   "max_stored_above_lowest_meV": 1.5411376953125
+  },
+  "pairs_chgnet": {
+   "n_structures": 431,
+   "spread_median_meV": 0.0152587890625,
+   "n_spread_above_1_meV": 24,
+   "n_spread_above_10_meV": 2,
+   "n_stored_above_lowest_by_1_meV": 9,
+   "max_stored_above_lowest_meV": 7.781982421875
+  }
+ },
+ "pair_shift_spread": {
+  "n_pairs": 121,
+  "median_mV": 0.030279159545898438,
+  "n_above_1_mV": 6,
+  "n_above_10_mV": 1,
+  "max_mV": 83.67919921875,
+  "max_pair": "LiV5O10"
+ },
+ "pairs_by_run": {
+  "stored": {
+   "n_complete": 121,
+   "mean_shift_V": -0.24327201006935756,
+   "mean_shift_database_V": -0.22203721024678594,
+   "mae_vs_database_V": 0.15275177024532627,
+   "spearman": 0.7144289391681342
+  },
+  "rep1": {
+   "n_complete": 121,
+   "mean_shift_V": -0.24254054022667274,
+   "mean_shift_database_V": -0.22203721024678594,
+   "mae_vs_database_V": 0.15203527019948684,
+   "spearman": 0.7146592602628368
+  },
+  "rep2": {
+   "n_complete": 121,
+   "mean_shift_V": -0.24330741413368667,
+   "mean_shift_database_V": -0.22203721024678594,
+   "mae_vs_database_V": 0.15276541407144223,
+   "spearman": 0.7144289391681342
+  },
+  "rep3": {
+   "n_complete": 121,
+   "mean_shift_V": -0.24327126317772985,
+   "mean_shift_database_V": -0.22203721024678594,
+   "mae_vs_database_V": 0.15278922111892626,
+   "spearman": 0.7145170031161088
+  },
+  "lowest": {
+   "n_complete": 121,
+   "mean_shift_V": -0.24329076128557695,
+   "mean_shift_database_V": -0.22203721024678594,
+   "mae_vs_database_V": 0.15279810007639621,
+   "spearman": 0.7144289391681342
+  }
+ },
+ "n_pairs_complete_in_every_run": 121,
+ "pairs_by_run_common": {
+  "stored": {
+   "n_complete": 121,
+   "mean_shift_V": -0.24327201006935756,
+   "mean_shift_database_V": -0.22203721024678594,
+   "mae_vs_database_V": 0.15275177024532627,
+   "spearman": 0.7144289391681342
+  },
+  "rep1": {
+   "n_complete": 121,
+   "mean_shift_V": -0.24254054022667274,
+   "mean_shift_database_V": -0.22203721024678594,
+   "mae_vs_database_V": 0.15203527019948684,
+   "spearman": 0.7146592602628368
+  },
+  "rep2": {
+   "n_complete": 121,
+   "mean_shift_V": -0.24330741413368667,
+   "mean_shift_database_V": -0.22203721024678594,
+   "mae_vs_database_V": 0.15276541407144223,
+   "spearman": 0.7144289391681342
+  },
+  "rep3": {
+   "n_complete": 121,
+   "mean_shift_V": -0.24327126317772985,
+   "mean_shift_database_V": -0.22203721024678594,
+   "mae_vs_database_V": 0.15278922111892626,
+   "spearman": 0.7145170031161088
+  },
+  "lowest": {
+   "n_complete": 121,
+   "mean_shift_V": -0.24329076128557695,
+   "mean_shift_database_V": -0.22203721024678594,
+   "mae_vs_database_V": 0.15279810007639621,
+   "spearman": 0.7144289391681342
+  }
+ },
+ "mean_shift_range_over_runs_mV": 0.7668739070139374,
+ "benchmark_max_spread_mV": 0.21107991535984638,
+ "closed_loop_max_spread_mV": 1.469691594442324,
+ "commit": {
+  "head": "fe7a3baec03cb4f8787208bbb37f697b52904cfb",
+  "uncommitted_code_changes": [
+   ".github/workflows/ci.yml",
+   "calc/benchmark/benchmark.py",
+   "intercalation_voltage/chgnet_relax.py",
+   "intercalation_voltage/data.py",
+   "intercalation_voltage/figure_data.py",
+   "intercalation_voltage/model_comparison.py",
+   "intercalation_voltage/na_fraction.py",
+   "intercalation_voltage/plotting.py",
+   "intercalation_voltage/summary.py",
+   "intercalation_voltage/validation.py",
+   "scripts/check_results.py",
+   "scripts/export_figure_data.py",
+   "tests/test_extensions.py"
+  ]
+ },
+ "finished_utc": "2026-11-26T21:00:49+00:00"
+}
