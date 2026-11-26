@@ -28,20 +28,26 @@ def versions(chgnet_model=None, gpaw=None):
     return out
 
 
+CODE = (".py", ".sh", ".yml", ".toml", ".txt")  # code, workflows and the pinned environment
+
+
 def commit():
-    """HEAD of the repository and whether the working tree had uncommitted changes."""
+    """HEAD of the repository and the files of code that differed from it when the result was written.
+
+    Only code counts: results and energies written by the steps of a run change the working tree as it goes, and
+    would otherwise mark every later step of a clean run as uncommitted.
+    """
     try:
         head = subprocess.run(
             ["git", "-C", str(paths.ROOT), "rev-parse", "HEAD"], capture_output=True, text=True, check=True
         ).stdout.strip()
-        dirty = bool(
-            subprocess.run(
-                ["git", "-C", str(paths.ROOT), "status", "--porcelain"], capture_output=True, text=True, check=True
-            ).stdout.strip()
-        )
+        status = subprocess.run(
+            ["git", "-C", str(paths.ROOT), "status", "--porcelain"], capture_output=True, text=True, check=True
+        ).stdout
     except (OSError, subprocess.CalledProcessError):
-        return {"head": None, "uncommitted_changes": None}
-    return {"head": head, "uncommitted_changes": dirty}
+        return {"head": None, "uncommitted_code_changes": None}
+    changed = sorted(line[3:].strip('"') for line in status.splitlines() if line[3:].strip('"').endswith(CODE))
+    return {"head": head, "uncommitted_code_changes": changed}
 
 
 def now():
