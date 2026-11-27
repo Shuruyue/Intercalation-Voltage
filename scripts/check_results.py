@@ -3,8 +3,12 @@
 CI regenerates the tables that need no long calculation (the error ranges and the table steps of the pair, benchmark
 and closed-loop calculations, which read the stored CHGNet and GPAW energies) and runs this script, so a change of
 code that moves a published number fails the job. Numeric columns must agree within --atol (default 1e-9; another
-platform's last-bit rounding stays far below it), every other column exactly. summary.json files are not compared:
-they carry the commit and the time of the run.
+platform's last-bit rounding stays far below it), every other column exactly. Distances to the training data are the
+exception: the nearest-neighbour search sums squared differences of 238 standardized features in an order that depends
+on the platform's linear algebra, which moves them by up to a few 1e-8 (seen between Windows desktop and the CI
+runners), so they are compared within DIST_ATOL = 1e-6, the tolerance of the page's own distance test; the light they
+give (red/green) must still match exactly. summary.json files are not compared: they carry the commit and the time
+of the run.
 
 Usage: python scripts/check_results.py [--atol A] [files ...]   (default: the files listed below)
 """
@@ -33,6 +37,8 @@ FILES = [
     "results/chgnet_repeats/pairs.csv",
     *sorted(f"results/figure_data/{p.name}" for p in (paths.RESULTS / "figure_data").glob("*.csv")),
 ]
+DIST_COLUMNS = {"dist", "distance", "distance_low", "distance_high"}  # distance to the Li training data
+DIST_ATOL = 1e-6
 
 
 def committed(path):
@@ -55,9 +61,10 @@ def compare(path, atol):
         if a.isna().ne(b.isna()).any():
             bad.append(f"{path}:{c}: missing values differ")
         elif a.dtype.kind in "fi" and b.dtype.kind in "fi":
+            tol = max(atol, DIST_ATOL) if c in DIST_COLUMNS else atol
             d = np.abs(a.astype(float) - b.astype(float)).max()
-            if d > atol:
-                bad.append(f"{path}:{c}: max |diff| {d:.3g} > {atol:g}")
+            if d > tol:
+                bad.append(f"{path}:{c}: max |diff| {d:.3g} > {tol:g}")
         elif not (a.astype(str) == b.astype(str)).all():
             bad.append(f"{path}:{c}: values differ")
     return bad
