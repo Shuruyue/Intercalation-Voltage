@@ -32,6 +32,19 @@ def test_insertion_voltage_refuses_different_hosts():
         cr.insertion_voltage(-1.0, Composition("LiCoO2"), -1.0, Composition("NiO2"), -1.0, "Li")
 
 
+def test_a_stored_speed_is_kept_unless_measured_again(tmp_path):
+    """The README quotes a wall-clock time; a rerun under load must not replace it (2.3 ms became 10.8 ms on
+    2026-12-02)."""
+    from intercalation_voltage import learning as ln
+
+    f = tmp_path / "learning.json"
+    f.write_text('{"speed": {"seconds_per_reaction": 0.0023}}', encoding="utf-8")
+    measured = {"seconds_per_reaction": 0.0108}
+    assert ln.speed_block(f, lambda: measured) == {"seconds_per_reaction": 0.0023}
+    assert ln.speed_block(f, lambda: measured, again=True) == measured
+    assert ln.speed_block(tmp_path / "none.json", lambda: measured) == measured
+
+
 def test_conformal_quantile_is_the_ceil_rank():
     r = np.arange(1, 20)  # 19 residuals: ceil(0.9 * 20) = 18th smallest
     assert mc.conformal_q(r) == 18.0

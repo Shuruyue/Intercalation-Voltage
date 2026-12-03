@@ -35,7 +35,7 @@ Every number below is computed by `intercalation_voltage/summary.py` from `resul
 ```bash
 git clone https://github.com/Shuruyue/Intercalation-Voltage.git
 cd Intercalation-Voltage
-pip install -r requirements-lock.txt   # the exact versions behind the results
+pip install -r requirements-lock.txt   # the exact versions behind the results (Python 3.12; on 3.11 skip it)
 pip install -e ".[dev]"                # add ",md" for CHGNet; GPAW needs Linux or WSL: environment-dft.yml
 python scripts/prep_data.py            # clean the snapshot, build data/features.npz (< 1 min)
 ```
@@ -72,7 +72,7 @@ Run from the repository root. Times are for one desktop (Intel Core i5-13400, NV
 | Step | Command | Time |
 |---|---|---|
 | Cleaning and features | `python scripts/prep_data.py` | < 1 min |
-| Machine-learning experiments, the distance check and the screening | `python scripts/run_ml.py` | ~25 min, one core |
+| Machine-learning experiments, the distance check and the screening | `python scripts/run_ml.py` (the model's speed, a wall-clock time, is kept from the first run; `--time` measures it again on an idle machine) | ~25 min, one core |
 | Model and check cases for the page, the page | `python scripts/export_web_model.py`, `python scripts/build_web_page.py` | ~1 min |
 | DFT, 11 runs (Linux or WSL, `environment-dft.yml`) | in `calc/dft/output`: `python ../dft_voltage.py <tag> <U> [650 2]` | 0.04–5.2 min each with 4 threads |
 | CHGNet voltages | `python calc/chgnet/chgnet_voltage.py` | ~3 min on the CPU |
@@ -173,7 +173,7 @@ A stricter split holds out every reaction that contains one transition metal, so
 
 ### Error ranges and prediction intervals
 
-An error range here is a bootstrap interval: the test reactions are drawn again with replacement 2,000 times and the 2.5th and 97.5th percentiles of the recomputed mean are reported (Efron 1979); for the group split whole host systems are drawn, because reactions on one host are not independent. A 90 % prediction interval should contain the true value for 90 % of new reactions; its coverage is the share that it does. Split conformal prediction takes the interval half-width from held-out residuals, the $\lceil 0.9(n+1) \rceil$-th smallest of $n$ (Lei et al. 2018); the other intervals come from the spread of the random forest's trees, from boosted trees fitted to the 5th and 95th percentiles, and from the predictive standard deviation of a Gaussian process.
+An error range here is a bootstrap interval: the test reactions are drawn again with replacement 2,000 times and the 2.5th and 97.5th percentiles of the recomputed mean are reported (Efron 1979); for the group split whole host systems are drawn, because reactions on one host are not independent. A 90 % prediction interval should contain the true value for 90 % of new reactions; its coverage is the share that it does. The conformal interval takes its half-width from held-out residuals: within each training fold, a 4-fold split by host system gives every reaction a residual from a model that did not see it, and the half-width is the $\lceil 0.9(n+1) \rceil$-th smallest of the $n$ absolute residuals, the rule of split conformal prediction (Lei et al. 2018). It is then placed around the model fitted to the whole training fold, which split conformal does not do: this is the cross-validation interval of Barber et al. (2021), without the finite-sample guarantee of split conformal, so its coverage is measured, not assumed. The other intervals come from the spread of the random forest's trees, from boosted trees fitted to the 5th and 95th percentiles, and from the predictive standard deviation of a Gaussian process.
 
 ### Diffusion from molecular dynamics
 
@@ -285,7 +285,7 @@ Drawn again 2,000 times, the lithium error on unseen hosts is 0.44 V (0.41–0.4
 
 *Mean absolute errors (V) of five models on the same 266 features and folds; the database shift is −0.21 V.*
 
-Every model does worse on sodium than on unseen lithium hosts, so the drop is not a property of trees; the forest and the boosted trees are best on both. The linear model extrapolates worst, and the Gaussian process falls back to its mean far from the data, which keeps its mean error small and its absolute error large. Of four 90 % prediction intervals on unseen lithium hosts, the forest's spread covers 0.89, split conformal 0.91, the Gaussian process 0.90 and quantile boosting 0.82. On sodium the conformal interval falls to 0.83 and quantile boosting to 0.75; the forest's spread keeps 0.90 at a mean width of 2.3 V, and the Gaussian process covers 1.00 only by widening to 6.5 V, which says no more than that it does not know.
+Every model does worse on sodium than on unseen lithium hosts, so the drop is not a property of trees; the forest and the boosted trees are best on both. The linear model extrapolates worst, and the Gaussian process falls back to its mean far from the data, which keeps its mean error small and its absolute error large. Of four 90 % prediction intervals on unseen lithium hosts, the forest's spread covers 0.89, the conformal interval 0.91, the Gaussian process 0.90 and quantile boosting 0.82. On sodium the conformal interval falls to 0.83 and quantile boosting to 0.75; the forest's spread keeps 0.90 at a mean width of 2.3 V, and the Gaussian process covers 1.00 only by widening to 6.5 V, which says no more than that it does not know.
 
 ### Structure, or sodium data?
 
@@ -404,6 +404,7 @@ Unit tests (`pytest`) check the pieces separately: the starting structures (Co�
 21. B. Deng et al., *npj Comput. Mater.* **11**, 9 (2025). [doi:10.1038/s41524-024-01500-6](https://doi.org/10.1038/s41524-024-01500-6) — systematic softening of universal machine-learned potentials.
 22. B. Efron, *Ann. Stat.* **7**, 1 (1979). [doi:10.1214/aos/1176344552](https://doi.org/10.1214/aos/1176344552) — the bootstrap.
 23. J. Lei, M. G'Sell, A. Rinaldo, R. J. Tibshirani, L. Wasserman, *J. Am. Stat. Assoc.* **113**, 1094 (2018). [doi:10.1080/01621459.2017.1307116](https://doi.org/10.1080/01621459.2017.1307116) — split conformal prediction.
+24. R. F. Barber, E. J. Candès, A. Ramdas, R. J. Tibshirani, *Ann. Stat.* **49**, 486 (2021). [doi:10.1214/20-AOS1965](https://doi.org/10.1214/20-AOS1965) — cross-validation and jackknife+ prediction intervals.
 
 ## License
 

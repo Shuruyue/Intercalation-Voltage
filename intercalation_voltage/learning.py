@@ -14,6 +14,7 @@
 
 import json
 import time
+from pathlib import Path
 
 import numpy as np
 import pandas as pd
@@ -110,7 +111,23 @@ def matched_pairs(clean, p_in, p_oof_li):
     return pd.DataFrame(rows)
 
 
-def run(out_json=LEARNING_JSON, arrays_npz=LEARNING_ARRAYS_NPZ, pairs_csv=LI_NA_PAIRS_CSV, verbose=True):
+def speed_block(out_json, measure, again=False):
+    """The model's speed stored in `out_json`, or a new measurement (`measure()`) when asked or when none is stored.
+
+    A wall-clock time is a measurement of one machine at one moment, not a result a rerun can reproduce: rerun while
+    other jobs ran, the 2.3 ms per reaction of the README came out as 10.8 ms and the README check failed (review of
+    2026-12-02). So it is measured once on an idle machine and kept; `scripts/run_ml.py --time` measures it again."""
+    path = Path(out_json)
+    if not again and path.exists():
+        stored = json.loads(path.read_text(encoding="utf-8")).get("speed")
+        if stored:
+            return stored
+    return measure()
+
+
+def run(
+    out_json=LEARNING_JSON, arrays_npz=LEARNING_ARRAYS_NPZ, pairs_csv=LI_NA_PAIRS_CSV, verbose=True, time_speed=False
+):
     d, clean = dt.load(), dt.load_clean()
     X, y, ion, group, names = d["X"], d["y"], d["ion"], d["group"], d["names"]
     li, na = ion == "Li", ion == "Na"
@@ -224,22 +241,25 @@ def run(out_json=LEARNING_JSON, arrays_npz=LEARNING_ARRAYS_NPZ, pairs_csv=LI_NA_
     }
 
     # 6. speed (machine dependent) and the toy
-    Xbig = np.repeat(X[na], 40, axis=0)[:10000]
-    t0 = time.time()
-    m_li.predict(Xbig)
-    t_pred = (time.time() - t0) / len(Xbig)
-    rx = list(zip(clean.formula_discharge[:200], clean.formula_charge[:200], strict=True))
-    t0 = time.time()
-    for fd, fc in rx:
-        ft.magpie_vector(fd)
-        ft.magpie_vector(fc)
-    t_feat = (time.time() - t0) / len(rx)
-    out["speed"] = {
-        "predict_seconds_per_reaction": t_pred,
-        "featurize_seconds_per_reaction": t_feat,
-        "seconds_per_reaction": t_pred + t_feat,
-        "note": "two compositions featurized per reaction",
-    }
+    def measure():
+        Xbig = np.repeat(X[na], 40, axis=0)[:10000]
+        t0 = time.time()
+        m_li.predict(Xbig)
+        t_pred = (time.time() - t0) / len(Xbig)
+        rx = list(zip(clean.formula_discharge[:200], clean.formula_charge[:200], strict=True))
+        t0 = time.time()
+        for fd, fc in rx:
+            ft.magpie_vector(fd)
+            ft.magpie_vector(fc)
+        t_feat = (time.time() - t0) / len(rx)
+        return {
+            "predict_seconds_per_reaction": t_pred,
+            "featurize_seconds_per_reaction": t_feat,
+            "seconds_per_reaction": t_pred + t_feat,
+            "note": "two compositions featurized per reaction",
+        }
+
+    out["speed"] = speed_block(out_json, measure, again=time_speed)
     xt = np.linspace(0, 1, 50)[:, None]
     toy = model().fit(xt, 2 * xt.ravel())
     xq = np.linspace(0, 2, 81)[:, None]

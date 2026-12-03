@@ -36,7 +36,7 @@ every check on each push and fails if this file is out of date.
 | 27 | Extensions | error ranges: point estimates equal the stored headline numbers (worst |diff|, V) | 0 | 0 | 1e-12 | PASS | results/uncertainty/uncertainty.csv against learning.json (no model refitted) |
 | 28 | Extensions | error ranges: 95 % intervals that contain their point estimate (of 9) | 9 | 9 | 0 | PASS | bootstrap, 2,000 resamples; the grouped Li test resampled by host |
 | 29 | Extensions | model comparison: its boosted trees reproduce learning.json (worst |diff|, V) | 0 | 0 | 1e-12 | PASS | same folds, same model: Li group split, Li -> Na, matched-pair shift |
-| 30 | Extensions | grouped split-conformal coverage of Li (nominal 0.90) | 0.9114 | 0.9 | 0.02 | PASS | inner GroupKFold(4) quantile, applied to the outer folds; on Na it is 0.83 |
+| 30 | Extensions | grouped cross-validation conformal coverage of Li (nominal 0.90) | 0.9114 | 0.9 | 0.02 | PASS | inner GroupKFold(4) quantile, applied to the outer folds; on Na it is 0.83 |
 | 31 | Extensions | CHGNet pairs: LiCoO2 trial from Materials Project structures against the main CHGNet result (V) | 3.448 | 3.448 | 0.01 | PASS | calc/pairs_chgnet (FIRE, fmax 0.02) against calc/chgnet/chgnet_voltage.json |
 | 32 | Extensions | CHGNet pairs: Li and Na metal energies against calc/chgnet (worst |diff|, eV/atom) | 9.537e-07 | 0 | 1e-05 | PASS | the same bcc metals relaxed by two scripts |
 | 33 | Extensions | CHGNet pairs: matched hosts with all four structures converged (of 127) | 121 | 127 | 17 | PASS | at most 1,000 FIRE steps; at least 110 required before the run |

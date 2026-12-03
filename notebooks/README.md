@@ -1,9 +1,10 @@
 # Notebooks
 
 Each notebook recomputes one step of the analysis from this repository and ends with checks that fail when a
-number no longer matches the published value. They run on Google Colab (the first code cell clones the
-repository and installs the pinned packages) and from a local checkout. Written by
-`scripts/build_notebooks.py`.
+number no longer matches the published value. They are written for Google Colab (the first code cell clones
+the repository and installs the pinned packages) and run from a local checkout. They have not been run on
+Colab itself yet: on 2026-12-03 all six passed their checks in a fresh Python 3.12 environment with only the
+setup cell's pins installed (numpy 2.5.5, torch 2.15 on the CPU). Written by `scripts/build_notebooks.py`.
 
 | Order | Notebook | What it recomputes |
 | --- | --- | --- |

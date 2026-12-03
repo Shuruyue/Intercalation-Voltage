@@ -382,7 +382,7 @@ def extension_checks():
         ),
         row(
             "Extensions",
-            "grouped split-conformal coverage of Li (nominal 0.90)",
+            "grouped cross-validation conformal coverage of Li (nominal 0.90)",
             conf_li,
             0.90,
             0.02,

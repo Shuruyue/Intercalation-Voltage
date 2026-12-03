@@ -5,9 +5,13 @@ Five models on the same 266 features, scored three ways with the folds of learni
   li_group_cv : Li reactions, 5-fold GroupKFold by host system, out-of-fold predictions
   li_to_na    : trained on every Li reaction, tested on every Na reaction
   pairs_gap   : the 127 matched hosts, mean of (model Na prediction - DFT Li value), against the DFT -0.213 V
-Four 90 % intervals: the spread of the random-forest trees, quantile boosting, grouped split conformal and the
-Gaussian-process standard deviation. Coverage is reported for all reactions and separately for the green and red
-reactions of the distance check (distance.json threshold).
+Four 90 % intervals: the spread of the random-forest trees, quantile boosting, a grouped conformal interval and the
+Gaussian-process standard deviation. The conformal one takes the split-conformal rank (conformal_q) of inner-fold
+residuals but puts the interval around the model refitted on the whole outer training fold: the cross-validation
+interval of Barber et al. (2021), without split conformal's finite-sample guarantee, so its coverage is measured. Its
+SETTINGS text still says "grouped split conformal": the text is part of the checkpoint key, and changing it would
+only force a refit that gives the same numbers. Coverage is reported for all reactions and separately for the green
+and red reactions of the distance check (distance.json threshold).
 
 Outputs in results/model_comparison/: model_scores.csv, predictions.csv, intervals.csv, coverage.csv, summary.json.
 Every fit is checkpointed in results/model_comparison/checkpoints/ (arrays only, .npz); a rerun with unchanged settings
