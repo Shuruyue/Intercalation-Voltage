@@ -182,6 +182,7 @@ footer { font-size: .78rem; color: var(--muted); margin-top: 18px; max-width: 10
 (function (root) {
   "use strict";
   var IONS = ["Li", "Na", "K", "Mg", "Ca", "Zn", "Al", "Y", "Rb", "Cs"];
+  var HOST_TOL = 0.01;   // features.py: largest difference of the host's atomic fractions between the charge states
 
   function parseFormula(s) {
     s = String(s).replace(/\s+/g, "");
@@ -259,8 +260,13 @@ footer { font-size: .78rem; color: var(--muted); margin-top: 18px; max-width: 10
     if (Object.keys(cc).length === 0) throw new Error("the charged composition is empty");
     function sumHost(c) { return Object.keys(c).filter(function (k) { return k !== ion; }).reduce(function (a, k) { return a + c[k]; }, 0); }
     var hd = sumHost(cd), hc = sumHost(cc);
+    if (!(hd > 0 && hc > 0)) throw new Error("the compositions must hold a host besides " + ion);
+    Object.keys(cd).concat(Object.keys(cc)).forEach(function (k) {
+      if (k !== ion && Math.abs((cd[k] || 0) / hd - (cc[k] || 0) / hc) > HOST_TOL)
+        throw new Error("the two compositions must hold the same host: only the amount of " + ion + " may differ");
+    });
     var nAtomsD = Object.keys(cd).reduce(function (a, k) { return a + cd[k]; }, 0);
-    var nIonC = (cc[ion] || 0) * (hc > 0 ? hd / hc : 0);
+    var nIonC = (cc[ion] || 0) * hd / hc;
     var extra = [((cd[ion] || 0) - nIonC) / nAtomsD, (cd[ion] || 0) / nAtomsD];
     if (!(extra[0] > 0)) throw new Error("the discharged formula must hold more " + ion + " per host than the charged one");
     return { x: magpie(cd, M).concat(magpie(cc, M), extra), ion: ion, charged: cc, discharged: cd };

@@ -39,5 +39,12 @@ for (const bad of ["", "CoO2", "Li(CoO2", "LiXx2", "<img src=x>"]) {
   try { core.run(bad, "", null, M); } catch (e) { threw = true; }
   if (!threw) { fail++; console.log("ACCEPTED", bad); }
 }
+// the two charge states must hold the same host; the ion counts and the size of the formula unit may differ
+for (const [d, c, ok] of [["LiCoO2", "CoO2", true], ["Li2Co2O4", "CoO2", true], ["LiCoO2", "Li0.5CoO2", true],
+  ["LiCoO2", "FePO4", false], ["LiCoO2", "CoO", false], ["LiFePO4", "MnPO4", false], ["LiCoO2", "Li", false], ["Li", "", false]]) {
+  let threw = false;
+  try { core.run(d, c, null, M); } catch (e) { threw = true; }
+  if (threw === ok) { fail++; console.log("HOST", d, c, threw ? "rejected" : "accepted"); }
+}
 console.log(`cases=${cases.length}  max|dV|=${worstV.toExponential(2)} V  max|d dist|=${worstD.toExponential(2)}  fail=${fail}`);
 process.exit(fail ? 1 : 0);
