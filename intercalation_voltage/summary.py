@@ -12,7 +12,7 @@ import pandas as pd
 from . import paths
 from . import voltage as vt
 
-LITERATURE = {"GGA": 3.38, "GGA+U": 3.85, "HSE06": 4.51, "experiment": 4.1}  # Seo, Urban & Ceder, PRB 92 (2015)
+LITERATURE = {"GGA": 3.38, "GGA+U": 3.85, "HSE06": 4.51, "experiment": 4.1}  # Chevrier et al., PRB 82 (2010)
 
 
 def _json(name):
@@ -56,6 +56,11 @@ def dft_geometry():
     for s, p in zip(d["symbols"], d["positions_A"], strict=True):
         z[s].append(p[2])
     return min(abs(z["Co"][0] - o) for o in z["O"]), min(abs(z["Li"][0] - o) for o in z["O"])
+
+
+def materials_project_licoo2():
+    """LiCoO2 -> O1 CoO2 (V) from the Materials Project energies (U = 3.32 eV on Co, relaxed cells)."""
+    return float(_csv("benchmark/benchmark_calc.csv").set_index("id").loc["L01", "v_mp_dft_energies_V"])
 
 
 def compute():
@@ -178,6 +183,7 @@ def compute():
         N[f"md_D{int(t['T'])}_sd"] = sci(t["D_sd_cm2_s"])
     hot = T[-1]
     N["md_aniso_800"] = f"{hot['D_ab_cm2_s'] / hot['D_c_cm2_s']:.1f}"
+    N["md_aniso_500"] = f"{T[0]['D_ab_cm2_s'] / T[0]['D_c_cm2_s']:.1f}"
     # page check cases and cost
     W = _json("web_check.json")
     N["n_web_cases"] = str(len(W))
@@ -195,6 +201,7 @@ def compute():
     N["timing_minutes"] = f"~{(sum(r['seconds'] for r in td) + 6 * sum(r['seconds'] for r in tc)) / 60:.0f} min"
     N["lit_gga"], N["lit_ggau"], N["lit_hse"] = (f2(LITERATURE[k]) for k in ("GGA", "GGA+U", "HSE06"))
     N["exp"] = f"{LITERATURE['experiment']:.1f}"
+    N["mp_licoo2"] = f2(materials_project_licoo2())
     N.update(extensions())
     return N
 
@@ -308,9 +315,10 @@ def extensions():
     )
     BC = _csv("benchmark/benchmark_calc.csv")
     lab = BC[(BC.quality == "ok") & BC.v_label_2019_V.notna() & BC.v_mp_dft_energies_V.notna()]
-    N["bx_label_vs_now"] = f2(float((lab.v_label_2019_V - lab.v_mp_dft_energies_V).abs().max()))
-    l05 = BC.set_index("id").loc["L05"]
-    N["bx_lfp_label"], N["bx_lfp_now"] = f2(l05.v_label_2019_V), f2(l05.v_mp_dft_energies_V)
+    worst = lab.loc[(lab.v_label_2019_V - lab.v_mp_dft_energies_V).abs().idxmax()]
+    N["bx_label_vs_now"] = f2(abs(worst.v_label_2019_V - worst.v_mp_dft_energies_V))
+    N["bx_worst_formula"] = html_formula(worst.formula_discharge)
+    N["bx_worst_label"], N["bx_worst_now"] = f2(worst.v_label_2019_V), f2(worst.v_mp_dft_energies_V)
     N["bx_exact"] = str(int((BC.in_li_training == "exact").sum()))
     N["bx_n_rows"], N["bx_n_li"], N["bx_n_na"] = (
         str(len(BC)),

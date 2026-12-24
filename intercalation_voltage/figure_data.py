@@ -15,7 +15,7 @@ import pandas as pd
 from . import paths
 from . import voltage as vt
 
-LITERATURE_LICOO2 = (("GGA [lit.]", 3.38), ("GGA+U [lit.]", 3.85), ("HSE06 [lit.]", 4.51))  # Seo et al. 2015
+LITERATURE_LICOO2 = (("GGA [lit.]", 3.38), ("GGA+U [lit.]", 3.85), ("HSE06 [lit.]", 4.51))  # Chevrier et al. 2010
 EXPERIMENT_LICOO2_V = 4.1
 
 

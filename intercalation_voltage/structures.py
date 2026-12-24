@@ -9,7 +9,7 @@ def layered_o3(alkali, a, c, z_o):
     """O3-type alpha-NaFeO2 structure (R-3m), primitive cell (one formula unit).
 
     Alkali on 3a (0,0,0), Co on 3b (0,0,1/2), O on 6c (0,0,z). With z(O) = 0.2396 the O planes sit 1.03 A from the
-    Co planes and 1.31 A from the Li planes, as in the single-crystal structure of Akimoto et al. (1998).
+    Co planes and 1.32 A from the Li planes, as in the single-crystal structure of Akimoto et al. (1998).
     """
     s = Structure.from_spacegroup(
         "R-3m", Lattice.hexagonal(a, c), [alkali, "Co", "O"], [[0, 0, 0], [0, 0, 0.5], [0, 0, z_o]]
