@@ -243,8 +243,10 @@ def cmd_relax(fmax):
     for key, (st, role, cid, mid) in na_structures()[0].items():
         if key in E["records"]:
             continue
+        # taken before the relaxation; the stored records of 2026-11-26 hold the time it ended (0.8 s for the first)
+        started = provenance.now()
         r = cr.relax(opt, key, st, fmax, cif_dir)
-        r.update(role=role, candidate=cid, source_material_id=mid, started_utc=provenance.now())
+        r.update(role=role, candidate=cid, source_material_id=mid, started_utc=started)
         E["records"][key] = r
         cr.save_records(path, E)
         print(
@@ -419,7 +421,7 @@ def cmd_table():
         }
 
     summary = {
-        "what": "closed loop: closed loop on 12 Na candidates chosen before any calculation",
+        "what": "closed loop on 12 Na candidates chosen before any calculation",
         "selection_saved_utc": S.saved_utc.iloc[0],
         "first_energy_utc": min(r.get("started_utc", "9") for r in runs[cr.MAIN_FMAX].values()),
         "rule": M["rule"],
