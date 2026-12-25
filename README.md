@@ -223,7 +223,7 @@ Positions are unwrapped across the periodic boundaries; D is the slope of a stra
 | CHGNet, free cells (O1 CoO<sub>2</sub>, then the lower stacking) | 3.45 |
 | Experiment | about 4.1 |
 
-**The functional matters far more than the numerics.** Raising the cutoff to 650 eV and refining the k meshes changes the voltage by at most 14 mV, whereas adding U moves it by half a volt, and PBE+U still falls short of experiment. Our PBE value agrees with the published one within 0.01 V. The published GGA+U value also lies within 0.03 V of ours, but it was computed with a larger U, so it does not test our calculation; the Materials Project energies, with the same U and O1 CoO<sub>2</sub> on relaxed cells, give 3.79 V, 0.09 V below ours. The relaxed structure has its O planes 1.04 Å from the Co plane and 1.30 Å from the Li plane (experiment: 1.03 and 1.32 Å).
+**The functional matters far more than the numerics.** Raising the cutoff to 650 eV and refining the k meshes changes the voltage by at most 14 mV, whereas adding U moves it by half a volt, and PBE+U still falls short of experiment. Our PBE value agrees with the published one within 0.01 V, but that one is for relaxed cells and O3 CoO<sub>2</sub>. Our PBE+U value changes by 0.06 V with O3 CoO<sub>2</sub>, so this comparison is a test at that level, not at 0.01 V. The published GGA+U value also lies within 0.03 V of ours, but it was computed with a larger U, so it does not test our calculation; the Materials Project energies, with the same U and O1 CoO<sub>2</sub> on relaxed cells, give 3.79 V, 0.09 V below ours. The relaxed structure has its O planes 1.04 Å from the Co plane and 1.30 Å from the Li plane (experiment: 1.03 and 1.32 Å).
 
 ![LiCoO2 average voltage by method](docs/figures/licoo2_voltage.png)
 
