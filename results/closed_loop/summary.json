@@ -1,5 +1,5 @@
 {
- "what": "closed loop: closed loop on 12 Na candidates chosen before any calculation",
+ "what": "closed loop on 12 Na candidates chosen before any calculation",
  "selection_saved_utc": "2026-11-26T02:16:07+00:00",
  "first_energy_utc": "2026-11-26T02:22:22+00:00",
  "rule": "first 4 per stratum by predicted voltage; electrode found, both structures, discharged cell <= 50 atoms",

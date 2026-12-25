@@ -365,7 +365,7 @@ def strip_stderr(nb):
 
 
 def write_fingerprint():
-    """results/features_fingerprint.json: shape, column sums and row sums of data/features.npz (notebook 03)."""
+    """results/features_fingerprint.json: shape, column sums and row sums of data/features.npz (features.ipynb)."""
     import json
 
     import numpy as np

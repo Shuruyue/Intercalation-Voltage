@@ -6,7 +6,7 @@
 <key> is a structure of calc/closed_loop/relaxed/<key>.cif (the CHGNet relaxation at fmax 0.02), e.g. mp-27743 or
 mp-752483-Na, or Na-bcc. Settings, as close to calc/dft/dft_voltage.py as a new material allows:
   PBE, PAW (gpaw-data 1.0.1), plane waves 520 eV, Gamma-centred k-point meshes of density 3.5 points per 1/A (the
-  9x9x6 mesh of O1 CoO2 in A10; 4.74 for metals, the 12x12x12 of Li), fixed at the start structure so that the
+  9x9x6 mesh of O1 CoO2 in calc/dft; 4.74 for metals, the 12x12x12 of Li), fixed at the start structure so that the
   energies along one relaxation stay comparable, Fermi-Dirac 0.05 eV (0.1 eV for metals), SCF energy convergence
   1e-5 eV. Spin-polarised and ferromagnetic at the start: 5 muB on each transition-metal atom,
   0.6 muB on the others (metals: not spin-polarised). Dudarev U_eff on the d shell, Materials Project values,
@@ -21,8 +21,8 @@ mp-752483-Na, or Na-bcc. Settings, as close to calc/dft/dft_voltage.py as a new 
           (gpaw.old) applies (the default path ignores it); with it the stress on BiF5 reads -0.026 eV/A^3.
           That path restarts the SCF whenever the cell changes: each step starts from the moments of the last step,
           and the energy of every step is stored (step_energies_eV), since DFT+U has more than one SCF solution.
-          A10 kept the experimental lattice because PBE has no van der Waals binding for layered CoO2; these are new
-          compounds without a measured lattice, and CHGNet changed some volumes by 15-23 %, so the cell is relaxed.
+          calc/dft kept the experimental lattice because PBE has no van der Waals binding for layered CoO2; these are
+          new compounds without a measured lattice, and CHGNet changed some volumes by 15-23 %, so the cell is relaxed.
   single: one SCF at the CHGNet structure.
 The energy at the start structure is stored in both modes (E_start_eV). Writes calc/closed_loop/dft/<key>.json, the GPAW
 text output gpaw_<key>.txt, the BFGS log relax_<key>.log and the trajectory relax_<key>.traj in calc/closed_loop/dft/.

@@ -15,6 +15,12 @@ def test_ion_terms_full_and_partial_insertion():
     assert ft.ion_terms("Li2Co2O4", "CoO2", "Li") == pytest.approx((0.25, 0.25))
 
 
+@pytest.mark.parametrize("discharged, charged", [("LiCoO2", "FePO4"), ("LiCoO2", "CoO"), ("LiCoO2", "Li")])
+def test_two_hosts_are_no_insertion_reaction(discharged, charged):
+    with pytest.raises(ValueError):
+        ft.ion_terms(discharged, charged, "Li")
+
+
 def test_host_system_and_ion_swap():
     assert ft.host_system("NaCoO2", "Na") == "Co-O"
     assert ft.host_system("Li3V2(PO4)3", "Li") == "O-P-V"
